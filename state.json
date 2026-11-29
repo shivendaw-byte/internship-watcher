@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-11-29T04:47:16+00:00",
+  "last_email": "2026-11-29T14:49:11+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -2780,6 +2780,7 @@
     "trowepricetechnologyanddatainternship",
     "trustageinformationtechnologydevelopmentandinfrastructureintern",
     "trustageitinterninnovationaitechnology",
+    "ttmtechnologiessoftwareengineerintern",
     "twgglobalaiengineeringintern",
     "twitchundergradsoftwareengineeringintern",
     "twosigmahardwareengineeringintern",
@@ -3103,7 +3104,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-11-29T04:47:13+00:00",
+      "last_ok": "2026-11-29T14:49:09+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4202,7 +4203,7 @@
     },
     "Amazon": {
       "last_count": 440,
-      "last_ok": "2026-11-29T04:46:31+00:00",
+      "last_ok": "2026-11-29T14:48:25+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -13380,7 +13381,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 270,
-      "last_ok": "2026-11-29T04:46:15+00:00",
+      "last_ok": "2026-11-29T14:48:10+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -23005,7 +23006,7 @@
     },
     "Google": {
       "last_count": 19,
-      "last_ok": "2026-11-29T04:47:11+00:00",
+      "last_ok": "2026-11-29T14:49:07+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -23056,8 +23057,8 @@
       ]
     },
     "IMF": {
-      "last_count": 19,
-      "last_ok": "2026-11-25T06:17:20+00:00",
+      "last_count": 17,
+      "last_ok": "2026-11-29T14:49:06+00:00",
       "seen": [
         "26-R10002",
         "26-R10005",
@@ -23072,6 +23073,7 @@
         "26-R10040",
         "26-R10045",
         "26-R10064",
+        "26-R10073",
         "26-R8965",
         "26-R8967",
         "26-R9464",
@@ -32413,8 +32415,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 1924,
-      "last_ok": "2026-11-29T04:47:13+00:00",
+      "last_count": 1922,
+      "last_ok": "2026-11-29T14:49:08+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -35276,6 +35278,7 @@
         "trinitylifesciencesdatascienceintern",
         "trustageinformationtechnologydevelopmentandinfrastructureintern",
         "trustageitinterninnovationaitechnology",
+        "ttmtechnologiessoftwareengineerintern",
         "twgglobalaiengineeringintern",
         "twitchundergradsoftwareengineeringintern",
         "twosigmahardwareengineeringintern",
@@ -35770,7 +35773,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 370,
-      "last_ok": "2026-11-29T04:46:42+00:00",
+      "last_ok": "2026-11-29T14:48:32+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -35839,6 +35842,7 @@
         "864614800",
         "864695500",
         "864894100",
+        "864912000",
         "864990500",
         "865006100",
         "865062100",
@@ -38429,7 +38433,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-11-29T04:47:12+00:00",
+      "last_ok": "2026-11-29T14:49:08+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -39044,7 +39048,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-11-29T04:47:12+00:00",
+      "last_ok": "2026-11-29T14:49:07+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -39303,7 +39307,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-11-29T04:47:12+00:00",
+      "last_ok": "2026-11-29T14:49:07+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
