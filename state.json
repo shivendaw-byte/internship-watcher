@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-11-29T19:45:27+00:00",
+  "last_email": "2026-11-30T02:21:33+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -2375,6 +2375,7 @@
     "samsungsemiconductorssdfirmwareengineerintern",
     "samsungsemiconductorsystemssoftwareengineeringintern",
     "samsungsoftwaredevelopmentengineerintern",
+    "sandianationallaboratoriesundergraduatecybersecurityinitiativesintern",
     "sanofiadvancedanalyticsintern",
     "sanofincesstatisticianexpertinternai",
     "sapinternshipisnowopen",
@@ -3104,7 +3105,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-11-29T19:45:23+00:00",
+      "last_ok": "2026-11-30T02:21:31+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4203,7 +4204,7 @@
     },
     "Amazon": {
       "last_count": 439,
-      "last_ok": "2026-11-29T19:44:41+00:00",
+      "last_ok": "2026-11-30T02:20:48+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -7037,6 +7038,7 @@
         "10615132",
         "10615936",
         "10615996",
+        "10616189",
         "3071340",
         "3088741",
         "3104589",
@@ -13380,8 +13382,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 270,
-      "last_ok": "2026-11-29T19:44:28+00:00",
+      "last_count": 271,
+      "last_ok": "2026-11-30T02:20:37+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -21890,6 +21892,7 @@
         "1452945333",
         "1452964233",
         "1452965733",
+        "1452968733",
         "1452978933",
         "1452979233",
         "1453001233",
@@ -21912,6 +21915,13 @@
         "1453130733",
         "1453131833",
         "1453143933",
+        "1453188133",
+        "1453194833",
+        "1453195033",
+        "1453195833",
+        "1453195933",
+        "1453196933",
+        "1453205033",
         "1453214433",
         "1453216133",
         "1453216333",
@@ -22482,8 +22492,8 @@
       ]
     },
     "Federal Reserve System": {
-      "last_count": 146,
-      "last_ok": "2026-11-26T21:07:13+00:00",
+      "last_count": 136,
+      "last_ok": "2026-11-30T02:21:00+00:00",
       "seen": [
         "R-0000029562",
         "R-0000030430",
@@ -23006,7 +23016,7 @@
     },
     "Google": {
       "last_count": 19,
-      "last_ok": "2026-11-29T19:45:21+00:00",
+      "last_ok": "2026-11-30T02:21:29+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -32416,7 +32426,7 @@
     },
     "Summer 2027 Internships (vanshb03)": {
       "last_count": 1921,
-      "last_ok": "2026-11-29T19:45:23+00:00",
+      "last_ok": "2026-11-30T02:21:31+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -34821,6 +34831,7 @@
         "samsungsemiconductorssdfirmwareengineerintern",
         "samsungsemiconductorsystemssoftwareengineeringintern",
         "samsungsoftwaredevelopmentengineerintern",
+        "sandianationallaboratoriesundergraduatecybersecurityinitiativesintern",
         "sanofiadvancedanalyticsintern",
         "sanofincesstatisticianexpertinternai",
         "saputodataengineerinternenterpriseanalytics",
@@ -35773,7 +35784,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 370,
-      "last_ok": "2026-11-29T19:44:51+00:00",
+      "last_ok": "2026-11-30T02:21:03+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -38433,7 +38444,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-11-29T19:45:22+00:00",
+      "last_ok": "2026-11-30T02:21:30+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -39048,7 +39059,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-11-29T19:45:22+00:00",
+      "last_ok": "2026-11-30T02:21:30+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -39307,7 +39318,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-11-29T19:45:22+00:00",
+      "last_ok": "2026-11-30T02:21:30+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
