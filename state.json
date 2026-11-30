@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-11-30T05:21:14+00:00",
+  "last_email": "2026-11-30T17:54:41+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -944,6 +944,7 @@
     "eyeyparthenoninternbusinessconsultingpigovcnsbctransformationdeliveryn",
     "eyeyparthenoninternbusinessconsultingrisknationalcnsriskfsrmgurgaon",
     "eyeyparthenoninternconsultingtechnologystrategyandtransformation",
+    "eyeyparthenoninterneyparthenonstrategyexecution",
     "eyeyparthenoninternshipfinancialserviceseyparthenonstrategyexecution",
     "eyeyparthenoninternshipforwarddeployedsoftwareengineer",
     "eyeyparthenoninternshipinaudit",
@@ -1548,6 +1549,7 @@
     "johnshopkinsappliedphysicslaboratoryartificialintelligenceandmachinele",
     "johnshopkinsappliedphysicslaboratorycyberphysicalsystemsintern",
     "johnshopkinsappliedphysicslaboratorycybersoftwareengineerinterncapabil",
+    "johnshopkinsappliedphysicslaboratoryengineeranalystinternisrtandbmc2ap",
     "johnshopkinsappliedphysicslaboratoryengineerswdeveloperanalystinternma",
     "johnshopkinsappliedphysicslaboratoryreverseengineerinternoffensivecybe",
     "johnshopkinsappliedphysicslaboratoryreverseengineerinternsystemsexploi",
@@ -1956,6 +1958,7 @@
     "nexusonedataengineeringintern",
     "nhaitsecurityintern",
     "nianticspatialsoftwareengineerinternnativesdkmobileplatforms",
+    "nightwingcyberengineeringintern",
     "nightwingvulnerabilityresearcherintern",
     "ninjaholdingsdatascienceintern",
     "ninjaholdingssoftwareengineerintern",
@@ -1984,6 +1987,7 @@
     "njminsurancegroupitdataadministrationintern",
     "njminsurancegroupitdatascienceintern",
     "njminsurancegroupitqaautomationintern",
+    "njminsurancegroupitworkdaytechnicalintern",
     "noblisdatainnovationsintern",
     "noblisdatascienceandinnovationintern",
     "nomadgcssoftwareengineerintern",
@@ -2015,6 +2019,7 @@
     "northwesternmutualapplicationdevelopmentintern",
     "notionsoftwareengineeringinternfrontend",
     "notionsoftwareengineeringinternios",
+    "nucorsoftwareengineerintern",
     "nvidiaaicompilerandkernelintern",
     "nvidiaaioperationsinternaiclouds",
     "nvidiaaisystemssoftwareengineeringintern",
@@ -2319,6 +2324,7 @@
     "rtxqualityassuranceintern",
     "rtxsecuresoftwareintern",
     "rtxsecuresystemengineeringintern",
+    "rtxsoftwaredevelopmentintern",
     "rtxsoftwareengineercoop",
     "rtxsoftwareengineeringcoop",
     "rtxsoftwareengineeringcoopags",
@@ -2351,6 +2357,7 @@
     "salesforcesoftwareengineerintern",
     "salesforcesoftwareengineerinternsecuritygovernment",
     "salesforcesolutionengineerintern",
+    "salliemaeanalyticsintern",
     "salliemaedatalifecycleandgovernanceintern",
     "salliemaedatascienceandengineeringintern",
     "salliemaesoftwareengineerintern",
@@ -3106,7 +3113,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-11-30T05:21:13+00:00",
+      "last_ok": "2026-11-30T17:54:40+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4205,7 +4212,7 @@
     },
     "Amazon": {
       "last_count": 440,
-      "last_ok": "2026-11-30T05:20:39+00:00",
+      "last_ok": "2026-11-30T17:53:38+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -6938,11 +6945,13 @@
         "10610404",
         "10610412",
         "10610421",
+        "10610434",
         "10610535",
         "10610549",
         "10610551",
         "10610555",
         "10610609",
+        "10610676",
         "10610684",
         "10610702",
         "10610705",
@@ -6970,6 +6979,7 @@
         "10611893",
         "10611894",
         "10611895",
+        "10611925",
         "10612037",
         "10612129",
         "10612174",
@@ -7042,6 +7052,7 @@
         "10615936",
         "10615996",
         "10616189",
+        "10616563",
         "3071340",
         "3088741",
         "3104589",
@@ -13385,8 +13396,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 271,
-      "last_ok": "2026-11-30T05:20:26+00:00",
+      "last_count": 272,
+      "last_ok": "2026-11-30T17:53:17+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -22369,6 +22380,14 @@
         "1461497333",
         "1461503233",
         "1461515033",
+        "1461604933",
+        "1461605133",
+        "1461650833",
+        "1461654633",
+        "1461750233",
+        "1461779733",
+        "1461790133",
+        "1461821233",
         "695560401",
         "696384101",
         "696385901",
@@ -23019,7 +23038,7 @@
     },
     "Google": {
       "last_count": 19,
-      "last_ok": "2026-11-30T05:21:11+00:00",
+      "last_ok": "2026-11-30T17:54:38+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -23071,7 +23090,7 @@
     },
     "IMF": {
       "last_count": 17,
-      "last_ok": "2026-11-29T19:45:20+00:00",
+      "last_ok": "2026-11-30T17:54:36+00:00",
       "seen": [
         "26-R10002",
         "26-R10005",
@@ -32428,8 +32447,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 1922,
-      "last_ok": "2026-11-30T05:21:13+00:00",
+      "last_count": 1901,
+      "last_ok": "2026-11-30T17:54:39+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -33896,6 +33915,7 @@
         "johnshopkinsappliedphysicslaboratoryartificialintelligenceandmachinelearningrese",
         "johnshopkinsappliedphysicslaboratorycyberphysicalsystemsintern",
         "johnshopkinsappliedphysicslaboratorycybersoftwareengineerinterncapabilitiesdevel",
+        "johnshopkinsappliedphysicslaboratoryengineeranalystinternisrtandbmc2applications",
         "johnshopkinsappliedphysicslaboratoryengineerswdeveloperanalystinternmaritimeforc",
         "johnshopkinsappliedphysicslaboratoryreverseengineerinternoffensivecybercapabilit",
         "johnshopkinsappliedphysicslaboratoryreverseengineerinternsystemsexploitation",
@@ -34336,6 +34356,7 @@
         "nexusonedataengineeringintern",
         "nhaitsecurityintern",
         "nianticspatialsoftwareengineerinternnativesdkmobileplatforms",
+        "nightwingcyberengineeringintern",
         "nightwingsoftwarehardwareengineeringintern",
         "nightwingvulnerabilityresearcherintern",
         "ninjaholdingsdatascienceintern",
@@ -34365,6 +34386,7 @@
         "njminsurancegroupitdataadministrationintern",
         "njminsurancegroupitdatascienceintern",
         "njminsurancegroupitqaautomationintern",
+        "njminsurancegroupitworkdaytechnicalintern",
         "noblisdatainnovationsintern",
         "noblisdatascienceandinnovationintern",
         "nomadgcssoftwareengineerintern",
@@ -34397,6 +34419,7 @@
         "notionsoftwareengineeringinternfrontend",
         "notionsoftwareengineeringinternios",
         "notionsoftwareengineerintern",
+        "nucorsoftwareengineerintern",
         "nuvacorecpusoftwareintern",
         "nvidiaaicompilerandkernelintern",
         "nvidiaaioperationsinternaiclouds",
@@ -34776,6 +34799,7 @@
         "rtxqualityassuranceintern",
         "rtxsecuresoftwareintern",
         "rtxsecuresystemengineeringintern",
+        "rtxsoftwaredevelopmentintern",
         "rtxsoftwareengineercoop",
         "rtxsoftwareengineeringcoop",
         "rtxsoftwareengineeringcoopags",
@@ -34809,6 +34833,7 @@
         "salesforcesoftwareengineerintern",
         "salesforcesoftwareengineerinternsecuritygovernment",
         "salesforcesolutionengineerintern",
+        "salliemaeanalyticsintern",
         "salliemaedatalifecycleandgovernanceintern",
         "salliemaedatascienceandengineeringintern",
         "salliemaesoftwareengineerintern",
@@ -35788,7 +35813,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 371,
-      "last_ok": "2026-11-30T05:20:46+00:00",
+      "last_ok": "2026-11-30T17:53:46+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -38453,12 +38478,24 @@
         "894429800",
         "894429900",
         "894450000",
-        "894460700"
+        "894460700",
+        "894475400",
+        "894484500",
+        "894484800",
+        "894485900",
+        "894487500",
+        "894490600",
+        "894498500",
+        "894504300",
+        "894507100",
+        "894510500",
+        "894528100",
+        "894528300"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-11-30T05:21:12+00:00",
+      "last_ok": "2026-11-30T17:54:39+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -39073,7 +39110,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-11-30T05:21:12+00:00",
+      "last_ok": "2026-11-30T17:54:38+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -39332,7 +39369,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-11-30T05:21:12+00:00",
+      "last_ok": "2026-11-30T17:54:39+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
