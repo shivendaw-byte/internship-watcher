@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-11-30T02:21:33+00:00",
+  "last_email": "2026-11-30T05:21:14+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1807,6 +1807,7 @@
     "microntechnologyitsoftwareengineerintern",
     "microntechnologymachinelearningengineeringintern",
     "microntechnologynextgenerationhbmarchitectureintern",
+    "microntechnologyproductdevelopmentaiintern",
     "microntechnologyproductyieldsoftwareengineerintern",
     "microntechnologysmaiprobeaiengineerintern",
     "microntechnologyssdfirmwareintern",
@@ -3105,7 +3106,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-11-30T02:21:31+00:00",
+      "last_ok": "2026-11-30T05:21:13+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4203,8 +4204,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 439,
-      "last_ok": "2026-11-30T02:20:48+00:00",
+      "last_count": 440,
+      "last_ok": "2026-11-30T05:20:39+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -6901,6 +6902,7 @@
         "10608866",
         "10608873",
         "10609070",
+        "10609072",
         "10609074",
         "10609075",
         "10609076",
@@ -6940,6 +6942,7 @@
         "10610549",
         "10610551",
         "10610555",
+        "10610609",
         "10610684",
         "10610702",
         "10610705",
@@ -13383,7 +13386,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 271,
-      "last_ok": "2026-11-30T02:20:37+00:00",
+      "last_ok": "2026-11-30T05:20:26+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -23016,7 +23019,7 @@
     },
     "Google": {
       "last_count": 19,
-      "last_ok": "2026-11-30T02:21:29+00:00",
+      "last_ok": "2026-11-30T05:21:11+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -32425,8 +32428,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 1921,
-      "last_ok": "2026-11-30T02:21:31+00:00",
+      "last_count": 1922,
+      "last_ok": "2026-11-30T05:21:13+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -34170,6 +34173,7 @@
         "microntechnologyitsoftwareengineerintern",
         "microntechnologymachinelearningengineeringintern",
         "microntechnologynextgenerationhbmarchitectureintern",
+        "microntechnologyproductdevelopmentaiintern",
         "microntechnologyproductyieldsoftwareengineerintern",
         "microntechnologysmaiprobeaiengineerintern",
         "microntechnologyssdfirmwareintern",
@@ -35783,8 +35787,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 370,
-      "last_ok": "2026-11-30T02:21:03+00:00",
+      "last_count": 371,
+      "last_ok": "2026-11-30T05:20:46+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -38300,6 +38304,7 @@
         "893504400",
         "893514200",
         "893514600",
+        "893514800",
         "893523800",
         "893524800",
         "893537000",
@@ -38390,6 +38395,7 @@
         "894063300",
         "894063500",
         "894064000",
+        "894064200",
         "894072600",
         "894080400",
         "894086400",
@@ -38404,6 +38410,7 @@
         "894126700",
         "894129700",
         "894136100",
+        "894137700",
         "894141500",
         "894143300",
         "894168800",
@@ -38412,6 +38419,7 @@
         "894180600",
         "894181700",
         "894196500",
+        "894218300",
         "894229200",
         "894230200",
         "894237000",
@@ -38421,9 +38429,11 @@
         "894250200",
         "894254100",
         "894258100",
+        "894259400",
         "894271500",
         "894271900",
         "894273900",
+        "894276400",
         "894277500",
         "894285600",
         "894289700",
@@ -38431,20 +38441,24 @@
         "894324000",
         "894333200",
         "894336500",
+        "894337200",
         "894349300",
         "894369700",
         "894381400",
         "894396600",
+        "894414200",
+        "894420000",
         "894420600",
         "894427300",
         "894429800",
         "894429900",
-        "894450000"
+        "894450000",
+        "894460700"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-11-30T02:21:30+00:00",
+      "last_ok": "2026-11-30T05:21:12+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -39059,7 +39073,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-11-30T02:21:30+00:00",
+      "last_ok": "2026-11-30T05:21:12+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -39318,7 +39332,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-11-30T02:21:30+00:00",
+      "last_ok": "2026-11-30T05:21:12+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
