@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-02T10:24:38+00:00",
+  "last_email": "2026-12-02T19:22:28+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -895,8 +895,11 @@
     "elevancehealthengineeringintern",
     "elevancehealthinnovationintern",
     "elevancehealthundergraduateclinicalanalyticsintern",
+    "elilillyandcompanycustomerinsightsanalyticsdataengineeringintern",
+    "elilillyandcompanytechnologyintern",
     "elireaidatascienceconsultinginternknowledgegraphsenterprisedata",
     "emcinsurancecybersecurityintern",
+    "emersonelectrichardwareengineeringinterndigital",
     "emersonelectricsoftwareengineercoop",
     "emersonelectricsoftwareengineeringintern",
     "emersonelectricsoftwareengineerintern",
@@ -986,6 +989,7 @@
     "eyeyparthenoninternshipfinancialserviceseyparthenonstrategyexecution",
     "eyeyparthenoninternshipforwarddeployedsoftwareengineer",
     "eyeyparthenoninternshipinaudit",
+    "eyeyparthenoninternshipincorporatefinancefinanceserviceseyparthenon",
     "eyeyparthenoninternshiptalentacquisitionspecialist",
     "eyeyparthenoninterntechnologyconsultingplatforms",
     "eyeyparthenoninternvaluation",
@@ -1144,6 +1148,7 @@
     "firstcitizensbancsharesdataanalystinternenterprisedataproducts",
     "firstpremierbankinformationsecurityintern",
     "firstpremierbankitarchitectureintern",
+    "firstpremierbanksoftwaredevelopmentintern",
     "firstresonanceforwarddeployedengineeringintern",
     "firstresonancesoftwareengineeringinternplatform",
     "fiservtechnologyinterncybersecurity",
@@ -1181,6 +1186,7 @@
     "gcmgrosvenorcybersecurityintern",
     "gcmgrosvenoritproductstrategyintern",
     "gcmgrosvenorsoftwareengineerintern",
+    "gdaisnetworkdeveloperintern",
     "geckoroboticsembeddedsoftwareengineerinternrobosplatfieldinfra",
     "geiconsultantswebdeveloperintern",
     "genentechcommunitycollegeprograminterninformatics",
@@ -1207,6 +1213,7 @@
     "generaldynamicsmissionsystemsfullstackapplicationdevelopmentintern",
     "generaldynamicsmissionsystemsfullstacksoftwareengineerintern",
     "generaldynamicsmissionsystemsincasicfpgaengineerintern",
+    "generaldynamicsmissionsystemsinccybersecuritydefenseandresilienceinter",
     "generaldynamicsmissionsystemsinceecomputerengineerintern",
     "generaldynamicsmissionsystemsincengineerinternelectricalorfirmware",
     "generaldynamicsmissionsystemsincfpgaengineerintern",
@@ -2288,6 +2295,7 @@
     "racetracdatascienceintern",
     "racetracenterpriseanalyticsintern",
     "racetracfuelsandenergydataandaiintern",
+    "racetracoperationdataandanalyticsintern",
     "racetracretailtechnologiesintern",
     "racetracsoftwaredevelopmentintern",
     "racknercomputerscienceintern",
@@ -3238,7 +3246,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-02T10:24:35+00:00",
+      "last_ok": "2026-12-02T19:22:26+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4336,8 +4344,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 445,
-      "last_ok": "2026-12-02T10:23:53+00:00",
+      "last_count": 442,
+      "last_ok": "2026-12-02T19:21:39+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -6861,6 +6869,7 @@
         "10602773",
         "10602820",
         "10602823",
+        "10602858",
         "10602871",
         "10602872",
         "10602900",
@@ -6966,6 +6975,7 @@
         "10606635",
         "10606657",
         "10606680",
+        "10606691",
         "10606737",
         "10606738",
         "10606772",
@@ -7224,12 +7234,23 @@
         "10618371",
         "10618399",
         "10618402",
+        "10618414",
         "10618424",
         "10618439",
         "10618441",
         "10618475",
         "10618503",
         "10618513",
+        "10618786",
+        "10618911",
+        "10618981",
+        "10618982",
+        "10619046",
+        "10619063",
+        "10619103",
+        "10619114",
+        "10619139",
+        "10619400",
         "3071340",
         "3088741",
         "3104589",
@@ -13573,8 +13594,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 260,
-      "last_ok": "2026-12-02T10:23:40+00:00",
+      "last_count": 261,
+      "last_ok": "2026-12-02T19:21:25+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -22648,6 +22669,13 @@
         "1462385433",
         "1462401133",
         "1462401233",
+        "1462537733",
+        "1462647333",
+        "1462669833",
+        "1462674033",
+        "1462688433",
+        "1462724033",
+        "1462730433",
         "695560401",
         "696384101",
         "696385901",
@@ -23299,7 +23327,7 @@
     },
     "Google": {
       "last_count": 17,
-      "last_ok": "2026-12-02T10:24:33+00:00",
+      "last_ok": "2026-12-02T19:22:24+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -32711,8 +32739,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 1950,
-      "last_ok": "2026-12-02T10:24:35+00:00",
+      "last_count": 1946,
+      "last_ok": "2026-12-02T19:22:26+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -33669,8 +33697,11 @@
         "elevancehealthengineeringintern",
         "elevancehealthinnovationintern",
         "elevancehealthundergraduateclinicalanalyticsintern",
+        "elilillyandcompanycustomerinsightsanalyticsdataengineeringintern",
+        "elilillyandcompanytechnologyintern",
         "elireaidatascienceconsultinginternknowledgegraphsenterprisedata",
         "emcinsurancecybersecurityintern",
+        "emersonelectrichardwareengineeringinterndigital",
         "emersonelectricsoftwareengineercoop",
         "emersonelectricsoftwareengineeringintern",
         "emersonelectricsoftwareengineerintern",
@@ -33757,6 +33788,7 @@
         "firstcitizensbancsharesdataanalystinternenterprisedataproducts",
         "firstpremierbankinformationsecurityintern",
         "firstpremierbankitarchitectureintern",
+        "firstpremierbanksoftwaredevelopmentintern",
         "firstresonanceforwarddeployedengineeringintern",
         "firstresonancesoftwareengineeringinternplatform",
         "fiservapplicationdevelopmentintern",
@@ -33800,6 +33832,7 @@
         "gcmgrosvenorcybersecurityintern",
         "gcmgrosvenoritproductstrategyintern",
         "gcmgrosvenorsoftwareengineerintern",
+        "gdaisnetworkdeveloperintern",
         "geckoroboticsembeddedsoftwareengineerinternrobosplatfieldinfra",
         "geiconsultantswebdeveloperintern",
         "genentechcommunitycollegeprograminterninformatics",
@@ -33828,6 +33861,7 @@
         "generaldynamicsmissionsystemsfullstackapplicationdevelopmentintern",
         "generaldynamicsmissionsystemsfullstacksoftwareengineerintern",
         "generaldynamicsmissionsystemsincasicfpgaengineerintern",
+        "generaldynamicsmissionsystemsinccybersecuritydefenseandresilienceintern",
         "generaldynamicsmissionsystemsinceecomputerengineerintern",
         "generaldynamicsmissionsystemsincengineerinternelectricalorfirmware",
         "generaldynamicsmissionsystemsincfpgaengineerintern",
@@ -35023,6 +35057,7 @@
         "racetracdatascienceintern",
         "racetracenterpriseanalyticsintern",
         "racetracfuelsandenergydataandaiintern",
+        "racetracoperationdataandanalyticsintern",
         "racetracretailtechnologiesintern",
         "racetracsoftwaredevelopmentintern",
         "racknercomputerscienceintern",
@@ -36211,7 +36246,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 367,
-      "last_ok": "2026-12-02T10:24:03+00:00",
+      "last_ok": "2026-12-02T19:21:48+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -38852,6 +38887,7 @@
         "894137700",
         "894141500",
         "894143300",
+        "894167100",
         "894168000",
         "894168800",
         "894174100",
@@ -38946,12 +38982,16 @@
         "894771700",
         "894778100",
         "894813600",
-        "894818300"
+        "894818300",
+        "894844900",
+        "894890800",
+        "894910800",
+        "894938800"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-02T10:24:34+00:00",
+      "last_ok": "2026-12-02T19:22:25+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -39566,7 +39606,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-02T10:24:33+00:00",
+      "last_ok": "2026-12-02T19:22:25+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -39825,7 +39865,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-02T10:24:34+00:00",
+      "last_ok": "2026-12-02T19:22:25+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
