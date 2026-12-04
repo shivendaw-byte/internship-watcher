@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-04T08:44:22+00:00",
+  "last_email": "2026-12-04T12:13:15+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1619,6 +1619,7 @@
     "invitationcharterdatadeveloperintern",
     "invitationcharterdatascienceintern",
     "invitationchartersoftwareengineerintern",
+    "invitationhomessoftwareengineeringintern",
     "ipconfigurequalityassuranceinternbrowserbasedvideosurveillancesystem",
     "ipconfiguresoftwaredevelopmentinternvideosurveillancesoftware",
     "iridiumcommunicationssoftwareengineeringintern",
@@ -2410,6 +2411,7 @@
     "regeneronpharmaceuticalsitdigitalenablementinformationsecurityintern",
     "regeneronpharmaceuticalsprecisionmedicineoperationscoop",
     "regentembeddedsoftwareengineeringintern",
+    "relexsolutionstechnicalanalystintern",
     "reliableroboticscorporationdisplayssoftwareengineerintern",
     "reliableroboticscorporationflightsoftwareengineerintern",
     "reliableroboticscorporationfpgaengineeringintern",
@@ -3363,7 +3365,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-04T08:44:21+00:00",
+      "last_ok": "2026-12-04T12:13:14+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4462,7 +4464,7 @@
     },
     "Amazon": {
       "last_count": 438,
-      "last_ok": "2026-12-04T08:43:35+00:00",
+      "last_ok": "2026-12-04T12:12:36+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -13754,7 +13756,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 281,
-      "last_ok": "2026-12-04T08:43:22+00:00",
+      "last_ok": "2026-12-04T12:12:24+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -21119,6 +21121,7 @@
         "1444987233",
         "1444987833",
         "1444987933",
+        "1444988533",
         "1444988833",
         "1444989133",
         "1444989433",
@@ -22983,6 +22986,7 @@
         "1463229833",
         "1463236433",
         "1463265033",
+        "1463317533",
         "695560401",
         "696384101",
         "696385901",
@@ -23634,7 +23638,7 @@
     },
     "Google": {
       "last_count": 17,
-      "last_ok": "2026-12-04T08:44:19+00:00",
+      "last_ok": "2026-12-04T12:13:11+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -33047,8 +33051,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2020,
-      "last_ok": "2026-12-04T08:44:21+00:00",
+      "last_count": 2022,
+      "last_ok": "2026-12-04T12:13:13+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -34579,6 +34583,7 @@
         "invitationcharterdatadeveloperintern",
         "invitationcharterdatascienceintern",
         "invitationchartersoftwareengineerintern",
+        "invitationhomessoftwareengineeringintern",
         "ipconfigurequalityassuranceinternbrowserbasedvideosurveillancesystem",
         "ipconfiguresoftwaredevelopmentinternvideosurveillancesoftware",
         "iridiumcommunicationssoftwareengineeringintern",
@@ -35489,6 +35494,7 @@
         "regeneronpharmaceuticalsitdigitalenablementinformationsecurityintern",
         "regeneronpharmaceuticalsprecisionmedicineoperationscoop",
         "regentembeddedsoftwareengineeringintern",
+        "relexsolutionstechnicalanalystintern",
         "reliableroboticscorporationdisplayssoftwareengineerintern",
         "reliableroboticscorporationflightsoftwareengineerintern",
         "reliableroboticscorporationfpgaengineeringintern",
@@ -36683,7 +36689,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 359,
-      "last_ok": "2026-12-04T08:43:46+00:00",
+      "last_ok": "2026-12-04T12:12:46+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -39478,7 +39484,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-04T08:44:20+00:00",
+      "last_ok": "2026-12-04T12:13:12+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -40093,7 +40099,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-04T08:44:19+00:00",
+      "last_ok": "2026-12-04T12:13:12+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -40352,7 +40358,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-04T08:44:20+00:00",
+      "last_ok": "2026-12-04T12:13:12+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
