@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-05T02:38:54+00:00",
+  "last_email": "2026-12-05T05:23:39+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -74,6 +74,7 @@
     "aidashsoftwareengineeringinternbackend",
     "airbnbsoftwareengineeringintern",
     "airbustooltechnologyanddevelopmentengineeringintern",
+    "aircombateffectivenessconsultinggroupaiapplicationdeveloperintern",
     "akunacapitalentrylevelsoftwareengineerinternc",
     "alaskaairgroupvrdevelopmentintern",
     "alaskaairlinescybersecuritythreatdefenseintern",
@@ -1256,6 +1257,7 @@
     "generaldynamicsinformationtechnologygenerativeaisoftwaredevelopmentint",
     "generaldynamicsinformationtechnologyjmscpboundaryenclaveadministratori",
     "generaldynamicsinformationtechnologyprofessionalprogrammerintern",
+    "generaldynamicsinformationtechnologysecuritytechnicalintern",
     "generaldynamicsinformationtechnologysoftwaredeveloperintern",
     "generaldynamicsinformationtechnologysoftwaredevelopmentintern",
     "generaldynamicsmissionsystemscyberengineeringintern",
@@ -1784,6 +1786,7 @@
     "lawrencelivermorenationallaboratoryllnlpowersystemsundergraduateintern",
     "laxirjuniorfullstackengineerintern",
     "lazardaiengineerintern",
+    "lazarddatagovernanceintern",
     "leantechniquessoftwareengineerintern",
     "legendbiotechdataintern",
     "legrandfirmwareengineeringintern",
@@ -2164,6 +2167,7 @@
     "nordsonsoftwareengineeringintern",
     "nordsonsoftwareintern",
     "northcarolinaselectriccooperativescybersecurityintern",
+    "northcarolinaselectriccooperativesdataanalystintern",
     "northmarqsoftwareengineeringintern",
     "northropgrummanaimlengineeringintern",
     "northropgrummancomputerengineerintern",
@@ -2786,6 +2790,7 @@
     "stantecdatascientistinternwater",
     "staplessoftwareengineerinternenterpriseproductpricingplatforms",
     "staplessoftwareengineerinternsdsecommerceteam",
+    "starfishspacesoftwareengineerintern",
     "starkeydemxicosadecvsoftwareengineeringintern",
     "starkeydemxicosadecvsystemsengineeringintern",
     "starwoodcapitalgroupagenticengineeringintern",
@@ -3078,6 +3083,7 @@
     "unitedwholesalemortgagetechnologyinternprogram",
     "unitymachinelearningengineerintern",
     "universalhealthservicessoftwareengineerinterndataanalytics",
+    "universitycorporationforatmosphericresearchnsfunidatastudentintern",
     "universitycorporationforatmosphericresearchsiparcsundergraduatestudent",
     "universitycorporationforatmosphericresearchundergraduateprogramforengi",
     "universityofmiamidatascienceaiintern",
@@ -3399,7 +3405,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-05T02:38:53+00:00",
+      "last_ok": "2026-12-05T05:23:38+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4498,7 +4504,7 @@
     },
     "Amazon": {
       "last_count": 435,
-      "last_ok": "2026-12-05T02:38:03+00:00",
+      "last_ok": "2026-12-05T05:22:49+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -7470,6 +7476,8 @@
         "10621439",
         "10621444",
         "10621462",
+        "10621603",
+        "10621617",
         "3071340",
         "3088741",
         "3104589",
@@ -13814,7 +13822,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 281,
-      "last_ok": "2026-12-05T02:37:50+00:00",
+      "last_ok": "2026-12-05T05:22:36+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -23784,7 +23792,7 @@
     },
     "Google": {
       "last_count": 17,
-      "last_ok": "2026-12-05T02:38:51+00:00",
+      "last_ok": "2026-12-05T05:23:36+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -33197,8 +33205,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2039,
-      "last_ok": "2026-12-05T02:38:53+00:00",
+      "last_count": 2045,
+      "last_ok": "2026-12-05T05:23:37+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -33275,6 +33283,7 @@
         "aimdefencecomputervisionengineeringintern",
         "airbnbsoftwareengineeringintern",
         "airbustooltechnologyanddevelopmentengineeringintern",
+        "aircombateffectivenessconsultinggroupaiapplicationdeveloperintern",
         "akunacapitalentrylevelsoftwareengineerinternc",
         "akunacapitalhardwareengineerintern",
         "akunacapitalplatformengineerintern",
@@ -34365,6 +34374,7 @@
         "generaldynamicsinformationtechnologygenerativeaisoftwaredevelopmentintern",
         "generaldynamicsinformationtechnologyjmscpboundaryenclaveadministratorintern",
         "generaldynamicsinformationtechnologyprofessionalprogrammerintern",
+        "generaldynamicsinformationtechnologysecuritytechnicalintern",
         "generaldynamicsinformationtechnologysoftwaredeveloperintern",
         "generaldynamicsinformationtechnologysoftwaredevelopmentintern",
         "generaldynamicsinformationtechnologysystemsengineerintern",
@@ -34919,6 +34929,7 @@
         "lawrencelivermorenationallaboratoryllnlpowersystemsundergraduateinterncyberandcr",
         "laxirjuniorfullstackengineerintern",
         "lazardaiengineerintern",
+        "lazarddatagovernanceintern",
         "leantechniquessoftwareengineerintern",
         "legendbiotechdataintern",
         "legrandfirmwareengineeringintern",
@@ -35321,6 +35332,7 @@
         "nordsonsoftwareengineeringintern",
         "nordsonsoftwareintern",
         "northcarolinaselectriccooperativescybersecurityintern",
+        "northcarolinaselectriccooperativesdataanalystintern",
         "northmarqsoftwareengineeringintern",
         "northropgrummanaimlengineeringintern",
         "northropgrummancomputerengineerintern",
@@ -36032,6 +36044,7 @@
         "stantecdatascientistinternwater",
         "staplessoftwareengineerinternenterpriseproductpricingplatforms",
         "staplessoftwareengineerinternsdsecommerceteam",
+        "starfishspacesoftwareengineerintern",
         "starkeydemxicosadecvsoftwareengineeringintern",
         "starkeydemxicosadecvsystemsengineeringintern",
         "starslingsoftwareengineerintern",
@@ -36372,6 +36385,7 @@
         "unitedwholesalemortgagetechnologyinternprogram",
         "unitymachinelearningengineerintern",
         "universalhealthservicessoftwareengineerinterndataanalytics",
+        "universitycorporationforatmosphericresearchnsfunidatastudentintern",
         "universitycorporationforatmosphericresearchsiparcsundergraduatestudentintern",
         "universitycorporationforatmosphericresearchundergraduateprogramforengineeringres",
         "universityofmiamidatascienceaiintern",
@@ -36869,7 +36883,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 359,
-      "last_ok": "2026-12-05T02:38:11+00:00",
+      "last_ok": "2026-12-05T05:22:56+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -39663,16 +39677,20 @@
         "895261500",
         "895283400",
         "895287500",
+        "895295000",
         "895295400",
+        "895301800",
+        "895347400",
         "895348800",
         "895370100",
         "895370900",
-        "895372500"
+        "895372500",
+        "895393700"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-05T02:38:52+00:00",
+      "last_ok": "2026-12-05T05:23:37+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -40287,7 +40305,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-05T02:38:52+00:00",
+      "last_ok": "2026-12-05T05:23:36+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -40546,7 +40564,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-05T02:38:52+00:00",
+      "last_ok": "2026-12-05T05:23:36+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
@@ -40689,7 +40707,7 @@
     },
     "Vanguard": {
       "last_count": 337,
-      "last_ok": "2026-12-05T02:38:32+00:00",
+      "last_ok": "2026-12-05T05:23:13+00:00",
       "seen": [
         "164647",
         "166007",
