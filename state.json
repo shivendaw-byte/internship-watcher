@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-06T05:00:09+00:00",
+  "last_email": "2026-12-06T14:57:08+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -571,6 +571,7 @@
     "cantorfitzgeraldtechnologyinfrastructureautomationintern",
     "cantorfitzgeraldtechnologyinterndevelopment",
     "capcomdatasciencebusinessanalyticsintern",
+    "capitalbluecrossaiassisteddevelopmentintern",
     "capitalbluecrosscybersecurityintern",
     "capitalbluecrossdataengineeringintern",
     "capitalbluecrossdatascienceanalyticsaiintern",
@@ -1215,6 +1216,7 @@
     "formularyfinancialsoftwareengineerintern",
     "foxtechnologyintern",
     "framatomeaiandsoftwareinnovationintern",
+    "frostsecurityanalystintern",
     "futosoftwareengineerintern",
     "gafmasterdatamanagementintern",
     "galaxycybersecurityintern",
@@ -1589,6 +1591,7 @@
     "insperityrotationaltechnologyintern",
     "insteadsoftwareengineeringintern",
     "insuletcorporationdevopsengineerintern",
+    "intactinsurancespecialtysolutionscybersecurityintern",
     "integratesoftwareengineeringintern",
     "integratesoftwareengineerintern",
     "integrationinnovationi3cybersecurityintern",
@@ -2468,6 +2471,7 @@
     "rfaengineeringdubuqueofficesoftwareengineeringintern",
     "rfsmartsoftwaredeveloperintern",
     "rgareinsurancecompanydataanalystintern",
+    "rgareinsurancecompanyglobaltechnologyintern",
     "rhodaairesearchintern",
     "rhodaaisoftwareengineerinterninference",
     "rhodaaisoftwareengineerinternrhodaplatform",
@@ -2741,6 +2745,7 @@
     "skydioproductdesignengineerintern",
     "skydiosoftwareengineerintern",
     "skydiowirelesshardwareengineerintern",
+    "skyworksdatabaseintern",
     "smithnephewagenticaisoftwareengineeringintern",
     "smithnephewaiengineerinternrd",
     "smithnephewcomputervisionsoftwareengineeringintern",
@@ -3411,7 +3416,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-06T05:00:05+00:00",
+      "last_ok": "2026-12-06T14:57:07+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4509,8 +4514,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 436,
-      "last_ok": "2026-12-06T04:59:29+00:00",
+      "last_count": 435,
+      "last_ok": "2026-12-06T14:56:15+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -7500,8 +7505,8 @@
       ]
     },
     "BlackRock": {
-      "last_count": 278,
-      "last_ok": "2026-11-29T01:47:04+00:00",
+      "last_count": 234,
+      "last_ok": "2026-12-06T14:56:57+00:00",
       "seen": [
         "R241791",
         "R250983",
@@ -7820,6 +7825,7 @@
         "R266164",
         "R266172",
         "R266179",
+        "R266197",
         "R266202",
         "R266203",
         "R266205",
@@ -8170,6 +8176,7 @@
         "R267035",
         "R267036",
         "R267037",
+        "R267039",
         "R267040",
         "R267041",
         "R267046",
@@ -8192,6 +8199,7 @@
         "R267090",
         "R267091",
         "R267094",
+        "R267097",
         "R267098",
         "R267103",
         "R267106",
@@ -8206,9 +8214,12 @@
         "R267120",
         "R267121",
         "R267125",
+        "R267127",
         "R267128",
         "R267130",
+        "R267132",
         "R267139",
+        "R267140",
         "R267142",
         "R267143",
         "R267144",
@@ -8226,6 +8237,7 @@
         "R267163",
         "R267164",
         "R267165",
+        "R267166",
         "R267167",
         "R267168",
         "R267169",
@@ -8261,31 +8273,52 @@
         "R267245",
         "R267250",
         "R267252",
+        "R267253",
         "R267254",
         "R267255",
         "R267256",
         "R267258",
+        "R267262",
         "R267272",
+        "R267275",
         "R267276",
         "R267281",
         "R267297",
         "R267298",
         "R267299",
         "R267300",
+        "R267301",
         "R267307",
+        "R267309",
+        "R267310",
+        "R267312",
         "R267314",
         "R267315",
+        "R267325",
+        "R267326",
         "R267328",
         "R267331",
+        "R267333",
         "R267337",
         "R267341",
         "R267342",
-        "R267343"
+        "R267343",
+        "R267356",
+        "R267360",
+        "R267366",
+        "R267385",
+        "R267386",
+        "R267395",
+        "R267398",
+        "R267399",
+        "R267403",
+        "R267412",
+        "R267416"
       ]
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-06T04:59:20+00:00",
+      "last_ok": "2026-12-06T14:56:08+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -14035,7 +14068,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 273,
-      "last_ok": "2026-12-06T04:58:57+00:00",
+      "last_ok": "2026-12-06T14:55:47+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -24031,7 +24064,7 @@
     },
     "Google": {
       "last_count": 17,
-      "last_ok": "2026-12-06T05:00:03+00:00",
+      "last_ok": "2026-12-06T14:57:04+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -33447,8 +33480,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2042,
-      "last_ok": "2026-12-06T05:00:05+00:00",
+      "last_count": 2047,
+      "last_ok": "2026-12-06T14:57:06+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -34048,6 +34081,7 @@
         "cantorfitzgeraldtechnologyinfrastructureautomationintern",
         "cantorfitzgeraldtechnologyinterndevelopment",
         "capcomdatasciencebusinessanalyticsintern",
+        "capitalbluecrossaiassisteddevelopmentintern",
         "capitalbluecrosscybersecurityintern",
         "capitalbluecrossdataengineeringintern",
         "capitalbluecrossdatascienceanalyticsaiintern",
@@ -34572,6 +34606,7 @@
         "foxtechnologyintern",
         "framatomeaiandsoftwareinnovationintern",
         "freeformsoftwareengineeringintern",
+        "frostsecurityanalystintern",
         "fticonsultingtechnologyintern",
         "futosoftwareengineerintern",
         "gafmasterdatamanagementintern",
@@ -34948,6 +34983,7 @@
         "insperityrotationaltechnologyintern",
         "insteadsoftwareengineeringintern",
         "insuletcorporationdevopsengineerintern",
+        "intactinsurancespecialtysolutionscybersecurityintern",
         "integratesoftwareengineeringintern",
         "integratesoftwareengineerintern",
         "integrationinnovationi3cybersecurityintern",
@@ -35950,6 +35986,7 @@
         "rfaengineeringdubuqueofficesoftwareengineeringintern",
         "rfsmartsoftwaredeveloperintern",
         "rgareinsurancecompanydataanalystintern",
+        "rgareinsurancecompanyglobaltechnologyintern",
         "rhodaairesearchintern",
         "rhodaaisoftwareengineerinterninference",
         "rhodaaisoftwareengineerinternrhodaplatform",
@@ -36235,6 +36272,7 @@
         "skydiosoftwareengineerintern",
         "skydiowirelesshardwareengineerintern",
         "skyworksanalogicdesigncoop",
+        "skyworksdatabaseintern",
         "smithnephewagenticaisoftwareengineeringintern",
         "smithnephewaiengineerinternrd",
         "smithnephewcomputervisionsoftwareengineeringintern",
@@ -36283,6 +36321,7 @@
         "springswindowfashionssoftwareengineeringintern",
         "springswindowfashionstextileengineeringanalyticssoftwareintern",
         "spscommercesoftwareengineerintern",
+        "squarepointcapitalsoftwaredeveloperintern",
         "srcincengineeringintern",
         "srcincmachinelearningengineerintern",
         "standardaeroitanalystintern",
@@ -37131,7 +37170,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 359,
-      "last_ok": "2026-12-06T04:59:37+00:00",
+      "last_ok": "2026-12-06T14:56:23+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -39938,7 +39977,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-06T05:00:04+00:00",
+      "last_ok": "2026-12-06T14:57:05+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -40553,7 +40592,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-06T05:00:04+00:00",
+      "last_ok": "2026-12-06T14:57:05+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -40812,7 +40851,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-06T05:00:04+00:00",
+      "last_ok": "2026-12-06T14:57:05+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
