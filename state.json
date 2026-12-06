@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-05T19:43:39+00:00",
+  "last_email": "2026-12-06T02:00:36+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -794,6 +794,7 @@
     "covestrodigitalrdintern",
     "cowboyspacesoftwareengineeringintern",
     "cranecodataanalyticsinternitprograms",
+    "cranecosoftwareengineerintern",
     "creatifylabsoftwareengineerintern",
     "creativeartistsagencydataanalyticsintern",
     "crowdstrikeairesearchlaunchintern",
@@ -897,6 +898,7 @@
     "draperclassifiedcybersecurityitintern",
     "drapercybereffectsengineeringintern",
     "draperhwilrealtimesimulationintern",
+    "drapermachineintelligenceintern",
     "draperoperationsengineeringintern",
     "drapersimulationengineeringintern",
     "drapersoftwareengineeringdevopsintern",
@@ -2294,6 +2296,7 @@
     "parknationalbankdataengineeringdatascienceintern",
     "parsonsaimlengineerintern",
     "parsonscomputervisionroboticsintern",
+    "parsonsdatascienceintern",
     "parsonsembeddeddeveloperintern",
     "parsonssoftwareengineeringintern",
     "parspecappliedaiengineerintern",
@@ -2460,6 +2463,7 @@
     "revelsoftwareengineerinterntest",
     "revvitysoftwareengineeringinterninvivoimaging",
     "reyesbeveragegroupdatascienceintern",
+    "reyescocacolabottlingdatascienceintern",
     "reyescocacoladatascienceintern",
     "rfaengineeringdubuqueofficesoftwareengineeringintern",
     "rfsmartsoftwaredeveloperintern",
@@ -3183,6 +3187,7 @@
     "usajobsfederalundergraduateresearchfellowshipprogramboulderco",
     "usajobsfederalundergraduateresearchfellowshipprogramgaithersburgmd",
     "usajobsfederalvolunteerlawintern",
+    "usfoodsapplicationdeveloperintern",
     "usinternshipspubliccareerssiteundergraduatebackendsoftwareengineeringi",
     "usinternshipspubliccareerssiteundergraduatefrontendsoftwareengineering",
     "usinternshipspubliccareerssiteundergraduatesoftwaredevelopmentengineer",
@@ -3406,7 +3411,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-05T19:43:37+00:00",
+      "last_ok": "2026-12-06T02:00:35+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4505,7 +4510,7 @@
     },
     "Amazon": {
       "last_count": 436,
-      "last_ok": "2026-12-05T19:42:47+00:00",
+      "last_ok": "2026-12-06T01:59:56+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8280,7 +8285,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-05T19:42:41+00:00",
+      "last_ok": "2026-12-06T01:59:50+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -11245,6 +11250,7 @@
         "R1006937",
         "R1006941",
         "R1006943",
+        "R1006944",
         "R1006946",
         "R1006949",
         "R1006951",
@@ -14028,8 +14034,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 281,
-      "last_ok": "2026-12-05T19:42:21+00:00",
+      "last_count": 280,
+      "last_ok": "2026-12-06T01:59:32+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -21560,14 +21566,21 @@
         "1445461333",
         "1445462133",
         "1445462833",
+        "1445463333",
         "1445464533",
+        "1445465033",
         "1445465733",
+        "1445466333",
+        "1445466533",
         "1445466633",
         "1445467633",
         "1445468333",
         "1445468933",
+        "1445471233",
         "1445472333",
+        "1445473633",
         "1445476033",
+        "1445479333",
         "1445479933",
         "1445482433",
         "1445484733",
@@ -24001,7 +24014,7 @@
     },
     "Google": {
       "last_count": 17,
-      "last_ok": "2026-12-05T19:43:35+00:00",
+      "last_ok": "2026-12-06T02:00:33+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -24052,8 +24065,8 @@
       ]
     },
     "IMF": {
-      "last_count": 14,
-      "last_ok": "2026-12-04T08:44:18+00:00",
+      "last_count": 15,
+      "last_ok": "2026-12-06T02:00:31+00:00",
       "seen": [
         "26-R10002",
         "26-R10005",
@@ -24072,6 +24085,9 @@
         "26-R10073",
         "26-R10076",
         "26-R10080",
+        "26-R10083",
+        "26-R10088",
+        "26-R10095",
         "26-R8965",
         "26-R8967",
         "26-R9210",
@@ -33414,8 +33430,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2038,
-      "last_ok": "2026-12-05T19:43:36+00:00",
+      "last_count": 2042,
+      "last_ok": "2026-12-06T02:00:34+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -34249,6 +34265,7 @@
         "covestrodigitalrdintern",
         "cowboyspacesoftwareengineeringintern",
         "cranecodataanalyticsinternitprograms",
+        "cranecosoftwareengineerintern",
         "creatifylabsoftwareengineerintern",
         "creativeartistsagencydataanalyticsintern",
         "crowdstrikeairesearchlaunchintern",
@@ -34360,6 +34377,7 @@
         "draperclassifiedcybersecurityitintern",
         "drapercybereffectsengineeringintern",
         "draperhwilrealtimesimulationintern",
+        "drapermachineintelligenceintern",
         "draperoperationsengineeringintern",
         "drapersimulationengineeringintern",
         "drapersoftwareengineeringdevopsintern",
@@ -35677,6 +35695,7 @@
         "parknationalbankdataengineeringdatascienceintern",
         "parsonsaimlengineerintern",
         "parsonscomputervisionroboticsintern",
+        "parsonsdatascienceintern",
         "parsonsembeddeddeveloperintern",
         "parsonssoftwareengineeringintern",
         "parspecappliedaiengineerintern",
@@ -35909,6 +35928,7 @@
         "revvityfullstackaideveloperintern",
         "revvitysoftwareengineeringinterninvivoimaging",
         "reyesbeveragegroupdatascienceintern",
+        "reyescocacolabottlingdatascienceintern",
         "reyescocacoladatascienceintern",
         "rfaengineeringdubuqueofficesoftwareengineeringintern",
         "rfsmartsoftwaredeveloperintern",
@@ -36607,6 +36627,7 @@
         "ursamajorsoftwaredevelopmentintern",
         "usaatechnologyintern",
         "usafactsaisoftwareengineeringintern",
+        "usfoodsapplicationdeveloperintern",
         "usinternshipspubliccareerssiteundergraduatebackendsoftwareengineeringintern",
         "usinternshipspubliccareerssiteundergraduatefrontendsoftwareengineeringintern",
         "usinternshipspubliccareerssiteundergraduatesoftwaredevelopmentengineerintestinte",
@@ -37093,7 +37114,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 359,
-      "last_ok": "2026-12-05T19:42:56+00:00",
+      "last_ok": "2026-12-06T02:00:11+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -39900,7 +39921,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-05T19:43:36+00:00",
+      "last_ok": "2026-12-06T02:00:34+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -40515,7 +40536,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-05T19:43:35+00:00",
+      "last_ok": "2026-12-06T02:00:33+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -40774,7 +40795,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-05T19:43:36+00:00",
+      "last_ok": "2026-12-06T02:00:33+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
