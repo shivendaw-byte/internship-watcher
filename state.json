@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-07T02:12:21+00:00",
+  "last_email": "2026-12-07T05:24:50+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -725,6 +725,7 @@
     "clydecompaniesapplicationdevelopmentintern",
     "clydecompaniesbusinessintelligenceintern",
     "clydecompaniescybersecurityintern",
+    "clydecompaniesenterprisebusinesssolutionsintern",
     "cmegroupcyberdefensemonitoringintern",
     "cnainsuranceaiengineeringinterntechnology",
     "cnainsurancecybersecurityinterntechnology",
@@ -2577,6 +2578,7 @@
     "rydersystemitintern",
     "saabsoftwareengineercoop",
     "saabsoftwareengineeringcoop",
+    "saabsystemsengineeringcoop",
     "safransoftwareengineeringintern",
     "sagesuredataoperationsengineerintern",
     "sagesuredatascienceintern",
@@ -3420,7 +3422,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-07T02:12:20+00:00",
+      "last_ok": "2026-12-07T05:24:48+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4518,8 +4520,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 437,
-      "last_ok": "2026-12-07T02:11:45+00:00",
+      "last_count": 436,
+      "last_ok": "2026-12-07T05:24:00+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -7467,6 +7469,8 @@
         "10620584",
         "10620592",
         "10620608",
+        "10620625",
+        "10620626",
         "10620651",
         "10620655",
         "10620657",
@@ -8327,7 +8331,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-07T02:11:37+00:00",
+      "last_ok": "2026-12-07T05:23:52+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -14078,8 +14082,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 275,
-      "last_ok": "2026-12-07T02:11:14+00:00",
+      "last_count": 281,
+      "last_ok": "2026-12-07T05:23:31+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -15728,6 +15732,7 @@
         "1394520433",
         "1394525733",
         "1394528233",
+        "1394580633",
         "1394676933",
         "1394712033",
         "1394773033",
@@ -23434,6 +23439,7 @@
         "1463627333",
         "1463627533",
         "1463675533",
+        "1463693933",
         "695560401",
         "696384101",
         "696385901",
@@ -24085,7 +24091,7 @@
     },
     "Google": {
       "last_count": 17,
-      "last_ok": "2026-12-07T02:12:18+00:00",
+      "last_ok": "2026-12-07T05:24:45+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -33501,8 +33507,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2051,
-      "last_ok": "2026-12-07T02:12:19+00:00",
+      "last_count": 2053,
+      "last_ok": "2026-12-07T05:24:48+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -33952,6 +33958,7 @@
         "blackberrysoftwaredeveloperintern",
         "blackberrysoftwaredevelopmentintern",
         "blackdiamondgroupdataanalystintern",
+        "blackdiamondgroupsoftwareengineerintern",
         "blackhawknetworktechnologyintern",
         "blacksmithsoftwareengineeringintern",
         "blinqlabsjavawebdevelopmentintern",
@@ -34267,6 +34274,7 @@
         "clydecompaniesapplicationdevelopmentintern",
         "clydecompaniesbusinessintelligenceintern",
         "clydecompaniescybersecurityintern",
+        "clydecompaniesenterprisebusinesssolutionsintern",
         "cmegroupcyberdefensemonitoringintern",
         "cnainsuranceaiengineeringinterntechnology",
         "cnainsurancecybersecurityinterntechnology",
@@ -36122,6 +36130,7 @@
         "rydersystemitintern",
         "saabsoftwareengineercoop",
         "saabsoftwareengineeringcoop",
+        "saabsystemsengineeringcoop",
         "safransoftwareengineeringintern",
         "sagesuredataoperationsengineerintern",
         "sagesuredatascienceintern",
@@ -37195,8 +37204,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 359,
-      "last_ok": "2026-12-07T02:11:52+00:00",
+      "last_count": 358,
+      "last_ok": "2026-12-07T05:24:10+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -39864,6 +39873,7 @@
         "894276400",
         "894277500",
         "894285600",
+        "894286300",
         "894289700",
         "894293600",
         "894324000",
@@ -39914,6 +39924,7 @@
         "894581200",
         "894586400",
         "894618500",
+        "894642400",
         "894643000",
         "894643100",
         "894647100",
@@ -39923,6 +39934,7 @@
         "894657700",
         "894662800",
         "894666000",
+        "894683200",
         "894692700",
         "894697600",
         "894701600",
@@ -39941,9 +39953,11 @@
         "894771700",
         "894778000",
         "894778100",
+        "894781800",
         "894813600",
         "894818300",
         "894827300",
+        "894832700",
         "894840000",
         "894843600",
         "894844900",
@@ -39956,12 +39970,16 @@
         "894929100",
         "894938800",
         "894949400",
+        "894950500",
+        "894962000",
+        "894980100",
         "894985100",
         "895034700",
         "895034900",
         "895041600",
         "895042400",
         "895055000",
+        "895063200",
         "895067400",
         "895072400",
         "895078200",
@@ -39979,6 +39997,8 @@
         "895136800",
         "895140300",
         "895146600",
+        "895148100",
+        "895148400",
         "895168100",
         "895193300",
         "895225000",
@@ -39988,22 +40008,34 @@
         "895237200",
         "895241400",
         "895261500",
+        "895262100",
+        "895281000",
         "895283400",
         "895287500",
+        "895291800",
         "895295000",
         "895295400",
         "895301800",
+        "895310400",
+        "895315700",
+        "895315900",
+        "895330700",
+        "895332800",
+        "895344100",
         "895347400",
         "895348800",
+        "895359100",
         "895370100",
         "895370900",
         "895372500",
-        "895393700"
+        "895378200",
+        "895393700",
+        "895399700"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-07T02:12:19+00:00",
+      "last_ok": "2026-12-07T05:24:47+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -40618,7 +40650,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-07T02:12:18+00:00",
+      "last_ok": "2026-12-07T05:24:46+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -40877,7 +40909,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-07T02:12:19+00:00",
+      "last_ok": "2026-12-07T05:24:47+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
