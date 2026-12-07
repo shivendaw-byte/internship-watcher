@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-06T19:43:56+00:00",
+  "last_email": "2026-12-07T02:12:21+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -203,6 +203,7 @@
     "americanfidelitysoftwaredeveloperinnovationintern",
     "americofinanciallifeandannuityartificialintelligenceintern",
     "americofinanciallifeandannuitysoftwaredevelopmentintern",
+    "americowereinthisforlifecybersecurityintern",
     "amperesandaimlengineerintern",
     "amperesandtechnicalprogrammanagerintern",
     "amperitysoftwaredevelopmentengineerintern",
@@ -679,6 +680,7 @@
     "cincinnatichildrenshospitalandmedicalcentersoftwareengineerintern",
     "cincinnatichildrenshospitalandmedicalcenterstudentiisecurityanalystint",
     "cintasitengineerinterncustomerchannels",
+    "cintasitinternsecuritygovernanceriskcompliance",
     "cintasitotsoftwareengineerintern",
     "cintasotsoftwareengineerinternit",
     "cirruslogicappliedaiengineeringintern",
@@ -1816,6 +1818,7 @@
     "lightwondersoftwareengineeringintern",
     "lightwondersoftwareengineerintern",
     "lincolninternationalwomeninfinanceworkshopdeadlineoct30",
+    "lindsaycybersecurityintern",
     "linkedinsoftwareengineerintern",
     "linkedinsoftwareengineerinternfirstplay",
     "linkupmemberoftechnicalstaffintern",
@@ -2655,6 +2658,7 @@
     "selectiveinsurancecompanyofamericaitcommerciallinesintern",
     "selectiveinsurancecompanyofamericaitinformationmanagementintern",
     "selectiveinsuranceitinformationmanagementintern",
+    "semianalysisaitokenomicsintern",
     "semianalysisdataengineerintern",
     "sentineltechnologiessocintern",
     "sephoraaiautomationinternwmsdcsystems",
@@ -3416,7 +3420,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-06T19:43:54+00:00",
+      "last_ok": "2026-12-07T02:12:20+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4514,8 +4518,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 435,
-      "last_ok": "2026-12-06T19:43:14+00:00",
+      "last_count": 437,
+      "last_ok": "2026-12-07T02:11:45+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -7466,6 +7470,11 @@
         "10620651",
         "10620655",
         "10620657",
+        "10620681",
+        "10620682",
+        "10620683",
+        "10620684",
+        "10620685",
         "10620733",
         "10621038",
         "10621039",
@@ -8318,7 +8327,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-06T19:43:07+00:00",
+      "last_ok": "2026-12-07T02:11:37+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -10913,6 +10922,7 @@
         "R1005857",
         "R1005859",
         "R1005862",
+        "R1005866",
         "R1005868",
         "R1005869",
         "R1005871",
@@ -14068,8 +14078,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 273,
-      "last_ok": "2026-12-06T19:42:47+00:00",
+      "last_count": 275,
+      "last_ok": "2026-12-07T02:11:14+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -23008,13 +23018,22 @@
         "1455380733",
         "1455380933",
         "1455381433",
+        "1455381733",
         "1455382333",
+        "1455382633",
         "1455383733",
+        "1455384133",
+        "1455385333",
+        "1455385533",
         "1455385833",
         "1455386133",
         "1455386333",
         "1455386733",
+        "1455388733",
         "1455388833",
+        "1455389133",
+        "1455389333",
+        "1455389733",
         "1455389933",
         "1455391333",
         "1455392733",
@@ -23414,6 +23433,7 @@
         "1463626533",
         "1463627333",
         "1463627533",
+        "1463675533",
         "695560401",
         "696384101",
         "696385901",
@@ -24065,7 +24085,7 @@
     },
     "Google": {
       "last_count": 17,
-      "last_ok": "2026-12-06T19:43:51+00:00",
+      "last_ok": "2026-12-07T02:12:18+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -33481,8 +33501,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2047,
-      "last_ok": "2026-12-06T19:43:54+00:00",
+      "last_count": 2051,
+      "last_ok": "2026-12-07T02:12:19+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -33671,6 +33691,7 @@
         "americanfidelitysoftwaredeveloperinnovationintern",
         "americofinanciallifeandannuityartificialintelligenceintern",
         "americofinanciallifeandannuitysoftwaredevelopmentintern",
+        "americowereinthisforlifecybersecurityintern",
         "amperesandaimlengineerintern",
         "amperesandtechnicalprogrammanagerintern",
         "amperitysoftwaredevelopmentengineerintern",
@@ -33930,6 +33951,7 @@
         "blackberryapplicationengineeringstudentintern",
         "blackberrysoftwaredeveloperintern",
         "blackberrysoftwaredevelopmentintern",
+        "blackdiamondgroupdataanalystintern",
         "blackhawknetworktechnologyintern",
         "blacksmithsoftwareengineeringintern",
         "blinqlabsjavawebdevelopmentintern",
@@ -34202,6 +34224,7 @@
         "cincinnatichildrenshospitalandmedicalcentersoftwareengineerintern",
         "cincinnatichildrenshospitalandmedicalcenterstudentiisecurityanalystintern",
         "cintasitengineerinterncustomerchannels",
+        "cintasitinternsecuritygovernanceriskcompliance",
         "cintasitotsoftwareengineerintern",
         "cintasotsoftwareengineerinternit",
         "cirruslogicappliedaiengineeringintern",
@@ -35234,6 +35257,7 @@
         "lightmatterlaserfirmwareintern",
         "lightwondersoftwareengineeringintern",
         "lightwondersoftwareengineerintern",
+        "lindsaycybersecurityintern",
         "linkedinsoftwareengineerintern",
         "linkedinsoftwareengineerinternfirstplay",
         "linkupmemberoftechnicalstaffintern",
@@ -36179,6 +36203,7 @@
         "selectiveinsurancecompanyofamericaitcommerciallinesintern",
         "selectiveinsurancecompanyofamericaitinformationmanagementintern",
         "selectiveinsuranceitinformationmanagementintern",
+        "semianalysisaitokenomicsintern",
         "semianalysisdataengineerintern",
         "semtechdigitalicdesignintern",
         "semtechfirmwareintern",
@@ -37171,7 +37196,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 359,
-      "last_ok": "2026-12-06T19:43:24+00:00",
+      "last_ok": "2026-12-07T02:11:52+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -39978,7 +40003,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-06T19:43:53+00:00",
+      "last_ok": "2026-12-07T02:12:19+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -40593,7 +40618,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-06T19:43:52+00:00",
+      "last_ok": "2026-12-07T02:12:18+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -40852,7 +40877,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-06T19:43:52+00:00",
+      "last_ok": "2026-12-07T02:12:19+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
