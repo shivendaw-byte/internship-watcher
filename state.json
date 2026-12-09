@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-09T07:51:28+00:00",
+  "last_email": "2026-12-09T08:45:11+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -970,6 +970,7 @@
     "elilillyandcompanytechnologyintern",
     "elireaidatascienceconsultinginternknowledgegraphsenterprisedata",
     "emcinsurancecybersecurityintern",
+    "emersonelectriccloudsoftwareengineerintern",
     "emersonelectrichardwareengineeringinterndigital",
     "emersonelectricsoftwareengineercoop",
     "emersonelectricsoftwareengineeringintern",
@@ -3505,7 +3506,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-09T07:51:26+00:00",
+      "last_ok": "2026-12-09T08:45:09+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4603,8 +4604,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 428,
-      "last_ok": "2026-12-09T07:50:42+00:00",
+      "last_count": 427,
+      "last_ok": "2026-12-09T08:44:21+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8470,7 +8471,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-09T07:50:36+00:00",
+      "last_ok": "2026-12-09T08:44:13+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -10465,6 +10466,7 @@
         "R1004313",
         "R1004315",
         "R1004316",
+        "R1004318",
         "R1004319",
         "R1004320",
         "R1004321",
@@ -11552,6 +11554,8 @@
         "R1007158",
         "R1007163",
         "R1007166",
+        "R1007167",
+        "R1007168",
         "R1007172",
         "R1007177",
         "R1007194",
@@ -14335,7 +14339,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 283,
-      "last_ok": "2026-12-09T07:50:11+00:00",
+      "last_ok": "2026-12-09T08:43:51+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -24482,7 +24486,7 @@
     },
     "Google": {
       "last_count": 16,
-      "last_ok": "2026-12-09T07:51:24+00:00",
+      "last_ok": "2026-12-09T08:44:59+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -33898,8 +33902,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2075,
-      "last_ok": "2026-12-09T07:51:26+00:00",
+      "last_count": 2076,
+      "last_ok": "2026-12-09T08:45:09+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -34932,6 +34936,7 @@
         "elilillyandcompanytechnologyintern",
         "elireaidatascienceconsultinginternknowledgegraphsenterprisedata",
         "emcinsurancecybersecurityintern",
+        "emersonelectriccloudsoftwareengineerintern",
         "emersonelectrichardwareengineeringinterndigital",
         "emersonelectricsoftwareengineercoop",
         "emersonelectricsoftwareengineeringintern",
@@ -37676,7 +37681,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 357,
-      "last_ok": "2026-12-09T07:50:49+00:00",
+      "last_ok": "2026-12-09T08:44:33+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -40562,7 +40567,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-09T07:51:25+00:00",
+      "last_ok": "2026-12-09T08:45:00+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -41177,7 +41182,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 78,
-      "last_ok": "2026-12-09T07:51:25+00:00",
+      "last_ok": "2026-12-09T08:45:00+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -41436,7 +41441,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-09T07:51:25+00:00",
+      "last_ok": "2026-12-09T08:45:00+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
