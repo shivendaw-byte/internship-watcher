@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-13T10:57:54+00:00",
+  "last_email": "2026-12-14T02:59:59+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -435,6 +435,7 @@
     "baskmachinelearningengineeringintern",
     "basksoftwareengineeringintern",
     "bayesianhealthdatascienceintern",
+    "bbraungroupsoftwareengineeringintern",
     "bedrockroboticsbehaviormachinelearningengineerinternworldmodels",
     "bedrockroboticsbehaviormlengineerinternlearnedmanipulationpolicies",
     "bedrockroboticsonboardinfrastructureengineerinternmlinference",
@@ -648,6 +649,7 @@
     "cariadengineer1internvlaplanningandcontroldeployment",
     "cariadengineeriinternvladata",
     "cariadengineerinternvlatriageinfrastructureoptimization",
+    "carmaxtechnologyinternautofinance",
     "carmaxtechnologyinternautofinancecredit",
     "carnegiemellonseienablingedgeintelligenceintern",
     "carnegiemellonuniversityadvancedcomputinglabintern",
@@ -793,6 +795,7 @@
     "conductoraisoftwareengineerintern",
     "coniferhealthsolutionsbideveloperintern",
     "connectprepdataanalystintern",
+    "connellypartnersdataanalyticsintern",
     "conocophillipsinformationtechnologyintern",
     "constellationbrandsaiautomationengineeringintern",
     "constellationbrandsaienablementintern",
@@ -843,6 +846,8 @@
     "cranecosoftwareengineerintern",
     "creatifylabsoftwareengineerintern",
     "creativeartistsagencydataanalyticsintern",
+    "crocsandheydudebusinessintelligenceintern",
+    "crocsandheydudecybersecurityintern",
     "crowdstrikeairesearchlaunchintern",
     "crowdstrikeinsiderriskengineeringintern",
     "crowdstrikeintelligenceintern",
@@ -914,6 +919,7 @@
     "disneyproducttechnologysoftwareengineeringintern",
     "disneysoftwareengineeringintern",
     "divcowestaiintern",
+    "divergenttechnologiesbusinessintelligenceintern",
     "divergenttechnologiesproductionbusinessintelligenceintern",
     "diversifiedgasoilcorporationinformationtechnologyintern",
     "dlhcorporationaitechnologysupportintern",
@@ -1120,6 +1126,7 @@
     "fab2infrastructuresoftwareengineeringintern",
     "fab2rustsoftwareengineeringinternchipdesigntools",
     "fabridevopsitcybersecurityintern",
+    "fanaticspeopleintelligenceintern",
     "farmersmutualhailaiintern",
     "farmersmutualhailapplicationadministratorintern",
     "farmersmutualhaildataarchitectintern",
@@ -1578,6 +1585,7 @@
     "hypercubicfoundingsoftwareengineerinternbackend",
     "hyphenatesoftwareengineeringintern",
     "hyundaimotorcompanyadasperceptionmachinelearningengineeringintern",
+    "hyundaimotorcompanyadasperceptionmlengineeringintern",
     "hyundaimotorcompanyadassoftwareengineerintern",
     "hyundaimotorcompanymobileappvalidationintern",
     "hyundaimotorcompanyuxprototypeintern",
@@ -1986,6 +1994,7 @@
     "luxaeternasoftwareengineeringinterngroundoperations",
     "lyncoproductsfrontenddevelopmentintern",
     "lyteaisoftwareengineeringintern",
+    "m3insurancesolutionscybersecurityintern",
     "m3usaaiengineeringintern",
     "m3usaqualityengineeringinternsdet",
     "mach9perceptionintern",
@@ -2061,6 +2070,7 @@
     "membersolutionssoftwareengineerintern",
     "memxdataengineerintern",
     "memxinformationsecurityintern",
+    "menashacorporationdataanalystintern",
     "menashacorporationdataanalyticsintern",
     "merckdataaiandgenomesciencesfoundationmodelsintern",
     "merckdataaiandgenomesciencesintern",
@@ -2879,8 +2889,10 @@
     "shureembeddedsoftwareintern",
     "siemensagenticanalyticsdataintern",
     "siemensdigitalindustriessoftwarestrategicstudentprogramdigitalenterpri",
+    "siemensdigitalindustriessoftwarestrategicstudentprogramsoftwaredevelop",
     "siemenspythonbackenddeveloperinternenergyflexibilityplatform",
     "siemenssoftwareengineerintern",
+    "siemenssoftwarequalityassuranceinternebs",
     "sierranevadacorporationcybersecurityanalystintern",
     "sierranevadacorporationdevopsengineerintern",
     "sierranevadacorporationfirmwareengineeringintern",
@@ -3070,6 +3082,7 @@
     "tcenergyintelligentoperationstechnologyintern",
     "tcomsoftwareengineerintern",
     "tdwilliamsonengineeringintern",
+    "teconnectivityproductmanagementintern",
     "tencentdatascienceintern",
     "tencentgameresearchdevelopmentinternengineresearch",
     "tencenthunyuanmultimodalalgorithmresearcherinternomnimodal",
@@ -3306,6 +3319,7 @@
     "underwriterslaboratoriesdatascienceintern",
     "unisyssoftwareengineerintern",
     "unitededucatorsdatascientistintern",
+    "unitedimagingaiengineerintern",
     "unitedparcelserviceupsinformationsecurityintern",
     "unitedwholesalemortgagetechnologyinternprogram",
     "unitymachinelearningengineerintern",
@@ -3650,7 +3664,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-13T10:57:52+00:00",
+      "last_ok": "2026-12-14T02:59:58+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4748,8 +4762,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 422,
-      "last_ok": "2026-12-13T10:57:20+00:00",
+      "last_count": 420,
+      "last_ok": "2026-12-14T02:59:18+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8686,7 +8700,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-13T10:57:14+00:00",
+      "last_ok": "2026-12-14T02:59:07+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -14679,7 +14693,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 274,
-      "last_ok": "2026-12-13T10:56:48+00:00",
+      "last_ok": "2026-12-14T02:58:44+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25083,7 +25097,7 @@
     },
     "Google": {
       "last_count": 15,
-      "last_ok": "2026-12-13T10:57:51+00:00",
+      "last_ok": "2026-12-14T02:59:56+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -25135,7 +25149,7 @@
     },
     "IMF": {
       "last_count": 22,
-      "last_ok": "2026-12-13T10:57:50+00:00",
+      "last_ok": "2026-12-14T02:59:55+00:00",
       "seen": [
         "26-R10002",
         "26-R10005",
@@ -34508,8 +34522,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2153,
-      "last_ok": "2026-12-13T10:57:52+00:00",
+      "last_count": 2166,
+      "last_ok": "2026-12-14T02:59:58+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -34948,6 +34962,7 @@
         "baskmachinelearningengineeringintern",
         "basksoftwareengineeringintern",
         "bayesianhealthdatascienceintern",
+        "bbraungroupsoftwareengineeringintern",
         "bedrockroboticsbehaviormachinelearningengineerinternworldmodels",
         "bedrockroboticsbehaviormlengineerinternlearnedmanipulationpolicies",
         "bedrockroboticsonboardinfrastructureengineerinternmlinference",
@@ -35181,6 +35196,7 @@
         "cariadengineer1internvlaplanningandcontroldeployment",
         "cariadengineeriinternvladata",
         "cariadengineerinternvlatriageinfrastructureoptimization",
+        "carmaxtechnologyinternautofinance",
         "carmaxtechnologyinternautofinancecredit",
         "carnegiemellonseienablingedgeintelligencee2iintern",
         "carnegiemellonuniversityadvancedcomputinglabintern",
@@ -35337,6 +35353,7 @@
         "conductoraisoftwareengineerintern",
         "coniferhealthsolutionsbideveloperintern",
         "connectprepdataanalystintern",
+        "connellypartnersdataanalyticsintern",
         "conocophillipsinformationtechnologyintern",
         "constellationbrandsaiautomationengineeringintern",
         "constellationbrandsaienablementintern",
@@ -35388,6 +35405,8 @@
         "cranecosoftwareengineerintern",
         "creatifylabsoftwareengineerintern",
         "creativeartistsagencydataanalyticsintern",
+        "crocsandheydudebusinessintelligenceintern",
+        "crocsandheydudecybersecurityintern",
         "crowdstrikeairesearchlaunchintern",
         "crowdstrikeinsiderriskengineeringintern",
         "crowdstrikeintelligenceintern",
@@ -35470,6 +35489,7 @@
         "disneysoftwareengineerinternpipelineinfrastructure",
         "disneysystemsengineerinterndataservices",
         "divcowestaiintern",
+        "divergenttechnologiesbusinessintelligenceintern",
         "divergenttechnologiesproductionbusinessintelligenceintern",
         "diversifiedgasoilcorporationinformationtechnologyintern",
         "dlhcorporationaitechnologysupportintern",
@@ -35641,6 +35661,7 @@
         "fab2infrastructuresoftwareengineeringintern",
         "fab2rustsoftwareengineeringinternchipdesigntools",
         "fabridevopsitcybersecurityintern",
+        "fanaticspeopleintelligenceintern",
         "farmersmutualhailaiintern",
         "farmersmutualhailapplicationadministratorintern",
         "farmersmutualhaildataarchitectintern",
@@ -35990,6 +36011,7 @@
         "hyperlightsoftwareengineerintern",
         "hyphenatesoftwareengineeringintern",
         "hyundaimotorcompanyadasperceptionmachinelearningengineeringintern",
+        "hyundaimotorcompanyadasperceptionmlengineeringintern",
         "hyundaimotorcompanyadassoftwareengineerintern",
         "hyundaimotorcompanymobileappvalidationintern",
         "hyundaimotorcompanyuxprototypeintern",
@@ -36435,6 +36457,7 @@
         "lyftsoftwareengineerinterntestautomation",
         "lyncoproductsfrontenddevelopmentintern",
         "lyteaisoftwareengineeringintern",
+        "m3insurancesolutionscybersecurityintern",
         "m3usaaiengineeringintern",
         "m3usaaiengineeringinternremote",
         "m3usaqualityengineeringinternsdet",
@@ -36513,6 +36536,7 @@
         "membersolutionssoftwareengineerintern",
         "memxdataengineerintern",
         "memxinformationsecurityintern",
+        "menashacorporationdataanalystintern",
         "menashacorporationdataanalyticsintern",
         "merckdataaiandgenomesciencesfoundationmodelsintern",
         "merckdataaiandgenomesciencesintern",
@@ -37430,8 +37454,10 @@
         "shureembeddedsoftwareintern",
         "siemensagenticanalyticsdataintern",
         "siemensdigitalindustriessoftwarestrategicstudentprogramdigitalenterprisesoftware",
+        "siemensdigitalindustriessoftwarestrategicstudentprogramsoftwaredevelopmentintern",
         "siemenspythonbackenddeveloperinternenergyflexibilityplatform",
         "siemenssoftwareengineerintern",
+        "siemenssoftwarequalityassuranceinternebs",
         "sierranevadacorporationcybersecurityanalystintern",
         "sierranevadacorporationdevopsengineerintern",
         "sierranevadacorporationfirmwareengineeringintern",
@@ -37628,6 +37654,7 @@
         "tcenergyintelligentoperationstechnologyintern",
         "tcomsoftwareengineerintern",
         "tdwilliamsonengineeringintern",
+        "teconnectivityproductmanagementintern",
         "tecsysdeveloperintern",
         "teledynetechnologiesincorporatedsoftwareengineerintern",
         "telusdigitalsoftwareengineeringcoop",
@@ -37909,6 +37936,7 @@
         "underwriterslaboratoriesdatascienceintern",
         "unisyssoftwareengineerintern",
         "unitededucatorsdatascientistintern",
+        "unitedimagingaiengineerintern",
         "unitedparcelserviceupsinformationsecurityintern",
         "unitedwholesalemortgagetechnologyinternprogram",
         "unitymachinelearningengineerintern",
@@ -38426,7 +38454,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 483,
-      "last_ok": "2026-12-13T10:57:27+00:00",
+      "last_ok": "2026-12-14T02:59:27+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -41611,7 +41639,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-13T10:57:52+00:00",
+      "last_ok": "2026-12-14T02:59:57+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -42226,7 +42254,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 80,
-      "last_ok": "2026-12-13T10:57:51+00:00",
+      "last_ok": "2026-12-14T02:59:57+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -42529,7 +42557,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-13T10:57:52+00:00",
+      "last_ok": "2026-12-14T02:59:57+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
