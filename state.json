@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-16T05:43:32+00:00",
+  "last_email": "2026-12-16T10:41:27+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -695,6 +695,7 @@
     "caterpillarcorporateinternautonomyintelligentsystemsengineering",
     "caterpillarcorporateinterndigitalandanalytics",
     "caterpillarinformationtechnologyintern",
+    "catholiccharitiesofthearchdiocesedevelopmentanalyticsinternfunddevelop",
     "cboeglobalmarketsdatapipelineengineerintern",
     "cboeglobalmarketsdevopsintern",
     "cboeglobalmarketslinuxengineerintern",
@@ -804,6 +805,8 @@
     "cognexsoftwareengineerintern",
     "cohensteersassociateinterninformationsecurity",
     "cohesitysoftwareengineeringintern",
+    "cohnreznickbackenddeveloperintern",
+    "cohnreznickfrontenddeveloperintern",
     "coinbaseanalyticsengineerintern",
     "coinbasedataengineerintern",
     "coinbasedatascienceinternstrategyexecutionanalyticsplatform",
@@ -849,6 +852,7 @@
     "copartsoftwareengineerintern",
     "copartvulnerabilitymanagementengineeringintern",
     "copelandinformationtechnologyintern",
+    "corcepttherapeuticsbiostatisticsintern",
     "corcepttherapeuticsdatascienceengineeringinternmarketplanningoperation",
     "corgansoftwaredevelopmentintern",
     "cornerstonepartnersaiandautomationintern",
@@ -2932,6 +2936,7 @@
     "semianalysisaitokenomicsintern",
     "semianalysisdataengineerintern",
     "sentineltechnologiessocintern",
+    "sephoraaianalystinternmerchandising",
     "sephoraaiautomationinternwmsdcsystems",
     "sephoraaidistributionanalyticsintern",
     "sephoraaiplatforminfrastructureinterntechnology",
@@ -3032,6 +3037,7 @@
     "skyworksdatabaseintern",
     "skyworksrisc5processingintern",
     "skyworksvalidationautomationintern",
+    "smartsheetjobadsrevenueoperationsanalyticsintern",
     "smartsheetjobadssoftwareengineeringinternagentengineering",
     "smartsheetjobadssoftwareengineeringinternaiexperienceteam",
     "smartsheetjobadssoftwareengineeringinternknowledgegraph",
@@ -3786,7 +3792,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-16T05:43:30+00:00",
+      "last_ok": "2026-12-16T10:41:24+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4884,8 +4890,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 416,
-      "last_ok": "2026-12-16T05:42:52+00:00",
+      "last_count": 415,
+      "last_ok": "2026-12-16T10:40:34+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8897,7 +8903,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-16T05:42:45+00:00",
+      "last_ok": "2026-12-16T10:40:26+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -14979,8 +14985,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 272,
-      "last_ok": "2026-12-16T05:42:24+00:00",
+      "last_count": 274,
+      "last_ok": "2026-12-16T10:40:01+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -23069,6 +23075,7 @@
         "1448970533",
         "1448972733",
         "1448979233",
+        "1448993933",
         "1448999333",
         "1448999433",
         "1449000733",
@@ -24810,6 +24817,12 @@
         "1466531033",
         "1466537333",
         "1466541133",
+        "1466589533",
+        "1466642133",
+        "1466676033",
+        "1466695633",
+        "1466697733",
+        "1466700433",
         "695560401",
         "696384101",
         "696385901",
@@ -25486,7 +25499,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-16T05:43:28+00:00",
+      "last_ok": "2026-12-16T10:41:21+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -34911,8 +34924,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2249,
-      "last_ok": "2026-12-16T05:43:29+00:00",
+      "last_count": 2253,
+      "last_ok": "2026-12-16T10:41:23+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -35637,6 +35650,7 @@
         "caterpillarcorporateinternautonomyintelligentsystemsengineering",
         "caterpillarcorporateinterndigitalandanalytics",
         "caterpillarinformationtechnologyintern",
+        "catholiccharitiesofthearchdiocesedevelopmentanalyticsinternfunddevelopment",
         "cboeglobalmarketsdatapipelineengineerintern",
         "cboeglobalmarketsdevopsintern",
         "cboeglobalmarketslinuxengineerintern",
@@ -35757,6 +35771,8 @@
         "cognexsoftwareengineerintern",
         "cohensteersassociateinterninformationsecurity",
         "cohesitysoftwareengineeringintern",
+        "cohnreznickbackenddeveloperintern",
+        "cohnreznickfrontenddeveloperintern",
         "coinbaseanalyticsengineerintern",
         "coinbasedataengineerintern",
         "coinbasedatascienceinternstrategyexecutionanalyticsplatform",
@@ -35802,6 +35818,7 @@
         "copartsoftwareengineerintern",
         "copartvulnerabilitymanagementengineeringintern",
         "copelandinformationtechnologyintern",
+        "corcepttherapeuticsbiostatisticsintern",
         "corcepttherapeuticsdatascienceengineeringinternmarketplanningoperations",
         "corgansoftwaredevelopmentintern",
         "cornerstonepartnersaiandautomationintern",
@@ -36775,6 +36792,7 @@
         "klasoftwareengineerinterntoolinganalyticsautomation",
         "klasoftwareintern",
         "klaviyosoftwareengineerintern",
+        "klickassociateanalystintern",
         "klickassociatedatasolutionsconsultantintern",
         "knowbe4softwareengineerintern",
         "kochindustriesdigitaltechnologydataintern",
@@ -37893,6 +37911,7 @@
         "semtechdigitalicdesignintern",
         "semtechfirmwareintern",
         "sentineltechnologiessocintern",
+        "sephoraaianalystinternmerchandising",
         "sephoraaiautomationinternwmsdcsystems",
         "sephoraaidistributionanalyticsintern",
         "sephoraaiplatforminfrastructureinterntechnology",
@@ -37995,6 +38014,7 @@
         "skyworksdatabaseintern",
         "skyworksrisc5processingintern",
         "skyworksvalidationautomationintern",
+        "smartsheetjobadsrevenueoperationsanalyticsintern",
         "smartsheetjobadssoftwareengineeringinternagentengineering",
         "smartsheetjobadssoftwareengineeringinternaiexperienceteam",
         "smartsheetjobadssoftwareengineeringinternknowledgegraph",
@@ -38989,7 +39009,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 491,
-      "last_ok": "2026-12-16T05:43:02+00:00",
+      "last_ok": "2026-12-16T10:40:42+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -42249,7 +42269,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-16T05:43:29+00:00",
+      "last_ok": "2026-12-16T10:41:22+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -42864,7 +42884,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 80,
-      "last_ok": "2026-12-16T05:43:28+00:00",
+      "last_ok": "2026-12-16T10:41:22+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -43167,7 +43187,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-16T05:43:28+00:00",
+      "last_ok": "2026-12-16T10:41:22+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
