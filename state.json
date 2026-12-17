@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-17T04:00:53+00:00",
+  "last_email": "2026-12-17T12:09:39+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -789,6 +789,7 @@
     "civildesigngisdatascienceintern",
     "clariosforwarddeployedengineeringintern",
     "clariositdigitalaiintern",
+    "clariosoftwareengineerintern",
     "claysoftwareengineeringintern",
     "cleanharborssoftwarefieldtechnologyintern",
     "cleracomputervisionroboticsintern",
@@ -2464,6 +2465,7 @@
     "nvidiacompilersoftwareengineerintern",
     "nvidiadeeplearningcomputerarchitectureintern",
     "nvidiadeeplearningintern",
+    "nvidiadeveloperrelationsinternphysicalai",
     "nvidiadevelopertechnologyintern",
     "nvidiadevelopertechnologyinternai",
     "nvidiadifferentiablesimulationresearchintern",
@@ -2656,6 +2658,7 @@
     "ptcfullstackengineeringinternclouddatamanagement",
     "ptconshapeperformanceengineeringintern",
     "ptconshapeqaintern",
+    "ptconshapesecurityengineeringintern",
     "ptconshapesysopsintern",
     "ptcsitereliabilityengineeringinternonshape",
     "ptcsoftwareengineerintern",
@@ -3087,7 +3090,15 @@
     "smartsheetjobadssoftwareengineeringinternvsactual",
     "smartsheetjobadssoftwareengineerinterncreateonboardinglearningteam",
     "smartsheetjobadssoftwareengineerinternfindteam",
+    "smartsheetrevenueoperationsanalyticsintern",
+    "smartsheetsoftwareengineeringinternagentengineering",
+    "smartsheetsoftwareengineeringinternaiexperienceteam",
+    "smartsheetsoftwareengineeringinternknowledgegraph",
+    "smartsheetsoftwareengineeringinternresourcemanagementteam",
     "smartsheetsoftwareengineeringinternsubscriptionsteam",
+    "smartsheetsoftwareengineeringinterntableteam",
+    "smartsheetsoftwareengineeringinternvsactual",
+    "smartsheetsoftwareengineerinterncreateonboardinglearningteam",
     "smithnephewagenticaisoftwareengineeringintern",
     "smithnephewaiengineerinternrd",
     "smithnephewcomputervisionsoftwareengineeringintern",
@@ -3845,7 +3856,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-17T04:00:51+00:00",
+      "last_ok": "2026-12-17T12:09:37+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4943,8 +4954,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 421,
-      "last_ok": "2026-12-17T04:00:14+00:00",
+      "last_count": 419,
+      "last_ok": "2026-12-17T12:08:53+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8167,6 +8178,7 @@
         "10631549",
         "10631567",
         "10631590",
+        "10631666",
         "3071340",
         "3088741",
         "3104589",
@@ -8995,7 +9007,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-17T04:00:05+00:00",
+      "last_ok": "2026-12-17T12:08:46+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -12310,6 +12322,7 @@
         "R1007667",
         "R1007669",
         "R1007672",
+        "R1007677",
         "R1007680",
         "R1007685",
         "R1007708",
@@ -15114,8 +15127,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 264,
-      "last_ok": "2026-12-17T03:59:42+00:00",
+      "last_count": 265,
+      "last_ok": "2026-12-17T12:08:24+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25032,6 +25045,9 @@
         "1467035333",
         "1467044733",
         "1467046433",
+        "1467073533",
+        "1467077633",
+        "1467181233",
         "695560401",
         "696384101",
         "696385901",
@@ -25724,7 +25740,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-17T04:00:48+00:00",
+      "last_ok": "2026-12-17T12:09:35+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35149,8 +35165,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2289,
-      "last_ok": "2026-12-17T04:00:50+00:00",
+      "last_count": 2284,
+      "last_ok": "2026-12-17T12:09:36+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -35978,6 +35994,7 @@
         "civildesigngisdatascienceintern",
         "clariosforwarddeployedengineeringintern",
         "clariositdigitalaiintern",
+        "clariosoftwareengineerintern",
         "claysoftwareengineeringintern",
         "cleanharborssoftwarefieldtechnologyintern",
         "cleracomputervisionroboticsintern",
@@ -37577,6 +37594,7 @@
         "nvidiadeeplearningcomputerarchitectureintern",
         "nvidiadeeplearningintern",
         "nvidiadeeplearningsoftwareengineerintern",
+        "nvidiadeveloperrelationsinternphysicalai",
         "nvidiadevelopertechnologyintern",
         "nvidiadevelopertechnologyinternai",
         "nvidiadifferentiablesimulationresearchintern",
@@ -37789,6 +37807,7 @@
         "ptcfullstackengineeringinternclouddatamanagementcad",
         "ptconshapeperformanceengineeringintern",
         "ptconshapeqaintern",
+        "ptconshapesecurityengineeringintern",
         "ptconshapesysopsintern",
         "ptcsitereliabilityengineeringinternonshape",
         "ptcsoftwareengineerintern",
@@ -38285,7 +38304,15 @@
         "smartsheetjobadssoftwareengineeringinternvsactual",
         "smartsheetjobadssoftwareengineerinterncreateonboardinglearningteam",
         "smartsheetjobadssoftwareengineerinternfindteam",
+        "smartsheetrevenueoperationsanalyticsintern",
+        "smartsheetsoftwareengineeringinternagentengineering",
+        "smartsheetsoftwareengineeringinternaiexperienceteam",
+        "smartsheetsoftwareengineeringinternknowledgegraph",
+        "smartsheetsoftwareengineeringinternresourcemanagementteam",
         "smartsheetsoftwareengineeringinternsubscriptionsteam",
+        "smartsheetsoftwareengineeringinterntableteam",
+        "smartsheetsoftwareengineeringinternvsactual",
+        "smartsheetsoftwareengineerinterncreateonboardinglearningteam",
         "smithnephewagenticaisoftwareengineeringintern",
         "smithnephewaiengineerinternrd",
         "smithnephewcomputervisionsoftwareengineeringintern",
@@ -39283,8 +39310,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 493,
-      "last_ok": "2026-12-17T04:00:23+00:00",
+      "last_count": 495,
+      "last_ok": "2026-12-17T12:09:09+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -42525,6 +42552,7 @@
         "896716200",
         "896717900",
         "896718600",
+        "896723300",
         "896723900",
         "896745900",
         "896747000",
@@ -42545,21 +42573,32 @@
         "896852700",
         "896864700",
         "896865100",
+        "896867100",
         "896875000",
+        "896878400",
         "896881000",
+        "896891500",
+        "896903800",
+        "896915200",
         "896917300",
+        "896917900",
         "896918100",
         "896921300",
         "896921900",
+        "896923200",
         "896939800",
         "896942800",
+        "896949100",
+        "896965200",
         "896977500",
+        "896984400",
+        "896996700",
         "897017100"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-17T04:00:49+00:00",
+      "last_ok": "2026-12-17T12:09:36+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -43174,7 +43213,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 80,
-      "last_ok": "2026-12-17T04:00:49+00:00",
+      "last_ok": "2026-12-17T12:09:35+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -43477,7 +43516,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-17T04:00:49+00:00",
+      "last_ok": "2026-12-17T12:09:35+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
