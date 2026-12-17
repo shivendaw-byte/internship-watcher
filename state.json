@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-17T12:09:39+00:00",
+  "last_email": "2026-12-17T17:47:56+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -195,6 +195,7 @@
     "amazonsupplychainmanagerintern",
     "amazonsystemdevelopmentengineerinterncooprobotics",
     "amazonsystemsdevelopmentengineerintern",
+    "amazontechnicalprogrammanagerintern",
     "amazontechopsengineerinterntechopsintern",
     "amazonuxdesignerintern",
     "amazonuxresearcherintern",
@@ -792,6 +793,7 @@
     "clariosoftwareengineerintern",
     "claysoftwareengineeringintern",
     "cleanharborssoftwarefieldtechnologyintern",
+    "clearlakesdentalfranchisesoftwareengineerintern",
     "cleracomputervisionroboticsintern",
     "clerafullstacksoftwareengineeringintern",
     "cleraproductengineerinternmobile",
@@ -1675,6 +1677,7 @@
     "icapitalnetworkdatagovernanceengineeringandanalyticsintern",
     "icapitalnetworkplatforminfrastructureintern",
     "icapitalnetworkpostinvestmentstechnologyintern",
+    "icapitalnetworkpreinvestmentstechnologyintern",
     "icdaimlengineeringintern",
     "icdcybersecurityintern",
     "icfdataanalyticsintern",
@@ -3310,6 +3313,7 @@
     "thenewyorktimesandroidengineeringintern",
     "thenewyorktimesbackendengineeringintern",
     "thenewyorktimesbackendengineeringinternwirecutter",
+    "thenewyorktimescybersecurityintern",
     "thenewyorktimesdataanalystintern",
     "thenewyorktimesfrontendengineeringintern",
     "thenewyorktimesfullstackengineeringintern",
@@ -3856,7 +3860,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-17T12:09:37+00:00",
+      "last_ok": "2026-12-17T17:47:55+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -4954,8 +4958,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 419,
-      "last_ok": "2026-12-17T12:08:53+00:00",
+      "last_count": 420,
+      "last_ok": "2026-12-17T17:47:16+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -7038,6 +7042,7 @@
         "10588993",
         "10588994",
         "10589043",
+        "10589099",
         "10589137",
         "10589218",
         "10589244",
@@ -8055,6 +8060,7 @@
         "10626449",
         "10626494",
         "10626512",
+        "10626519",
         "10626522",
         "10626600",
         "10626605",
@@ -8064,6 +8070,7 @@
         "10627154",
         "10627155",
         "10627162",
+        "10627192",
         "10627195",
         "10627232",
         "10627301",
@@ -8179,6 +8186,18 @@
         "10631567",
         "10631590",
         "10631666",
+        "10631980",
+        "10631983",
+        "10631984",
+        "10631985",
+        "10632013",
+        "10632019",
+        "10632020",
+        "10632022",
+        "10632050",
+        "10632053",
+        "10632106",
+        "10632116",
         "3071340",
         "3088741",
         "3104589",
@@ -9007,7 +9026,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-17T12:08:46+00:00",
+      "last_ok": "2026-12-17T17:47:07+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -12294,6 +12313,7 @@
         "R1007574",
         "R1007578",
         "R1007579",
+        "R1007580",
         "R1007591",
         "R1007592",
         "R1007595",
@@ -12303,6 +12323,7 @@
         "R1007601",
         "R1007602",
         "R1007615",
+        "R1007623",
         "R1007628",
         "R1007630",
         "R1007634",
@@ -12356,13 +12377,24 @@
         "R1007820",
         "R1007821",
         "R1007822",
+        "R1007827",
         "R1007828",
         "R1007831",
+        "R1007832",
         "R1007842",
+        "R1007854",
+        "R1007859",
         "R1007860",
+        "R1007861",
         "R1007862",
         "R1007865",
         "R1007866",
+        "R1007878",
+        "R1007881",
+        "R1007883",
+        "R1007885",
+        "R1007891",
+        "R1007905",
         "R205993",
         "R206938",
         "R210103",
@@ -15127,8 +15159,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 265,
-      "last_ok": "2026-12-17T12:08:24+00:00",
+      "last_count": 270,
+      "last_ok": "2026-12-17T17:46:42+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -24483,6 +24515,7 @@
         "1457857433",
         "1457861833",
         "1457872933",
+        "1457895933",
         "1457896333",
         "1457917333",
         "1457920833",
@@ -25048,6 +25081,15 @@
         "1467073533",
         "1467077633",
         "1467181233",
+        "1467319133",
+        "1467388833",
+        "1467390333",
+        "1467391533",
+        "1467391733",
+        "1467393333",
+        "1467409433",
+        "1467428033",
+        "1467438633",
         "695560401",
         "696384101",
         "696385901",
@@ -25740,7 +25782,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-17T12:09:35+00:00",
+      "last_ok": "2026-12-17T17:47:52+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35165,8 +35207,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2284,
-      "last_ok": "2026-12-17T12:09:36+00:00",
+      "last_count": 2280,
+      "last_ok": "2026-12-17T17:47:54+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -35997,6 +36039,7 @@
         "clariosoftwareengineerintern",
         "claysoftwareengineeringintern",
         "cleanharborssoftwarefieldtechnologyintern",
+        "clearlakesdentalfranchisesoftwareengineerintern",
         "cleracomputervisionroboticsintern",
         "clerafullstacksoftwareengineeringintern",
         "cleraproductengineerinternmobile",
@@ -36743,6 +36786,7 @@
         "icapitalnetworkdatagovernanceengineeringandanalyticsintern",
         "icapitalnetworkplatforminfrastructureintern",
         "icapitalnetworkpostinvestmentstechnologyintern",
+        "icapitalnetworkpreinvestmentstechnologyintern",
         "icdaimlengineeringintern",
         "icdcybersecurityintern",
         "icfdataanalyticsintern",
@@ -38539,6 +38583,7 @@
         "thenewyorktimesandroidengineeringintern",
         "thenewyorktimesbackendengineeringintern",
         "thenewyorktimesbackendengineeringinternwirecutter",
+        "thenewyorktimescybersecurityintern",
         "thenewyorktimesdataanalystintern",
         "thenewyorktimesfrontendengineeringintern",
         "thenewyorktimesfullstackengineeringintern",
@@ -39311,7 +39356,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 495,
-      "last_ok": "2026-12-17T12:09:09+00:00",
+      "last_ok": "2026-12-17T17:47:26+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -42593,12 +42638,18 @@
         "896977500",
         "896984400",
         "896996700",
-        "897017100"
+        "897017100",
+        "897037700",
+        "897043500",
+        "897063400",
+        "897083700",
+        "897085200",
+        "897088200"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-17T12:09:36+00:00",
+      "last_ok": "2026-12-17T17:47:53+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -43213,7 +43264,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 80,
-      "last_ok": "2026-12-17T12:09:35+00:00",
+      "last_ok": "2026-12-17T17:47:53+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -43516,7 +43567,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-17T12:09:35+00:00",
+      "last_ok": "2026-12-17T17:47:53+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
