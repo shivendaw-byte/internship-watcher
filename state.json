@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-19T20:46:00+00:00",
+  "last_email": "2026-12-19T23:41:32+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1131,6 +1131,7 @@
     "ericssontechnologyandaiintern",
     "ericssonverificationintern",
     "ernstyoungtaxinternothertaxamericastaxtechnologygroup",
+    "ernstyoungvectorcapitalizationinternmultipleteams",
     "esriarcgisproductengineeringintern",
     "esrisoftwaredevelopmentintern",
     "esrisoftwareengineerintern",
@@ -1369,6 +1370,7 @@
     "firstcitizensbancsharesaiinnovationintern",
     "firstcitizensbancsharesappliedaiintern",
     "firstcitizensbancsharesdataanalystinternenterprisedataproducts",
+    "firstpremierbankanalyticsintern",
     "firstpremierbankinformationsecurityintern",
     "firstpremierbankitarchitectureintern",
     "firstpremierbanksoftwaredevelopmentintern",
@@ -1698,6 +1700,7 @@
     "hudsonrivertradingdatascientistintern",
     "hudsonrivertradingexplorehrtfulltimestudentsintheirfirst12yearsofunive",
     "hudsonrivertradingfpgaverificationanddeveloperintern",
+    "hudsonrivertradingsoftwareengineerinterncorpython",
     "hudsonrivertradingwittiwomenintradingtechnologysecondyearfocusgraduati",
     "humanasupplychainbusinessintelligenceintern",
     "humbleroboticsautonomyengineerinterndata",
@@ -2413,6 +2416,7 @@
     "navyfederalassociateproductsecurityengineerintern",
     "navyfederalassociatezerotrustinformationsecurityanalystintern",
     "navyfederalbusinessintelligenceanalystassociateintern",
+    "navyfederalbusinessintelligenceanalystintern",
     "navyfederaldataanalyticsintern",
     "navyfederalsecurityworkflowengineerintern",
     "nbcuniversalcybersecuritygovernancesecurityengineeringinternmediatech",
@@ -2724,6 +2728,7 @@
     "proofpointsoftwareengineeringinternagenticsecurity",
     "proofpointsoftwareengineerintern",
     "prophetsoftwareengineerinternaifoundrydigitalgrowth",
+    "propioaiengineeringintern",
     "propiodataanalyticsintern",
     "propioproductmanagerintern",
     "propiosoftwareengineeringintern",
@@ -2759,7 +2764,9 @@
     "quadricdesignverificationintern",
     "quadricrtlintern",
     "qualcommaidriventestautomationengineeringintern",
+    "qualcommautomotiveengineerintern",
     "qualcommembeddedengineeringintern",
+    "qualcommgovernmenttechnologiesengineeringinternqgov",
     "qualcommhardwareengineeringinterncpugpusocdigitaldesigndv",
     "qualcommitinfrastructurecloudengineeringintern",
     "qualcommmachinelearningartificialintelligenceengineeringintern",
@@ -3031,6 +3038,7 @@
     "schneiderelectricfirmwaresoftwareengineerintern",
     "schneiderelectricsecurityanalystcoop",
     "schneiderelectricsoftwareengineerintern",
+    "schonfeldbusinessanalyticsintern",
     "schonfeldcybersecurityoperationsintern",
     "schonfelddmfiintern",
     "schonfeldenterpriseaiintern",
@@ -3082,6 +3090,7 @@
     "servicenowassociatesecurityengineeringautomationintern",
     "servicenowassociatesoftwareengineerinternaiengineering",
     "sescoquantitativeresearchandtradingintern",
+    "setpointmedicalcorporationsoftwarefirmwareengineeringcoop",
     "sevenresearchmachinelearningengineerintern",
     "sezzleaiengineeringintern",
     "shamrockfoodscompanybusinessanalyticsinterncommercialsales",
@@ -3166,6 +3175,7 @@
     "skydiowirelesshardwareengineerintern",
     "skydiowirelesssoftwareengineerintern",
     "skyworksdatabaseintern",
+    "skyworksdataengineeringcoop",
     "skyworksrisc5processingintern",
     "skyworksvalidationautomationintern",
     "smartsheetjobadsrevenueoperationsanalyticsintern",
@@ -3955,7 +3965,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-19T20:45:56+00:00",
+      "last_ok": "2026-12-19T23:41:29+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5054,7 +5064,7 @@
     },
     "Amazon": {
       "last_count": 428,
-      "last_ok": "2026-12-19T20:45:19+00:00",
+      "last_ok": "2026-12-19T23:40:51+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9201,7 +9211,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-19T20:45:10+00:00",
+      "last_ok": "2026-12-19T23:40:44+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15396,7 +15406,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 276,
-      "last_ok": "2026-12-19T20:44:45+00:00",
+      "last_ok": "2026-12-19T23:40:20+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -24967,6 +24977,7 @@
         "1459139433",
         "1459141633",
         "1459146933",
+        "1459149733",
         "1459151233",
         "1459164133",
         "1459170533",
@@ -26177,7 +26188,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-19T20:45:54+00:00",
+      "last_ok": "2026-12-19T23:41:27+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35602,8 +35613,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2346,
-      "last_ok": "2026-12-19T20:45:56+00:00",
+      "last_count": 2356,
+      "last_ok": "2026-12-19T23:41:29+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36804,6 +36815,7 @@
         "ericssontechnologyandaiintern",
         "ericssonverificationintern",
         "ernstyoungtaxinternothertaxamericastaxtechnologygroup",
+        "ernstyoungvectorcapitalizationinternmultipleteams",
         "esriarcgisproductengineeringintern",
         "esrisoftwaredevelopmentintern",
         "esrisoftwareengineerintern",
@@ -36865,6 +36877,7 @@
         "firstcitizensbancsharesaiinnovationintern",
         "firstcitizensbancsharesappliedaiintern",
         "firstcitizensbancsharesdataanalystinternenterprisedataproducts",
+        "firstpremierbankanalyticsintern",
         "firstpremierbankinformationsecurityintern",
         "firstpremierbankitarchitectureintern",
         "firstpremierbanksoftwaredevelopmentintern",
@@ -37197,6 +37210,7 @@
         "hudsonrivertradingfpgaverificationanddeveloperintern",
         "hudsonrivertradingintern",
         "hudsonrivertradingsoftwareengineerintern",
+        "hudsonrivertradingsoftwareengineerinterncorpython",
         "humanasoftwareengineerinterncenterwellandhumanamilitary",
         "humanasupplychainbusinessintelligenceintern",
         "humbleroboticsautonomyengineerinterndata",
@@ -37972,6 +37986,7 @@
         "navyfederalassociateproductsecurityengineerintern",
         "navyfederalassociatezerotrustinformationsecurityanalystintern",
         "navyfederalbusinessintelligenceanalystassociateintern",
+        "navyfederalbusinessintelligenceanalystintern",
         "navyfederaldataanalyticsintern",
         "navyfederalsecurityworkflowengineerintern",
         "nbcuniversalcybersecuritygovernancesecurityengineeringinternmediatech",
@@ -38309,6 +38324,7 @@
         "proofpointsoftwareengineeringinternagenticsecurity",
         "proofpointsoftwareengineerintern",
         "prophetsoftwareengineerinternaifoundrydigitalgrowth",
+        "propioaiengineeringintern",
         "propiodataanalyticsintern",
         "propioproductmanagerintern",
         "propiosoftwareengineeringintern",
@@ -38352,6 +38368,7 @@
         "qualcommappliedaiengineeringinternhardwaresystems",
         "qualcommappliedaiengineerintern",
         "qualcommautomotiveengineeringintern",
+        "qualcommautomotiveengineerintern",
         "qualcommcameradesignengineeringintern",
         "qualcommcameradesignimplementationintern",
         "qualcommcamerahwasicverificationintern",
@@ -38372,6 +38389,7 @@
         "qualcommfirmwareembeddedsoftwareengineeringintern",
         "qualcommfirmwareengineeringintern",
         "qualcommfirmwareengineerinternembeddedsoftwareengineeringembeddedfirmwareandsdkd",
+        "qualcommgovernmenttechnologiesengineeringinternqgov",
         "qualcommgpucompilerdevelopmentinternhw",
         "qualcommhardwareengineeringinterncpugpusocdigitaldesigndv",
         "qualcommitinfrastructurecloudengineeringintern",
@@ -38673,6 +38691,7 @@
         "schneiderelectricfirmwaresoftwareengineerintern",
         "schneiderelectricsecurityanalystcoop",
         "schneiderelectricsoftwareengineerintern",
+        "schonfeldbusinessanalyticsintern",
         "schonfeldcybersecurityoperationsintern",
         "schonfelddmfiintern",
         "schonfeldenterpriseaiintern",
@@ -38730,6 +38749,7 @@
         "servicenowassociatesecurityengineeringautomationintern",
         "servicenowassociatesoftwareengineerinternaiengineering",
         "sescoquantitativeresearchandtradingintern",
+        "setpointmedicalcorporationsoftwarefirmwareengineeringcoop",
         "sevenresearchmachinelearningengineerintern",
         "sezzleaiengineeringintern",
         "shamrockfoodscompanybusinessanalyticsinterncommercialsales",
@@ -38816,6 +38836,7 @@
         "skydiowirelesssoftwareengineerintern",
         "skyworksanalogicdesigncoop",
         "skyworksdatabaseintern",
+        "skyworksdataengineeringcoop",
         "skyworksrisc5processingintern",
         "skyworksvalidationautomationintern",
         "smartsheetjobadsrevenueoperationsanalyticsintern",
@@ -39845,8 +39866,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 490,
-      "last_ok": "2026-12-19T20:45:27+00:00",
+      "last_count": 491,
+      "last_ok": "2026-12-19T23:41:02+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43173,7 +43194,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-19T20:45:55+00:00",
+      "last_ok": "2026-12-19T23:41:28+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -43788,7 +43809,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 80,
-      "last_ok": "2026-12-19T20:45:55+00:00",
+      "last_ok": "2026-12-19T23:41:28+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44091,7 +44112,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-19T20:45:55+00:00",
+      "last_ok": "2026-12-19T23:41:28+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
