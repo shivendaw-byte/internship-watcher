@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-20T15:08:24+00:00",
+  "last_email": "2026-12-20T16:35:15+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1319,6 +1319,7 @@
     "federalreservesysteminternshipprogramrecordsandinformationmanagementin",
     "federalreservesysteminternshipprogramreindataintern",
     "federalreservesysteminternshipprogramstatisticsintern",
+    "federalreservesysteminternshipprogramstrategyandriskintern",
     "federalreservesysteminternshipprogramsupervisionregulation",
     "federalreservesysteminternshipprogramuserexperienceintern",
     "federalreservesysteminternshipresearch",
@@ -1328,6 +1329,7 @@
     "federalreservesysteminterntechnologyrisk",
     "federalreservesysteminternundergraduateinternalauditmajors",
     "federalreservesysteminternwindows",
+    "federalreservesystemlegalintern",
     "federalreservesystemoklahomacityregionalaffairseconomicsinternship",
     "federalreservesystemomaharegionalaffairseconomicsinternship",
     "federalreservesystemplanninganddesignintern",
@@ -3969,7 +3971,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-20T15:08:23+00:00",
+      "last_ok": "2026-12-20T16:35:12+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5068,7 +5070,7 @@
     },
     "Amazon": {
       "last_count": 427,
-      "last_ok": "2026-12-20T15:07:35+00:00",
+      "last_ok": "2026-12-20T16:34:36+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9215,7 +9217,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-20T15:07:27+00:00",
+      "last_ok": "2026-12-20T16:34:29+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15410,7 +15412,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 275,
-      "last_ok": "2026-12-20T08:58:57+00:00",
+      "last_ok": "2026-12-20T16:34:04+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25669,8 +25671,8 @@
       ]
     },
     "Federal Reserve System": {
-      "last_count": 130,
-      "last_ok": "2026-12-16T20:54:51+00:00",
+      "last_count": 129,
+      "last_ok": "2026-12-20T16:34:42+00:00",
       "seen": [
         "R-0000029562",
         "R-0000030430",
@@ -26182,6 +26184,7 @@
         "R-0000034086",
         "R-0000034087",
         "R-0000034088",
+        "R-0000034090",
         "R-0000034091",
         "R-0000034092",
         "R-0000034095",
@@ -26199,12 +26202,15 @@
         "R-0000034167",
         "R-0000034184",
         "R-0000034201",
+        "R-0000034213",
         "R-0000034216",
         "R-0000034221",
         "R-0000034232",
         "R-0000034237",
         "R-0000034244",
         "R-0000034246",
+        "R-0000034248",
+        "R-0000034249",
         "R-0000034253",
         "R-0000034260",
         "R-0000034261",
@@ -26226,16 +26232,18 @@
         "R-0000034361",
         "R-0000034363",
         "R-0000034373",
+        "R-0000034383",
         "R-0000034387",
         "R-0000034388",
         "R-0000034398",
         "R-0000034400",
-        "R-0000034403"
+        "R-0000034403",
+        "R-0000034450"
       ]
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-20T15:08:20+00:00",
+      "last_ok": "2026-12-20T16:35:10+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35661,7 +35669,7 @@
     },
     "Summer 2027 Internships (vanshb03)": {
       "last_count": 2359,
-      "last_ok": "2026-12-20T15:08:22+00:00",
+      "last_ok": "2026-12-20T16:35:11+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -39917,8 +39925,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 490,
-      "last_ok": "2026-12-20T15:07:45+00:00",
+      "last_count": 491,
+      "last_ok": "2026-12-20T16:34:44+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43245,7 +43253,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-20T15:08:21+00:00",
+      "last_ok": "2026-12-20T16:35:11+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -43860,7 +43868,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 80,
-      "last_ok": "2026-12-20T15:08:20+00:00",
+      "last_ok": "2026-12-20T16:35:10+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44163,7 +44171,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-20T15:08:21+00:00",
+      "last_ok": "2026-12-20T16:35:11+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
