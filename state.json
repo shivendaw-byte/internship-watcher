@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-20T16:35:15+00:00",
+  "last_email": "2026-12-20T20:58:18+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -751,6 +751,10 @@
     "chartahealthsoftwareengineerinternfdeplatform",
     "chartermanufacturingdigitalintegrationintern",
     "chathamfinancialsoftwareengineeringintern",
+    "chicagotransitauthorityprojectanddataanalyticsintern",
+    "chicagotransitauthoritysafetycomputerassetdataanalysisintern",
+    "chicagotransitauthoritysafetydataanalystintern",
+    "chicagotransitauthoritytransitdataanalystintern",
     "chicagowhitesoxresearchdevelopmentintern",
     "chickfiladigitaltransformationandtechnologysoftwareengineerintern",
     "chickfiladigitaltransformationtechnologysoftwareengineerintern",
@@ -2984,6 +2988,7 @@
     "sagesuredatascienceproductanalystintern",
     "sagesuresoftwareengineerintern",
     "saicsocaicybersecurityintern",
+    "saintgobainmanufacturingdatabusinessintelligenceintern",
     "salesforceaibuilderintern",
     "salesforceailabsinternemergingtalent",
     "salesforceairesearchintern",
@@ -3244,6 +3249,7 @@
     "spacekineticsoftwareengineeringdevelopmentprograminternpathtohire",
     "spacekineticsoftwareengineerinternfirmware",
     "sparksoftbusinessdataanalystintern",
+    "spectrumbrandsaiautomationdevelopmentintern",
     "spglobalindexdesignintern",
     "spglobalmachinelearningengineerintern",
     "springswindowfashionsaiinterninformationtechnology",
@@ -3971,7 +3977,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-20T16:35:12+00:00",
+      "last_ok": "2026-12-20T20:58:16+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5070,7 +5076,7 @@
     },
     "Amazon": {
       "last_count": 427,
-      "last_ok": "2026-12-20T16:34:36+00:00",
+      "last_ok": "2026-12-20T20:57:27+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9217,7 +9223,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-20T16:34:29+00:00",
+      "last_ok": "2026-12-20T20:57:20+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15412,7 +15418,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 275,
-      "last_ok": "2026-12-20T16:34:04+00:00",
+      "last_ok": "2026-12-20T20:57:00+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -26243,7 +26249,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-20T16:35:10+00:00",
+      "last_ok": "2026-12-20T20:58:14+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35668,8 +35674,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2359,
-      "last_ok": "2026-12-20T16:35:11+00:00",
+      "last_count": 2365,
+      "last_ok": "2026-12-20T20:58:15+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36456,6 +36462,10 @@
         "chathamfinancialsoftwareengineeringintern",
         "chicagotradingcompanyquanttradingintern",
         "chicagotradingcompanysoftwareengineerintern",
+        "chicagotransitauthorityprojectanddataanalyticsintern",
+        "chicagotransitauthoritysafetycomputerassetdataanalysisintern",
+        "chicagotransitauthoritysafetydataanalystintern",
+        "chicagotransitauthoritytransitdataanalystintern",
         "chicagowhitesoxresearchdevelopmentintern",
         "chickfiladigitaltransformationandtechnologysoftwareengineerintern",
         "chickfiladigitaltransformationtechnologysoftwareengineerintern",
@@ -38692,6 +38702,7 @@
         "sagesuredatascienceproductanalystintern",
         "sagesuresoftwareengineerintern",
         "saicsocaicybersecurityintern",
+        "saintgobainmanufacturingdatabusinessintelligenceintern",
         "salesforceaibuilderintern",
         "salesforceailabsinternemergingtalent",
         "salesforceairesearchintern",
@@ -38961,6 +38972,7 @@
         "spacekineticsoftwareengineeringdevelopmentprograminternpathtohire",
         "spacekineticsoftwareengineerinternfirmware",
         "sparksoftbusinessdataanalystintern",
+        "spectrumbrandsaiautomationdevelopmentintern",
         "spglobalindexdesignintern",
         "spglobalmachinelearningengineerintern",
         "springswindowfashionsaiinterninformationtechnology",
@@ -39623,8 +39635,8 @@
       ]
     },
     "T. Rowe Price": {
-      "last_count": 135,
-      "last_ok": "2026-12-15T17:46:22+00:00",
+      "last_count": 134,
+      "last_ok": "2026-12-20T20:57:51+00:00",
       "seen": [
         "76537",
         "78144",
@@ -39899,6 +39911,7 @@
         "84456",
         "84466",
         "84467",
+        "84468",
         "84471",
         "84472",
         "84474",
@@ -39916,17 +39929,20 @@
         "84641",
         "84647",
         "84662",
+        "84670",
         "84717",
         "84759",
         "84783",
         "84790",
         "84800",
-        "84950"
+        "84950",
+        "84958",
+        "85043"
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 491,
-      "last_ok": "2026-12-20T16:34:44+00:00",
+      "last_count": 490,
+      "last_ok": "2026-12-20T20:57:36+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43253,7 +43269,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-20T16:35:11+00:00",
+      "last_ok": "2026-12-20T20:58:15+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -43868,7 +43884,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 80,
-      "last_ok": "2026-12-20T16:35:10+00:00",
+      "last_ok": "2026-12-20T20:58:14+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44171,7 +44187,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-20T16:35:11+00:00",
+      "last_ok": "2026-12-20T20:58:14+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
