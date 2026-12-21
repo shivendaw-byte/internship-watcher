@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-21T03:18:42+00:00",
+  "last_email": "2026-12-21T13:54:28+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1180,6 +1180,7 @@
     "eyeyparthenonexpressionofinterestundergraduateassuranceinternshipjerse",
     "eyeyparthenoneyinternshipprogram1",
     "eyeyparthenoneylawintern",
+    "eyeyparthenoneyparthenongreeceinternshipprogram",
     "eyeyparthenoneypodgoricaauditinternship",
     "eyeyparthenoneytrkiyetaxaccountingcomplianceandreportinginternassistan",
     "eyeyparthenonfijiinternhiremaster",
@@ -2117,6 +2118,7 @@
     "llnlpredictivescienceacademicallianceprogramivstudentintern",
     "lockheedmartinaiinternithealthdigitalsolutions",
     "lockheedmartinclassifiedcybersecurityintern",
+    "lockheedmartincollegestudenttechnicalintern",
     "lockheedmartindataengineerintern",
     "lockheedmartinfpgaengineerinternsecurityfocus",
     "lockheedmartinsoftwaredevelopmentintern",
@@ -3032,6 +3034,7 @@
     "samsungsemiconductorssdfirmwareengineerintern",
     "samsungsemiconductorsystemssoftwareengineeringintern",
     "samsungsoftwaredevelopmentengineerintern",
+    "sandianationallaboratoriesinternrdundergraduatecomputerscienceresearch",
     "sandianationallaboratoriesundergraduatecybersecurityinitiativesintern",
     "sanofiadvancedanalyticsintern",
     "sanofincesstatisticianexpertinternai",
@@ -3984,7 +3987,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-21T03:18:40+00:00",
+      "last_ok": "2026-12-21T13:54:26+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5082,8 +5085,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 427,
-      "last_ok": "2026-12-21T03:17:56+00:00",
+      "last_count": 422,
+      "last_ok": "2026-12-21T13:53:42+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9230,7 +9233,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-21T03:17:50+00:00",
+      "last_ok": "2026-12-21T13:53:33+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -12563,6 +12566,7 @@
         "R1007677",
         "R1007680",
         "R1007685",
+        "R1007706",
         "R1007708",
         "R1007713",
         "R1007714",
@@ -12660,6 +12664,7 @@
         "R1008048",
         "R1008049",
         "R1008071",
+        "R1008076",
         "R205993",
         "R206938",
         "R210103",
@@ -15425,8 +15430,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 278,
-      "last_ok": "2026-12-21T03:17:24+00:00",
+      "last_count": 279,
+      "last_ok": "2026-12-21T13:53:09+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25597,6 +25602,12 @@
         "1467976633",
         "1467977033",
         "1467978433",
+        "1468061933",
+        "1468062933",
+        "1468071533",
+        "1468155833",
+        "1468170833",
+        "1468275333",
         "695560401",
         "696384101",
         "696385901",
@@ -26295,7 +26306,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-21T03:18:36+00:00",
+      "last_ok": "2026-12-21T13:54:23+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35720,8 +35731,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2372,
-      "last_ok": "2026-12-21T03:18:37+00:00",
+      "last_count": 2373,
+      "last_ok": "2026-12-21T13:54:26+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -37769,6 +37780,7 @@
         "llnlpredictivescienceacademicallianceprogramivstudentintern",
         "lockheedmartinaiinternithealthdigitalsolutions",
         "lockheedmartinclassifiedcybersecurityintern",
+        "lockheedmartincollegestudenttechnicalintern",
         "lockheedmartindataengineerintern",
         "lockheedmartinfpgaengineerinternsecurityfocus",
         "lockheedmartinsoftwaredevelopmentintern",
@@ -38792,6 +38804,7 @@
         "samsungsemiconductorssdfirmwareengineerintern",
         "samsungsemiconductorsystemssoftwareengineeringintern",
         "samsungsoftwaredevelopmentengineerintern",
+        "sandianationallaboratoriesinternrdundergraduatesummercomputerscienceresearchinst",
         "sandianationallaboratoriesundergraduatecybersecurityinitiativesintern",
         "sanofiadvancedanalyticsintern",
         "sanofincesstatisticianexpertinternai",
@@ -39994,8 +40007,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 490,
-      "last_ok": "2026-12-21T03:18:04+00:00",
+      "last_count": 495,
+      "last_ok": "2026-12-21T13:53:54+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43235,6 +43248,7 @@
         "896708600",
         "896711000",
         "896716200",
+        "896716800",
         "896717900",
         "896718600",
         "896723300",
@@ -43243,10 +43257,12 @@
         "896747000",
         "896760500",
         "896762300",
+        "896762900",
         "896773900",
         "896775800",
         "896780700",
         "896782600",
+        "896784000",
         "896785000",
         "896802900",
         "896803900",
@@ -43256,6 +43272,7 @@
         "896842500",
         "896850200",
         "896852700",
+        "896854100",
         "896863600",
         "896864700",
         "896865100",
@@ -43286,6 +43303,7 @@
         "897043500",
         "897063400",
         "897083700",
+        "897084700",
         "897085200",
         "897085500",
         "897088200",
@@ -43295,6 +43313,7 @@
         "897139400",
         "897143800",
         "897144800",
+        "897147300",
         "897147600",
         "897153900",
         "897159100",
@@ -43305,24 +43324,31 @@
         "897170300",
         "897188700",
         "897213600",
+        "897241000",
         "897250500",
         "897258000",
         "897258800",
+        "897259400",
         "897261300",
         "897269900",
         "897275300",
         "897277800",
         "897278100",
+        "897281200",
         "897288300",
         "897302100",
+        "897310100",
+        "897336400",
+        "897345700",
         "897365700",
         "897384700",
-        "897396900"
+        "897396900",
+        "897431900"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-21T03:18:37+00:00",
+      "last_ok": "2026-12-21T13:54:25+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -43937,7 +43963,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-21T03:18:36+00:00",
+      "last_ok": "2026-12-21T13:54:24+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44240,7 +44266,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-21T03:18:37+00:00",
+      "last_ok": "2026-12-21T13:54:24+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
