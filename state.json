@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-20T20:58:18+00:00",
+  "last_email": "2026-12-21T00:07:35+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -755,6 +755,7 @@
     "chicagotransitauthoritysafetycomputerassetdataanalysisintern",
     "chicagotransitauthoritysafetydataanalystintern",
     "chicagotransitauthoritytransitdataanalystintern",
+    "chicagotransitauthoritytransportationplanninganalyticsintern",
     "chicagowhitesoxresearchdevelopmentintern",
     "chickfiladigitaltransformationandtechnologysoftwareengineerintern",
     "chickfiladigitaltransformationtechnologysoftwareengineerintern",
@@ -1796,6 +1797,7 @@
     "impulsespacedigitaldesignengineeringinternfpgaasic",
     "impulsespaceenterprisesoftwareengineerintern",
     "impulsespaceinformationsecurityintern",
+    "indianadepartmentofcorrectiongovernorsinternofficeofdataandanalytics",
     "indieapplicationssoftwaredeveloperintern",
     "indiecamerahosttoolsintern",
     "indiedesignverificationengineerintern",
@@ -3256,6 +3258,7 @@
     "springswindowfashionssoftwareengineeringintern",
     "springswindowfashionstextileengineeringanalyticssoftwareintern",
     "spscommercesoftwareengineerintern",
+    "spxtechnologiesitintern",
     "srcincengineeringintern",
     "srcincmachinelearningengineerintern",
     "standardaeroitanalystintern",
@@ -3977,7 +3980,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-20T20:58:16+00:00",
+      "last_ok": "2026-12-21T00:07:33+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5076,7 +5079,7 @@
     },
     "Amazon": {
       "last_count": 427,
-      "last_ok": "2026-12-20T20:57:27+00:00",
+      "last_ok": "2026-12-21T00:06:52+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9223,7 +9226,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-20T20:57:20+00:00",
+      "last_ok": "2026-12-21T00:06:44+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15417,8 +15420,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 275,
-      "last_ok": "2026-12-20T20:57:00+00:00",
+      "last_count": 277,
+      "last_ok": "2026-12-21T00:06:17+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25120,13 +25123,17 @@
         "1459483233",
         "1459483433",
         "1459483533",
+        "1459483733",
         "1459483833",
         "1459483933",
+        "1459484133",
+        "1459484333",
         "1459484433",
         "1459484533",
         "1459484633",
         "1459484733",
         "1459484833",
+        "1459484933",
         "1459485033",
         "1459485333",
         "1459486133",
@@ -25151,8 +25158,10 @@
         "1459496333",
         "1459496433",
         "1459496533",
+        "1459496633",
         "1459496933",
         "1459497133",
+        "1459497333",
         "1459497633",
         "1459498233",
         "1459498433",
@@ -25678,7 +25687,7 @@
     },
     "Federal Reserve System": {
       "last_count": 129,
-      "last_ok": "2026-12-20T16:34:42+00:00",
+      "last_ok": "2026-12-21T00:06:59+00:00",
       "seen": [
         "R-0000029562",
         "R-0000030430",
@@ -26249,7 +26258,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-20T20:58:14+00:00",
+      "last_ok": "2026-12-21T00:07:30+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35674,8 +35683,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2365,
-      "last_ok": "2026-12-20T20:58:15+00:00",
+      "last_count": 2368,
+      "last_ok": "2026-12-21T00:07:32+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36466,6 +36475,7 @@
         "chicagotransitauthoritysafetycomputerassetdataanalysisintern",
         "chicagotransitauthoritysafetydataanalystintern",
         "chicagotransitauthoritytransitdataanalystintern",
+        "chicagotransitauthoritytransportationplanninganalyticsintern",
         "chicagowhitesoxresearchdevelopmentintern",
         "chickfiladigitaltransformationandtechnologysoftwareengineerintern",
         "chickfiladigitaltransformationtechnologysoftwareengineerintern",
@@ -37371,6 +37381,7 @@
         "impulsespacedigitaldesignengineeringinternfpgaasic",
         "impulsespaceenterprisesoftwareengineerintern",
         "impulsespaceinformationsecurityintern",
+        "indianadepartmentofcorrectiongovernorsinternofficeofdataandanalytics",
         "indieapplicationssoftwaredeveloperintern",
         "indiecamerahosttoolsintern",
         "indiedesignverificationengineerintern",
@@ -38979,6 +38990,7 @@
         "springswindowfashionssoftwareengineeringintern",
         "springswindowfashionstextileengineeringanalyticssoftwareintern",
         "spscommercesoftwareengineerintern",
+        "spxtechnologiesitintern",
         "squarepointcapitalsoftwaredeveloperintern",
         "srcincengineeringintern",
         "srcincmachinelearningengineerintern",
@@ -39941,8 +39953,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 490,
-      "last_ok": "2026-12-20T20:57:36+00:00",
+      "last_count": 491,
+      "last_ok": "2026-12-21T00:07:01+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43269,7 +43281,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-20T20:58:15+00:00",
+      "last_ok": "2026-12-21T00:07:31+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -43883,8 +43895,8 @@
       ]
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
-      "last_count": 80,
-      "last_ok": "2026-12-20T20:58:14+00:00",
+      "last_count": 75,
+      "last_ok": "2026-12-21T00:07:31+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44187,7 +44199,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-20T20:58:14+00:00",
+      "last_ok": "2026-12-21T00:07:31+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
