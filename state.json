@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-22T04:58:20+00:00",
+  "last_email": "2026-12-22T13:16:28+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1815,6 +1815,7 @@
     "impulsespaceenterprisesoftwareengineerintern",
     "impulsespaceinformationsecurityintern",
     "indianadepartmentofcorrectiongovernorsinternofficeofdataandanalytics",
+    "indianadepartmentofhealthgovernorsinternofficeofdataandanalytics",
     "indieapplicationssoftwaredeveloperintern",
     "indiecamerahosttoolsintern",
     "indiedesignverificationengineerintern",
@@ -4021,7 +4022,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-22T04:58:19+00:00",
+      "last_ok": "2026-12-22T13:16:27+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5119,8 +5120,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 421,
-      "last_ok": "2026-12-22T04:57:42+00:00",
+      "last_count": 418,
+      "last_ok": "2026-12-22T13:15:51+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9289,7 +9290,7 @@
     },
     "Capital One": {
       "last_count": 2000,
-      "last_ok": "2026-12-22T04:57:35+00:00",
+      "last_ok": "2026-12-22T13:15:46+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15501,7 +15502,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 275,
-      "last_ok": "2026-12-22T04:57:07+00:00",
+      "last_ok": "2026-12-22T13:15:17+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25715,6 +25716,8 @@
         "1468400333",
         "1468438433",
         "1468438533",
+        "1468479133",
+        "1468536333",
         "695560401",
         "696384101",
         "696385901",
@@ -26413,7 +26416,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-22T04:58:17+00:00",
+      "last_ok": "2026-12-22T13:16:25+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35838,8 +35841,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2381,
-      "last_ok": "2026-12-22T04:58:19+00:00",
+      "last_count": 2380,
+      "last_ok": "2026-12-22T13:16:27+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -37553,6 +37556,7 @@
         "impulsespaceenterprisesoftwareengineerintern",
         "impulsespaceinformationsecurityintern",
         "indianadepartmentofcorrectiongovernorsinternofficeofdataandanalytics",
+        "indianadepartmentofhealthgovernorsinternofficeofdataandanalytics",
         "indieapplicationssoftwaredeveloperintern",
         "indiecamerahosttoolsintern",
         "indiedesignverificationengineerintern",
@@ -40148,7 +40152,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 500,
-      "last_ok": "2026-12-22T04:57:50+00:00",
+      "last_ok": "2026-12-22T13:15:59+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43328,6 +43332,7 @@
         "896116600",
         "896144100",
         "896144800",
+        "896170200",
         "896183000",
         "896194800",
         "896228200",
@@ -43349,6 +43354,7 @@
         "896316900",
         "896319200",
         "896325000",
+        "896327900",
         "896336300",
         "896349300",
         "896357400",
@@ -43377,6 +43383,8 @@
         "896612300",
         "896619400",
         "896620600",
+        "896631100",
+        "896643600",
         "896659800",
         "896661300",
         "896677500",
@@ -43413,6 +43421,7 @@
         "896850200",
         "896852700",
         "896854100",
+        "896858000",
         "896863600",
         "896864700",
         "896865100",
@@ -43426,12 +43435,15 @@
         "896917300",
         "896917900",
         "896918100",
+        "896921200",
         "896921300",
         "896921900",
+        "896922100",
         "896923200",
         "896939800",
         "896942800",
         "896949100",
+        "896950000",
         "896965200",
         "896977500",
         "896984400",
@@ -43439,17 +43451,21 @@
         "897008600",
         "897014100",
         "897017100",
+        "897028400",
         "897037700",
         "897043500",
         "897063400",
+        "897070400",
         "897083700",
         "897084700",
         "897085200",
         "897085500",
         "897088200",
+        "897099800",
         "897101700",
         "897103700",
         "897104900",
+        "897128700",
         "897139400",
         "897143800",
         "897144800",
@@ -43477,6 +43493,7 @@
         "897281200",
         "897288300",
         "897302100",
+        "897306800",
         "897310100",
         "897336400",
         "897345700",
@@ -43484,16 +43501,22 @@
         "897384700",
         "897396900",
         "897431900",
+        "897439700",
+        "897464100",
         "897470200",
+        "897474600",
         "897511800",
         "897513800",
         "897524200",
-        "897559500"
+        "897545400",
+        "897559500",
+        "897595800",
+        "897597100"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-22T04:58:18+00:00",
+      "last_ok": "2026-12-22T13:16:26+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44108,7 +44131,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-22T04:58:18+00:00",
+      "last_ok": "2026-12-22T13:16:26+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44412,7 +44435,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-22T04:58:18+00:00",
+      "last_ok": "2026-12-22T13:16:26+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
