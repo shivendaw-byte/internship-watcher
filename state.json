@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-22T13:16:28+00:00",
+  "last_email": "2026-12-22T18:57:07+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -550,6 +550,7 @@
     "boschinformationsecurityandprivacyintern",
     "boschroboticsresearchintern",
     "boschsoftwareengineeringcoop",
+    "boschsoftwareengineerinternagenticaiplatform",
     "bostondynamicssoftwareinternmultipleteams",
     "bostonscientificaiaccelerationintern",
     "bostonscientificaidatascienceintern",
@@ -2052,6 +2053,7 @@
     "kochdataengineeringintern",
     "kochindustriesdigitaltechnologydataintern",
     "kochindustriesmolexdigitalintern",
+    "kodiakroboticssoftwareintern",
     "komatsuroboticsintern",
     "koniagcybersolutionsaioperationsintern",
     "kontoorbrandsdataanalyticsinternanalyticsdatagovernance",
@@ -2596,6 +2598,7 @@
     "nvidiasystemssoftwareengineeringintern",
     "nvidiasystemssoftwareinternaerialphy",
     "nvidiatechnicalmarketingengineeringinterndigitalbiologyandscientificco",
+    "nvidiatreasuryaccountingaisolutionengineerintern",
     "nxphwswsystemandapplicationengineerintern",
     "obsidianentertainmentgameplayengineerintern",
     "occdataintern",
@@ -2731,6 +2734,7 @@
     "planetgeometricsoftwareengineerintern",
     "planetradiometrysoftwareengineeringinterncalibrationvalidation",
     "planetsoftwareengineerinternenterpriseai",
+    "pncfinancialservicestechnologyundergraduateintern",
     "podiumautomationsoftwareengineerintern",
     "podiumsoftwareengineerintern",
     "podsoperationsdatascienceintern",
@@ -3078,6 +3082,7 @@
     "sasjmpsoftwaretestingintern",
     "sassoftwaredeveloperinterngogolang",
     "sassoftwaredevelopmentintern",
+    "savannahrivernationallaboratoryglobalsecuritysoftwareengineerundergrad",
     "savannahrivernationallaboratoryundergraduatesoftwaredeveloperinternasp",
     "scaleaimachinelearningresearchintern",
     "schneiderelectricdigitalsecurityintern",
@@ -3382,6 +3387,7 @@
     "tactilemedicalintegrationengineerintern",
     "tactilemedicalsalesforcesoftwareengineerintern",
     "tahoetherapeuticsmachinelearningresearchintern",
+    "takedabusinessexcellenceintern",
     "takedaprocessdataengineerintern",
     "takedaqualitysystemsdataanalyticsintern",
     "takedardqualitydatascienceintern",
@@ -4022,7 +4028,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-22T13:16:27+00:00",
+      "last_ok": "2026-12-22T18:57:03+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5120,8 +5126,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 418,
-      "last_ok": "2026-12-22T13:15:51+00:00",
+      "last_count": 419,
+      "last_ok": "2026-12-22T18:56:20+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8375,6 +8381,7 @@
         "10631604",
         "10631605",
         "10631606",
+        "10631665",
         "10631666",
         "10631667",
         "10631980",
@@ -8461,7 +8468,12 @@
         "10634727",
         "10634811",
         "10634823",
+        "10634842",
         "10634917",
+        "10635192",
+        "10635312",
+        "10635341",
+        "10635474",
         "3071340",
         "3088741",
         "3104589",
@@ -9289,8 +9301,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 2000,
-      "last_ok": "2026-12-22T13:15:46+00:00",
+      "last_count": 1990,
+      "last_ok": "2026-12-22T18:56:13+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -12669,6 +12681,7 @@
         "R1007832",
         "R1007838",
         "R1007842",
+        "R1007843",
         "R1007848",
         "R1007854",
         "R1007859",
@@ -12712,6 +12725,7 @@
         "R1007976",
         "R1007982",
         "R1007986",
+        "R1007990",
         "R1007992",
         "R1007998",
         "R1008003",
@@ -12728,9 +12742,13 @@
         "R1008047",
         "R1008048",
         "R1008049",
+        "R1008056",
+        "R1008069",
         "R1008071",
         "R1008076",
         "R1008091",
+        "R1008092",
+        "R1008094",
         "R1008101",
         "R1008104",
         "R1008107",
@@ -15502,7 +15520,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 275,
-      "last_ok": "2026-12-22T13:15:17+00:00",
+      "last_ok": "2026-12-22T18:55:46+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25718,6 +25736,14 @@
         "1468438533",
         "1468479133",
         "1468536333",
+        "1468706433",
+        "1468714733",
+        "1468744433",
+        "1468773633",
+        "1468779233",
+        "1468784233",
+        "1468792433",
+        "1468798833",
         "695560401",
         "696384101",
         "696385901",
@@ -26416,7 +26442,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-22T13:16:25+00:00",
+      "last_ok": "2026-12-22T18:57:01+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -35841,8 +35867,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2380,
-      "last_ok": "2026-12-22T13:16:27+00:00",
+      "last_count": 2382,
+      "last_ok": "2026-12-22T18:57:03+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36407,6 +36433,7 @@
         "boschinformationsecurityandprivacyintern",
         "boschroboticsresearchintern",
         "boschsoftwareengineeringcoop",
+        "boschsoftwareengineerinternagenticaiplatform",
         "bostondynamicssoftwareinternmultipleteams",
         "bostonscientificaiaccelerationintern",
         "bostonscientificaidatascienceintern",
@@ -37819,6 +37846,7 @@
         "kochdataengineeringintern",
         "kochindustriesdigitaltechnologydataintern",
         "kochindustriesmolexdigitalintern",
+        "kodiakroboticssoftwareintern",
         "komatsuroboticsintern",
         "koniagcybersolutionsaioperationsintern",
         "kontoorbrandsdataanalyticsinternanalyticsdatagovernance",
@@ -38395,6 +38423,7 @@
         "nvidiasystemssoftwareengineeringintern",
         "nvidiasystemssoftwareinternaerialphy",
         "nvidiatechnicalmarketingengineeringinterndigitalbiologyandscientificcomputing",
+        "nvidiatreasuryaccountingaisolutionengineerintern",
         "nxphwswsystemandapplicationengineerintern",
         "obsidianentertainmentgameplayengineerintern",
         "occdataintern",
@@ -38546,6 +38575,7 @@
         "plusgradeappliedaitestengineerintern",
         "plusgradedatascienceintern",
         "plusgradeuiuxdesignandfrontendengineerintern",
+        "pncfinancialservicestechnologyundergraduateintern",
         "podiumautomationsoftwareengineerintern",
         "podiumsoftwareengineerintern",
         "podsoperationsdatascienceintern",
@@ -38955,6 +38985,7 @@
         "sasjmpsoftwaretestingintern",
         "sassoftwaredeveloperinterngogolang",
         "sassoftwaredevelopmentintern",
+        "savannahrivernationallaboratoryglobalsecuritysoftwareengineerundergraduateintern",
         "savannahrivernationallaboratoryundergraduatesoftwaredeveloperinternaspire",
         "scaleaimachinelearningresearchintern",
         "schneiderelectricdigitalsecurityintern",
@@ -39274,6 +39305,7 @@
         "tactilemedicalintegrationengineerintern",
         "tactilemedicalsalesforcesoftwareengineerintern",
         "tahoetherapeuticsmachinelearningresearchintern",
+        "takedabusinessexcellenceintern",
         "takedaprocessdataengineerintern",
         "takedaqualitysystemsdataanalyticsintern",
         "takedardqualitydatascienceintern",
@@ -40151,8 +40183,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 500,
-      "last_ok": "2026-12-22T13:15:59+00:00",
+      "last_count": 503,
+      "last_ok": "2026-12-22T18:56:31+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43510,13 +43542,23 @@
         "897524200",
         "897545400",
         "897559500",
+        "897578500",
         "897595800",
-        "897597100"
+        "897597100",
+        "897602100",
+        "897610300",
+        "897616500",
+        "897646200",
+        "897655100",
+        "897655500",
+        "897676900",
+        "897678000",
+        "897699500"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-22T13:16:26+00:00",
+      "last_ok": "2026-12-22T18:57:02+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44131,7 +44173,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-22T13:16:26+00:00",
+      "last_ok": "2026-12-22T18:57:02+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44435,7 +44477,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-22T13:16:26+00:00",
+      "last_ok": "2026-12-22T18:57:02+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
