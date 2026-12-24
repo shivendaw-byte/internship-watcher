@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-24T18:28:27+00:00",
+  "last_email": "2026-12-24T23:12:36+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -193,6 +193,7 @@
     "amazonsoftwaredevelopmentengineerinternmobile",
     "amazonsoftwaredevelopmentengineerinternrobotics",
     "amazonsoftwaredevelopmentengineerinternship",
+    "amazonsoftwaredevelopmentengineermachinelearningautomatedreasoningearl",
     "amazonsoftwaredevelopmentengineerroboticsearlycareer",
     "amazonsoftwareengineeringintern",
     "amazonsoftwareengineerintern",
@@ -1265,6 +1266,7 @@
     "faithtechnologiesaiengineerintern",
     "faithtechnologiesdataengineeringintern",
     "fanaticspeopleintelligenceintern",
+    "fanniemaecybersecurityprograminternenterprise",
     "farmersmutualhailaiintern",
     "farmersmutualhailapplicationadministratorintern",
     "farmersmutualhaildataarchitectintern",
@@ -2010,6 +2012,7 @@
     "junipernetworksinfrastructuredeploymentautomationintern",
     "junipernetworksnetworkingcybersecurityintern",
     "k1aiintern",
+    "kaiserpermanentedataanalyticsintern",
     "kbrwyleservicescomputerscienceinterndefenseintel",
     "kbrwyleservicesimageprocessingsoftwareengineerintern",
     "kbrwyleservicessoftwareengineeringinterndefenseintel",
@@ -2077,6 +2080,7 @@
     "komatsuroboticsintern",
     "koniagcybercybersecurityintern",
     "koniagcybersolutionsaioperationsintern",
+    "koniagcybersolutionscybersecurityintern",
     "kontoorbrandsdataanalyticsinternanalyticsdatagovernance",
     "kontoorbrandsdatascienceinterndemandplanning",
     "kontoorbrandsinformationsecurityintern",
@@ -2739,6 +2743,12 @@
     "paypalsoftwareengineerintern",
     "pdtpartnerssystemsengineeringintern",
     "pebldevsecopsintern",
+    "pegasystemscloudengineeringintern",
+    "pegasystemsproductmanagementintern",
+    "pegasystemssoftwareengineeringinterncustomerserviceandgenai",
+    "pegasystemssoftwareengineerintern",
+    "pegasystemsuiengineeringintern",
+    "pegasystemsuxengineeringintern",
     "pennengineeringaidataintern",
     "pennstateuniversitycybersecurityengineerintern",
     "pennsylvaniastateuniversityresearchanddevelopmentengineerintern",
@@ -2824,6 +2834,7 @@
     "ptcsoftwareengineerintern",
     "publicisgroupesoftwareengineeringintern",
     "publicisgroupesoftwareengineerintern",
+    "publicserviceenterprisegroupitinterneapsintegration",
     "punchthroughdesigncloudsoftwareengineerintern",
     "purestoragesoftwareengineerintern",
     "purissoftwareengineerintern",
@@ -3395,6 +3406,7 @@
     "summitcreditunionsoftwareapplicationengineerintern",
     "sundtsupportgroupinterndataengineering",
     "sunlifedatascienceintern",
+    "sunocodataanalyticsintern",
     "superhumanmachinelearningresearchintern",
     "susquehannadiscoverycapitalmarketsdeadlinenotpublished",
     "susquehannadiscoveryoperationsdeadlinenotpublished",
@@ -3992,6 +4004,7 @@
     "westinghouseelectriccompanysoftwaredeveloperinterntoolsapps",
     "westinghouseelectriccompanysoftwaredevelopmentintern",
     "westinghouseelectriccompanysoftwareengineeringintern",
+    "westmonroecybersecuritycloudandinfrastructureconsultingintern",
     "westmonroesoftwareengineeringconsultantinternaiconcentration",
     "wexsoftwareengineerintern",
     "wgusoftwareproductintern",
@@ -4084,7 +4097,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-24T18:28:26+00:00",
+      "last_ok": "2026-12-24T23:12:34+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5183,8 +5196,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 418,
-      "last_ok": "2026-12-24T18:27:51+00:00",
+      "last_count": 421,
+      "last_ok": "2026-12-24T23:11:55+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8543,7 +8556,10 @@
         "10636036",
         "10636215",
         "10636270",
+        "10636534",
+        "10636535",
         "10636599",
+        "10636896",
         "10636899",
         "10636920",
         "10637022",
@@ -8561,6 +8577,9 @@
         "10637370",
         "10637371",
         "10637414",
+        "10637544",
+        "10637561",
+        "10637587",
         "3071340",
         "3088741",
         "3104589",
@@ -9388,8 +9407,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 1983,
-      "last_ok": "2026-12-24T18:27:44+00:00",
+      "last_count": 1979,
+      "last_ok": "2026-12-24T23:11:49+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15625,7 +15644,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 284,
-      "last_ok": "2026-12-24T18:27:18+00:00",
+      "last_ok": "2026-12-24T23:11:28+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -26650,7 +26669,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-24T18:28:24+00:00",
+      "last_ok": "2026-12-24T23:12:32+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36075,8 +36094,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2410,
-      "last_ok": "2026-12-24T18:28:26+00:00",
+      "last_count": 2422,
+      "last_ok": "2026-12-24T23:12:34+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -37346,6 +37365,7 @@
         "faithtechnologiesaiengineerintern",
         "faithtechnologiesdataengineeringintern",
         "fanaticspeopleintelligenceintern",
+        "fanniemaecybersecurityprograminternenterprise",
         "farmersmutualhailaiintern",
         "farmersmutualhailapplicationadministratorintern",
         "farmersmutualhaildataarchitectintern",
@@ -38003,6 +38023,7 @@
         "junipernetworksinfrastructuredeploymentautomationintern",
         "junipernetworksnetworkingcybersecurityintern",
         "k1aiintern",
+        "kaiserpermanentedataanalyticsintern",
         "kastlesoftwareengineerintern",
         "kbrwyleservicescomputerscienceinterndefenseinteldi",
         "kbrwyleservicesimageprocessingsoftwareengineerintern",
@@ -38079,6 +38100,7 @@
         "komatsuroboticsintern",
         "koniagcybercybersecurityintern",
         "koniagcybersolutionsaioperationsintern",
+        "koniagcybersolutionscybersecurityintern",
         "kontoorbrandsdataanalyticsinternanalyticsdatagovernance",
         "kontoorbrandsdatascienceinterndemandplanning",
         "kontoorbrandsinformationsecurityintern",
@@ -38783,6 +38805,12 @@
         "pdtpartnerssystemsengineeringintern",
         "pebldevsecopsintern",
         "peblsoftwareengineeringintern",
+        "pegasystemscloudengineeringintern",
+        "pegasystemsproductmanagementintern",
+        "pegasystemssoftwareengineeringinterncustomerserviceandgenai",
+        "pegasystemssoftwareengineerintern",
+        "pegasystemsuiengineeringintern",
+        "pegasystemsuxengineeringintern",
         "pennengineeringaidataintern",
         "pennstateuniversitycybersecurityengineerintern",
         "pennsylvaniastateuniversityresearchanddevelopmentengineerintern",
@@ -38882,6 +38910,7 @@
         "ptcsoftwareengineerintern",
         "publicisgroupesoftwareengineeringintern",
         "publicisgroupesoftwareengineerintern",
+        "publicserviceenterprisegroupitinterneapsintegration",
         "punchthroughdesigncloudsoftwareengineerintern",
         "purestoragesoftwareengineerintern",
         "purissoftwareengineerintern",
@@ -39523,6 +39552,7 @@
         "summitcreditunionsoftwareapplicationengineerintern",
         "sundtsupportgroupinterndataengineering",
         "sunlifedatascienceintern",
+        "sunocodataanalyticsintern",
         "superhumanmachinelearningresearchintern",
         "susquehannainternationalgroupmachinelearningengineeringintern",
         "susquehannainternationalgroupsellsideresearchrotationalprogramintern",
@@ -40045,6 +40075,7 @@
         "westinghouseelectriccompanysoftwaredeveloperinterntoolsapps",
         "westinghouseelectriccompanysoftwaredevelopmentintern",
         "westinghouseelectriccompanysoftwareengineeringintern",
+        "westmonroecybersecuritycloudandinfrastructureconsultingintern",
         "westmonroesoftwareengineeringconsultantinternaiconcentration",
         "wexsoftwareengineerintern",
         "wgusoftwareproductintern",
@@ -40450,7 +40481,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 507,
-      "last_ok": "2026-12-24T18:27:58+00:00",
+      "last_ok": "2026-12-24T23:12:06+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43863,7 +43894,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-24T18:28:25+00:00",
+      "last_ok": "2026-12-24T23:12:33+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44478,7 +44509,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-24T18:28:24+00:00",
+      "last_ok": "2026-12-24T23:12:32+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44782,7 +44813,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-24T18:28:25+00:00",
+      "last_ok": "2026-12-24T23:12:33+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
