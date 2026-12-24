@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-24T13:00:45+00:00",
+  "last_email": "2026-12-24T18:28:27+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -968,6 +968,7 @@
     "cswholesalegrocersisinternwebapplications",
     "ctgtaievaluationresearchintern",
     "culversbusinessanalyticsintern",
+    "cumminsinformationtechnologyintern",
     "cventsoftwareengineerintern",
     "cvshealthdataengineeringinterninnovationtechnology",
     "cvshealthdatascienceinterninnovationtechnology",
@@ -1174,6 +1175,7 @@
     "eurofinsbusinessintelligenceintern",
     "everesttechnologyintern",
     "eversourceenergyitsecurityinternartificialintelligence",
+    "evolvetechnologyappliedscientistinterncvandsensorfusion",
     "evolvtechnologiesfrontendsoftwareengineeringintern",
     "evolvtechnologiesmlengineerinternedgeaimodeloptimization",
     "expediagroupmobileengineerintern",
@@ -3389,6 +3391,8 @@
     "studentsplusstartupsvroompowersoftwareengineeringintern",
     "substratesystemssoftwareengineerintern",
     "subtotalsoftwareengineerintern",
+    "summitcredituniondataanalystintern",
+    "summitcreditunionsoftwareapplicationengineerintern",
     "sundtsupportgroupinterndataengineering",
     "sunlifedatascienceintern",
     "superhumanmachinelearningresearchintern",
@@ -4051,6 +4055,7 @@
     "zebratechnologieswwancellularengineerintern",
     "zillowdatascienceintern",
     "zillowsoftwaredevelopmentengineerintern",
+    "zionsbancorporationsoftwareengineerintern",
     "ziplinesoftwaresystemsvalidationintern",
     "ziplinesystemtestautomationintern",
     "ziprecruitersoftwareengineerintern",
@@ -4079,7 +4084,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-24T13:00:42+00:00",
+      "last_ok": "2026-12-24T18:28:26+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5178,8 +5183,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 416,
-      "last_ok": "2026-12-24T12:59:57+00:00",
+      "last_count": 418,
+      "last_ok": "2026-12-24T18:27:51+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8552,6 +8557,10 @@
         "10637151",
         "10637152",
         "10637153",
+        "10637337",
+        "10637370",
+        "10637371",
+        "10637414",
         "3071340",
         "3088741",
         "3104589",
@@ -9379,8 +9388,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 1984,
-      "last_ok": "2026-12-24T12:59:49+00:00",
+      "last_count": 1983,
+      "last_ok": "2026-12-24T18:27:44+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -10601,6 +10610,7 @@
         "R1002478",
         "R1002479",
         "R1002481",
+        "R1002483",
         "R1002484",
         "R1002485",
         "R1002491",
@@ -15615,7 +15625,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 284,
-      "last_ok": "2026-12-24T12:59:24+00:00",
+      "last_ok": "2026-12-24T18:27:18+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -26640,7 +26650,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-24T13:00:40+00:00",
+      "last_ok": "2026-12-24T18:28:24+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36065,8 +36075,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2406,
-      "last_ok": "2026-12-24T13:00:42+00:00",
+      "last_count": 2410,
+      "last_ok": "2026-12-24T18:28:26+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -37071,6 +37081,7 @@
         "ctgtaievaluationresearchintern",
         "cubistsystematicstrategiesquantitativedeveloperintern",
         "culversbusinessanalyticsintern",
+        "cumminsinformationtechnologyintern",
         "cventsoftwareengineerintern",
         "cvshealthdataengineeringinterninnovationtechnology",
         "cvshealthdatascienceinterninnovationtechnology",
@@ -37314,6 +37325,7 @@
         "eurofinsbusinessintelligenceintern",
         "everesttechnologyintern",
         "eversourceenergyitsecurityinternartificialintelligence",
+        "evolvetechnologyappliedscientistinterncvandsensorfusion",
         "evolvtechnologiesfrontendsoftwareengineeringintern",
         "evolvtechnologiesmlengineerinternedgeaimodeloptimization",
         "exasoftwareengineerintern",
@@ -39507,6 +39519,8 @@
         "studentsplusstartupsvroompowersoftwareengineeringintern",
         "substratesystemssoftwareengineerintern",
         "subtotalsoftwareengineerintern",
+        "summitcredituniondataanalystintern",
+        "summitcreditunionsoftwareapplicationengineerintern",
         "sundtsupportgroupinterndataengineering",
         "sunlifedatascienceintern",
         "superhumanmachinelearningresearchintern",
@@ -40096,6 +40110,7 @@
         "zebratechnologieswwancellularengineerintern",
         "zillowdatascienceintern",
         "zillowsoftwaredevelopmentengineerintern",
+        "zionsbancorporationsoftwareengineerintern",
         "ziplinesoftwaresystemsvalidationintern",
         "ziplinesystemtestautomationintern",
         "ziprecruitersoftwareengineerintern",
@@ -40434,8 +40449,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 506,
-      "last_ok": "2026-12-24T13:00:12+00:00",
+      "last_count": 507,
+      "last_ok": "2026-12-24T18:27:58+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43848,7 +43863,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-24T13:00:41+00:00",
+      "last_ok": "2026-12-24T18:28:25+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44463,7 +44478,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-24T13:00:40+00:00",
+      "last_ok": "2026-12-24T18:28:24+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44767,7 +44782,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-24T13:00:40+00:00",
+      "last_ok": "2026-12-24T18:28:25+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
