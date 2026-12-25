@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-25T12:54:16+00:00",
+  "last_email": "2026-12-25T18:31:04+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -517,6 +517,7 @@
     "bloomenergyaisolutionsengineerintern",
     "bloomenergydatascienceintern",
     "bloomenergyrmccdatascienceintern",
+    "bloomenergysystemtestengineeringsoftwareintern",
     "bluecrossandblueshieldofkansascybersecurityiamintern",
     "bluecrossandblueshieldofkansascybersecurityintern",
     "bluecrossblueshieldofmichigandatasciencebiostatisticianintern",
@@ -3231,14 +3232,24 @@
     "shurecloudsoftwareengineeringintern",
     "shuredataengineeringintern",
     "shureembeddedsoftwareintern",
+    "siemens3dtechintern",
     "siemensagenticanalyticsdataintern",
+    "siemensaisoftwaredeveloperinternti",
     "siemensdigitalindustriessoftwarestrategicstudentprogramaisoftwaredevel",
     "siemensdigitalindustriessoftwarestrategicstudentprogramdigitalenterpri",
     "siemensdigitalindustriessoftwarestrategicstudentprograminfrastructures",
     "siemensdigitalindustriessoftwarestrategicstudentprogramsoftwaredevelop",
     "siemensdigitalindustriessoftwarestrategicstudentprogramsoftwareenginee",
+    "siemensinfrastructuresecuritysoftwareengineerinternelectronicboardsyst",
+    "siemensphysicaldesignproductengineeringinterneda",
     "siemenspythonbackenddeveloperinternenergyflexibilityplatform",
+    "siemenssoftwaredeveloperinternlifecyclecollaborationsoftware",
+    "siemenssoftwaredevelopmentinterneda",
+    "siemenssoftwaredevelopmentinternlcs",
+    "siemenssoftwaredevelopmentinternlifecyclecollaborationsoftware",
+    "siemenssoftwaredevelopmentinternsimulationandtestsolutions",
     "siemenssoftwareengineerintern",
+    "siemenssoftwareengineerinternproductengineeringsoftware",
     "siemenssoftwarequalityassuranceinternebs",
     "sierranevadacorporationcybersecurityanalystintern",
     "sierranevadacorporationdevopsengineerintern",
@@ -3339,6 +3350,7 @@
     "southernfarmbureaulifeinsurancebusinessintelligencedatainsightsintern",
     "southernfarmbureaulifeinsurancecybersecurityintern",
     "southernfarmbureaulifeinsurancedataengineerintern",
+    "southernfirstbankdevelopmentprogrammingintern",
     "southernmississippitradingaiandbusinessanalyticsintern",
     "southstatebankquantitativeintern",
     "southwestpowerpoolidentityandaccessmanagementanalystinterninformations",
@@ -3449,6 +3461,7 @@
     "tactilemedicalsalesforcesoftwareengineerintern",
     "tahoetherapeuticsmachinelearningresearchintern",
     "takedabusinessexcellenceintern",
+    "takedamanufacturingscienceaimlintern",
     "takedaprocessdataengineerintern",
     "takedaqualitysystemsdataanalyticsintern",
     "takedardqualitydatascienceintern",
@@ -4102,7 +4115,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-25T12:54:14+00:00",
+      "last_ok": "2026-12-25T18:31:02+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5202,7 +5215,7 @@
     },
     "Amazon": {
       "last_count": 420,
-      "last_ok": "2026-12-25T12:53:20+00:00",
+      "last_ok": "2026-12-25T18:30:09+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9412,8 +9425,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 1976,
-      "last_ok": "2026-12-25T12:53:14+00:00",
+      "last_count": 1975,
+      "last_ok": "2026-12-25T18:30:00+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15649,7 +15662,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 278,
-      "last_ok": "2026-12-25T12:52:53+00:00",
+      "last_ok": "2026-12-25T18:29:37+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -26117,7 +26130,7 @@
     },
     "Federal Reserve System": {
       "last_count": 140,
-      "last_ok": "2026-12-25T12:53:26+00:00",
+      "last_ok": "2026-12-25T18:30:17+00:00",
       "seen": [
         "R-0000029562",
         "R-0000030430",
@@ -26707,7 +26720,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-25T12:54:13+00:00",
+      "last_ok": "2026-12-25T18:30:57+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36132,8 +36145,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2426,
-      "last_ok": "2026-12-25T12:54:14+00:00",
+      "last_count": 2439,
+      "last_ok": "2026-12-25T18:31:02+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36657,6 +36670,7 @@
         "bloomenergyaisolutionsengineerintern",
         "bloomenergydatascienceintern",
         "bloomenergyrmccdatascienceintern",
+        "bloomenergysystemtestengineeringsoftwareintern",
         "bluecrossandblueshieldofkansascybersecurityiamintern",
         "bluecrossandblueshieldofkansascybersecurityintern",
         "bluecrossblueshieldofmichigandatasciencebiostatisticianintern",
@@ -39409,14 +39423,24 @@
         "shurecloudsoftwareengineeringintern",
         "shuredataengineeringintern",
         "shureembeddedsoftwareintern",
+        "siemens3dtechintern",
         "siemensagenticanalyticsdataintern",
+        "siemensaisoftwaredeveloperinternti",
         "siemensdigitalindustriessoftwarestrategicstudentprogramaisoftwaredevelopmentinte",
         "siemensdigitalindustriessoftwarestrategicstudentprogramdigitalenterprisesoftware",
         "siemensdigitalindustriessoftwarestrategicstudentprograminfrastructuresecuritysof",
         "siemensdigitalindustriessoftwarestrategicstudentprogramsoftwaredevelopmentintern",
         "siemensdigitalindustriessoftwarestrategicstudentprogramsoftwareengineeringintern",
+        "siemensinfrastructuresecuritysoftwareengineerinternelectronicboardsystems",
+        "siemensphysicaldesignproductengineeringinterneda",
         "siemenspythonbackenddeveloperinternenergyflexibilityplatform",
+        "siemenssoftwaredeveloperinternlifecyclecollaborationsoftware",
+        "siemenssoftwaredevelopmentinterneda",
+        "siemenssoftwaredevelopmentinternlcs",
+        "siemenssoftwaredevelopmentinternlifecyclecollaborationsoftware",
+        "siemenssoftwaredevelopmentinternsimulationandtestsolutions",
         "siemenssoftwareengineerintern",
+        "siemenssoftwareengineerinternproductengineeringsoftware",
         "siemenssoftwarequalityassuranceinternebs",
         "sierranevadacorporationcybersecurityanalystintern",
         "sierranevadacorporationdevopsengineerintern",
@@ -39520,6 +39544,7 @@
         "southernfarmbureaulifeinsurancebusinessintelligencedatainsightsintern",
         "southernfarmbureaulifeinsurancecybersecurityintern",
         "southernfarmbureaulifeinsurancedataengineerintern",
+        "southernfirstbankdevelopmentprogrammingintern",
         "southernmississippitradingaiandbusinessanalyticsintern",
         "southstatebankquantitativeintern",
         "southwestpowerpoolidentityandaccessmanagementiamanalystinterninformationsecurity",
@@ -39634,6 +39659,7 @@
         "tactilemedicalsalesforcesoftwareengineerintern",
         "tahoetherapeuticsmachinelearningresearchintern",
         "takedabusinessexcellenceintern",
+        "takedamanufacturingscienceaimlintern",
         "takedaprocessdataengineerintern",
         "takedaqualitysystemsdataanalyticsintern",
         "takedardqualitydatascienceintern",
@@ -40525,7 +40551,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 507,
-      "last_ok": "2026-12-25T12:53:31+00:00",
+      "last_ok": "2026-12-25T18:30:19+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43938,7 +43964,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-25T12:54:13+00:00",
+      "last_ok": "2026-12-25T18:30:59+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44553,7 +44579,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-25T12:54:13+00:00",
+      "last_ok": "2026-12-25T18:30:58+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44857,7 +44883,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-25T12:54:13+00:00",
+      "last_ok": "2026-12-25T18:30:58+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
