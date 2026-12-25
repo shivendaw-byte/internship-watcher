@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-24T23:12:36+00:00",
+  "last_email": "2026-12-25T03:19:29+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -83,6 +83,7 @@
     "agcoembeddedsoftwareengineerintern",
     "aidashsoftwareengineeringinternbackend",
     "airbnbsoftwareengineeringintern",
+    "airbornemaintenanceandengineeringservicessoftwareengineerintern",
     "airbustooltechnologyanddevelopmentengineeringintern",
     "aircombateffectivenessconsultinggroupaiapplicationdeveloperintern",
     "airspaceintelligencesoftwareengineerintern",
@@ -1177,6 +1178,7 @@
     "everesttechnologyintern",
     "eversourceenergyitsecurityinternartificialintelligence",
     "evolvetechnologyappliedscientistinterncvandsensorfusion",
+    "evolvtechnologiesappliedscientistinterncvsensorfusion",
     "evolvtechnologiesfrontendsoftwareengineeringintern",
     "evolvtechnologiesmlengineerinternedgeaimodeloptimization",
     "expediagroupmobileengineerintern",
@@ -1486,6 +1488,7 @@
     "generaldynamicsinformationtechnologyainetworkengineeringintern",
     "generaldynamicsinformationtechnologyartificialintelligencemachinelearn",
     "generaldynamicsinformationtechnologyartificialintelligencesoftwaredeve",
+    "generaldynamicsinformationtechnologyclouddeveloperintern",
     "generaldynamicsinformationtechnologycloudservicesintern",
     "generaldynamicsinformationtechnologycybersecurityassociateintern",
     "generaldynamicsinformationtechnologydataanalyticsassociateintern",
@@ -2805,6 +2808,7 @@
     "pricewaterhousecoopersdataengineeringinternstateandlocaltax",
     "pricewaterhousecooperspwcdataengineeringinternstateandlocaltax",
     "pricewaterhousecooperspwcsoftwareengineeringinterntaxinnovationdeliver",
+    "primordiantrobotsoftwareintern",
     "principalfinancialgroupquantitativeanalystinternquantitativeresearch",
     "proctergamblepgitsecurityintern",
     "prologisaiandautomationinternit",
@@ -4097,7 +4101,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-24T23:12:34+00:00",
+      "last_ok": "2026-12-25T03:19:27+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5196,8 +5200,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 421,
-      "last_ok": "2026-12-24T23:11:55+00:00",
+      "last_count": 420,
+      "last_ok": "2026-12-25T03:18:53+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9408,7 +9412,7 @@
     },
     "Capital One": {
       "last_count": 1979,
-      "last_ok": "2026-12-24T23:11:49+00:00",
+      "last_ok": "2026-12-25T03:18:46+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15643,8 +15647,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 284,
-      "last_ok": "2026-12-24T23:11:28+00:00",
+      "last_count": 278,
+      "last_ok": "2026-12-25T03:18:18+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -24241,6 +24245,7 @@
         "1451918333",
         "1451923333",
         "1451924533",
+        "1451940233",
         "1451945833",
         "1451970333",
         "1451971133",
@@ -24249,6 +24254,7 @@
         "1451987733",
         "1451991233",
         "1452008433",
+        "1452013133",
         "1452018833",
         "1452050233",
         "1452053833",
@@ -25472,6 +25478,7 @@
         "1459554633",
         "1459555333",
         "1459555633",
+        "1459564433",
         "1459566733",
         "1459571933",
         "1459576433",
@@ -25603,7 +25610,34 @@
         "1460814533",
         "1460836933",
         "1460837933",
+        "1460857133",
+        "1460872633",
+        "1460873233",
+        "1460874033",
+        "1460874433",
+        "1460874733",
+        "1460874933",
+        "1460875733",
+        "1460884333",
+        "1460927733",
+        "1460933833",
+        "1460935033",
+        "1460938433",
+        "1460973233",
+        "1460999633",
+        "1461018033",
+        "1461071733",
         "1461078033",
+        "1461082033",
+        "1461086033",
+        "1461104133",
+        "1461117533",
+        "1461122433",
+        "1461127533",
+        "1461158233",
+        "1461174933",
+        "1461187333",
+        "1461188833",
         "1461273433",
         "1461376033",
         "1461439533",
@@ -26669,7 +26703,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-24T23:12:32+00:00",
+      "last_ok": "2026-12-25T03:19:26+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36094,8 +36128,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2422,
-      "last_ok": "2026-12-24T23:12:34+00:00",
+      "last_count": 2426,
+      "last_ok": "2026-12-25T03:19:27+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36181,6 +36215,7 @@
         "aidashsoftwareengineeringinternbackend",
         "aimdefencecomputervisionengineeringintern",
         "airbnbsoftwareengineeringintern",
+        "airbornemaintenanceandengineeringservicessoftwareengineerintern",
         "airbustooltechnologyanddevelopmentengineeringintern",
         "aircombateffectivenessconsultinggroupaiapplicationdeveloperintern",
         "airspaceintelligencesoftwareengineerintern",
@@ -37345,6 +37380,7 @@
         "everesttechnologyintern",
         "eversourceenergyitsecurityinternartificialintelligence",
         "evolvetechnologyappliedscientistinterncvandsensorfusion",
+        "evolvtechnologiesappliedscientistinterncvsensorfusion",
         "evolvtechnologiesfrontendsoftwareengineeringintern",
         "evolvtechnologiesmlengineerinternedgeaimodeloptimization",
         "exasoftwareengineerintern",
@@ -37477,6 +37513,7 @@
         "generaldynamicsinformationtechnologyartificialintelligencemachinelearninginternd",
         "generaldynamicsinformationtechnologyartificialintelligencemachinelearningsoftwar",
         "generaldynamicsinformationtechnologyartificialintelligencesoftwaredeveloperinter",
+        "generaldynamicsinformationtechnologyclouddeveloperintern",
         "generaldynamicsinformationtechnologycloudservicesintern",
         "generaldynamicsinformationtechnologycybersecurityassociateintern",
         "generaldynamicsinformationtechnologydataanalyticsassociateintern",
@@ -38880,6 +38917,7 @@
         "pricewaterhousecoopersdataengineeringinternstateandlocaltaxsalt",
         "pricewaterhousecooperspwcdataengineeringinternstateandlocaltaxsalt",
         "pricewaterhousecooperspwcsoftwareengineeringinterntaxinnovationdeliveryexperienc",
+        "primordiantrobotsoftwareintern",
         "principalfinancialgroupquantitativeanalystinternquantitativeresearch",
         "proctergamblepgitsecurityintern",
         "prologisaiandautomationinternit",
@@ -40481,7 +40519,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 507,
-      "last_ok": "2026-12-24T23:12:06+00:00",
+      "last_ok": "2026-12-25T03:19:00+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -43894,7 +43932,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-24T23:12:33+00:00",
+      "last_ok": "2026-12-25T03:19:26+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44509,7 +44547,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-24T23:12:32+00:00",
+      "last_ok": "2026-12-25T03:19:26+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44813,7 +44851,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-24T23:12:33+00:00",
+      "last_ok": "2026-12-25T03:19:26+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
