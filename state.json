@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-25T23:11:27+00:00",
+  "last_email": "2026-12-26T03:17:27+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1640,6 +1640,10 @@
     "growtherapysoftwareengineerintern",
     "grvtyaiscientistintern",
     "gtienergydatascienceintern",
+    "guardanthealthaidatascienceintern",
+    "guardanthealthsoftwareaiintern",
+    "guardanthealthsoftwareengineerintern",
+    "guardanthealthwebapplicationsintern",
     "guardianlifeaimachinelearninginterndigitaltechnology",
     "guardianlifeapplicationdevelopmentinterndigitaltechnology",
     "guardianlifeclouddevopsinterndigitaltechnology",
@@ -3771,6 +3775,7 @@
     "universityofphoenixapplicationengineerintern",
     "universityofphoenixdataengineerintern",
     "universityofsouthfloridacybersecurityanalyststudentassistantintern",
+    "universityoftexasataustinanalyticsintern",
     "unumitintern",
     "uplimitsoftwareengineerintern",
     "upstartappliedscientistintern",
@@ -4133,7 +4138,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-25T23:11:26+00:00",
+      "last_ok": "2026-12-26T03:17:24+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5233,7 +5238,7 @@
     },
     "Amazon": {
       "last_count": 420,
-      "last_ok": "2026-12-25T23:10:37+00:00",
+      "last_ok": "2026-12-26T03:16:46+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9444,7 +9449,7 @@
     },
     "Capital One": {
       "last_count": 1975,
-      "last_ok": "2026-12-25T23:10:30+00:00",
+      "last_ok": "2026-12-26T03:16:41+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15679,8 +15684,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 278,
-      "last_ok": "2026-12-25T23:10:05+00:00",
+      "last_count": 270,
+      "last_ok": "2026-12-26T03:16:20+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25670,15 +25675,55 @@
         "1461174933",
         "1461187333",
         "1461188833",
+        "1461190933",
+        "1461193933",
+        "1461194733",
+        "1461195533",
+        "1461202433",
+        "1461207733",
+        "1461210833",
+        "1461223333",
+        "1461225733",
+        "1461238833",
+        "1461246933",
+        "1461263033",
+        "1461267833",
         "1461273433",
+        "1461286633",
+        "1461291433",
+        "1461301833",
+        "1461302633",
+        "1461335433",
+        "1461344733",
+        "1461350333",
+        "1461354933",
         "1461376033",
+        "1461383933",
+        "1461384633",
+        "1461389033",
+        "1461398333",
+        "1461409333",
+        "1461416833",
+        "1461429333",
         "1461439533",
+        "1461447333",
+        "1461457633",
+        "1461463833",
+        "1461464233",
+        "1461466933",
+        "1461467433",
+        "1461467833",
+        "1461468033",
         "1461483833",
         "1461493333",
         "1461497233",
         "1461497333",
         "1461503233",
+        "1461507833",
+        "1461509233",
         "1461515033",
+        "1461521033",
+        "1461521133",
         "1461604933",
         "1461605133",
         "1461650833",
@@ -26738,7 +26783,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-25T23:11:23+00:00",
+      "last_ok": "2026-12-26T03:17:22+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36168,8 +36213,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2463,
-      "last_ok": "2026-12-25T23:11:25+00:00",
+      "last_count": 2468,
+      "last_ok": "2026-12-26T03:17:23+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -37699,6 +37744,10 @@
         "growtherapysoftwareengineerintern",
         "grvtyaiscientistintern",
         "gtienergydatascienceintern",
+        "guardanthealthaidatascienceintern",
+        "guardanthealthsoftwareaiintern",
+        "guardanthealthsoftwareengineerintern",
+        "guardanthealthwebapplicationsintern",
         "guardianlifeaimachinelearninginterndigitaltechnology",
         "guardianlifeapplicationdevelopmentinterndigitaltechnology",
         "guardianlifeclouddevopsinterndigitaltechnology",
@@ -40043,6 +40092,7 @@
         "universityofphoenixapplicationengineerintern",
         "universityofphoenixdataengineerintern",
         "universityofsouthfloridacybersecurityanalyststudentassistantintern",
+        "universityoftexasataustinanalyticsintern",
         "unumitintern",
         "uplimitsoftwareengineerintern",
         "upstartappliedscientistintern",
@@ -40597,7 +40647,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 507,
-      "last_ok": "2026-12-25T23:10:46+00:00",
+      "last_ok": "2026-12-26T03:16:56+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44010,7 +44060,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-25T23:11:24+00:00",
+      "last_ok": "2026-12-26T03:17:23+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44625,7 +44675,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-25T23:11:24+00:00",
+      "last_ok": "2026-12-26T03:17:22+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -44929,7 +44979,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-25T23:11:24+00:00",
+      "last_ok": "2026-12-26T03:17:23+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
