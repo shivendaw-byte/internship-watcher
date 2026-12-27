@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-26T21:16:08+00:00",
+  "last_email": "2026-12-27T03:38:59+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -20,6 +20,7 @@
     "acehardwarecorporationitassociatesoftwareengineerintern",
     "acimacybersecurityintern",
     "acronaviationsoftwareengineerintern",
+    "acstechnologiessoftwareengineerintern",
     "activisionblizzarddataplatformengineeringintern",
     "activisionblizzardgamesystemsengineeringintern",
     "activisionblizzardsitereliabilityengineeringintern",
@@ -45,6 +46,7 @@
     "adthardwareengineeringconnecteddevicesintern",
     "adttechnologyengineeringintern",
     "advanceautopartsdatascienceintern",
+    "advancedassemblyproductsaiautomationengineerintern",
     "aechelontechnologyjuniorsoftwareengineerintern",
     "aechelontechnologyjuniorsoftwareengineerinternrtk",
     "aerospacecorporationcloudsolutionsengineerinternsitereliability",
@@ -1431,6 +1433,7 @@
     "firstresonanceforwarddeployedengineeringintern",
     "firstresonancesoftwareengineeringinternplatform",
     "fiservtechnologyinterncybersecurity",
+    "fishbeckdatascienceandaimachinelearningintern",
     "flagshippioneeringmlintern",
     "flintengineeringintern",
     "floridaatlanticuniversitydataanalystintern",
@@ -2439,6 +2442,7 @@
     "mongodbsoftwareengineerintern",
     "monolithicpowersystemsapplicationsengineerintern",
     "monolithicpowersystemsinciosipadosengineeringintern",
+    "monosolapplicationdevelopmentintern",
     "moodysappliedaianalyticsintern",
     "moogdesignengineerinternembeddedsystems",
     "moogproductengineeringintern",
@@ -2864,6 +2868,7 @@
     "prospectequitiesbackendfrontenddeveloperintern",
     "protagonistsoftwareengineeringintern",
     "proterracybersecurityintern",
+    "psegitinterneapsintegration",
     "ptcarenaengineeringintern",
     "ptccreocoregeometryintern",
     "ptccreographicsengineeringintern",
@@ -2877,6 +2882,7 @@
     "publicisgroupesoftwareengineeringintern",
     "publicisgroupesoftwareengineerintern",
     "publicserviceenterprisegroupitinterneapsintegration",
+    "publisherscirculationfulfillmentsoftwaredevelopmentinternit",
     "punchthroughdesigncloudsoftwareengineerintern",
     "purdueuniversityundergraduaterealtimesimulationprogrammerintern",
     "purestoragesoftwareengineerintern",
@@ -3170,6 +3176,8 @@
     "sapstarbusinessfocuspaidmultiyearrotationsfirstsecondyearfocusattypica",
     "sapstartechnicalfocuspaidmultiyearrotationsfirstsecondyearfocusattypic",
     "sardineengineeringintern",
+    "sargentlundyaiautomationintern",
+    "sargentlundysoftwareengineerintern",
     "sascybersecuritycomplianceandaiautomationintern",
     "sasdatascienceresearchintern",
     "sasjmpsoftwaretestingintern",
@@ -3214,6 +3222,7 @@
     "sedarosoftwareengineerintern",
     "selectiveinsurancecompanyofamericaitcommerciallinesintern",
     "selectiveinsurancecompanyofamericaitinformationmanagementintern",
+    "selectiveinsuranceitdataengineeringintern",
     "selectiveinsuranceitinformationmanagementintern",
     "semianalysisaitokenomicsintern",
     "semianalysisdataengineerintern",
@@ -3509,6 +3518,7 @@
     "takedaprocessdataengineerintern",
     "takedaqualitysystemsdataanalyticsintern",
     "takedardqualitydatascienceintern",
+    "taketwodataintelligenceanalystintern",
     "taleosocialsourcingcomputationaldesignintern",
     "taleosocialsourcingsoftwaredevelopmentintern",
     "talossoftwareengineerinterndealer",
@@ -3932,6 +3942,7 @@
     "veeamsoftwarepolicyengineeringintern",
     "veevasystemssoftwareengineerintern",
     "venerableitintern",
+    "ventriloaisoftwareengineerintern",
     "veoliafieldengineeringintern",
     "veoliamanufacturingsoftwareengineerintern",
     "veoliaoperationsengineeringintern",
@@ -4162,7 +4173,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-26T21:16:05+00:00",
+      "last_ok": "2026-12-27T03:38:57+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5262,7 +5273,7 @@
     },
     "Amazon": {
       "last_count": 418,
-      "last_ok": "2026-12-26T21:15:26+00:00",
+      "last_ok": "2026-12-27T03:38:17+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9473,7 +9484,7 @@
     },
     "Capital One": {
       "last_count": 1974,
-      "last_ok": "2026-12-26T21:15:18+00:00",
+      "last_ok": "2026-12-27T03:38:09+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15708,8 +15719,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 269,
-      "last_ok": "2026-12-26T21:14:53+00:00",
+      "last_count": 271,
+      "last_ok": "2026-12-27T03:37:46+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -16925,6 +16936,7 @@
         "1382642333",
         "1382651933",
         "1382680533",
+        "1382706033",
         "1382725133",
         "1382745833",
         "1382750033",
@@ -25748,6 +25760,10 @@
         "1461515033",
         "1461521033",
         "1461521133",
+        "1461540333",
+        "1461546333",
+        "1461546933",
+        "1461547633",
         "1461604933",
         "1461605133",
         "1461650833",
@@ -26216,8 +26232,8 @@
       ]
     },
     "Federal Reserve System": {
-      "last_count": 140,
-      "last_ok": "2026-12-25T23:10:43+00:00",
+      "last_count": 139,
+      "last_ok": "2026-12-27T03:38:25+00:00",
       "seen": [
         "R-0000029562",
         "R-0000030430",
@@ -26807,7 +26823,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-26T21:16:03+00:00",
+      "last_ok": "2026-12-27T03:38:55+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36237,8 +36253,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2496,
-      "last_ok": "2026-12-26T21:16:05+00:00",
+      "last_count": 2507,
+      "last_ok": "2026-12-27T03:38:57+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36260,6 +36276,7 @@
         "acehardwarecorporationitassociatesoftwareengineerintern",
         "acimacybersecurityintern",
         "acronaviationsoftwareengineerintern",
+        "acstechnologiessoftwareengineerintern",
         "activisionblizzarddataplatformengineeringintern",
         "activisionblizzardgamesystemsengineeringintern",
         "activisionblizzardsitereliabilityengineeringintern",
@@ -36285,6 +36302,7 @@
         "adthardwareengineeringconnecteddevicesintern",
         "adttechnologyengineeringintern",
         "advanceautopartsdatascienceintern",
+        "advancedassemblyproductsaiautomationengineerintern",
         "aechelontechnologyjuniorsoftwareengineerintern",
         "aechelontechnologyjuniorsoftwareengineerinternrtk",
         "aerospacecorporationcloudsolutionsengineerinternsitereliability",
@@ -37568,6 +37586,7 @@
         "fiservapplicationdevelopmentintern",
         "fiservtechnologyintern",
         "fiservtechnologyinterncybersecurity",
+        "fishbeckdatascienceandaimachinelearningintern",
         "fiveringssoftwaredeveloperintern",
         "flagshippioneeringmlintern",
         "flintengineeringintern",
@@ -38635,6 +38654,7 @@
         "mongodbsoftwareengineerintern",
         "monolithicpowersystemsapplicationsengineerintern",
         "monolithicpowersystemsinciosipadosengineeringintern",
+        "monosolapplicationdevelopmentintern",
         "moodysappliedaianalyticsintern",
         "moogdesignengineerinternembeddedsystems",
         "moogproductengineeringintern",
@@ -39092,6 +39112,7 @@
         "prospectequitiesbackendfrontenddeveloperintern",
         "protagonistsoftwareengineeringintern",
         "proterracybersecurityintern",
+        "psegitinterneapsintegration",
         "ptcarenaengineeringintern",
         "ptccreocoregeometryintern",
         "ptccreographicsengineeringintern",
@@ -39105,6 +39126,7 @@
         "publicisgroupesoftwareengineeringintern",
         "publicisgroupesoftwareengineerintern",
         "publicserviceenterprisegroupitinterneapsintegration",
+        "publisherscirculationfulfillmentsoftwaredevelopmentinternit",
         "punchthroughdesigncloudsoftwareengineerintern",
         "purdueuniversityundergraduaterealtimesimulationprogrammerintern",
         "purestoragesoftwareengineerintern",
@@ -39455,6 +39477,8 @@
         "sanofincesstatisticianexpertinternai",
         "saputodataengineerinternenterpriseanalytics",
         "sardineengineeringintern",
+        "sargentlundyaiautomationintern",
+        "sargentlundysoftwareengineerintern",
         "sascybersecuritycomplianceandaiautomationintern",
         "sasdatascienceresearchintern",
         "sasjmpsoftwaretestingintern",
@@ -39503,6 +39527,7 @@
         "sedarosoftwareengineerintern",
         "selectiveinsurancecompanyofamericaitcommerciallinesintern",
         "selectiveinsurancecompanyofamericaitinformationmanagementintern",
+        "selectiveinsuranceitdataengineeringintern",
         "selectiveinsuranceitinformationmanagementintern",
         "semianalysisaitokenomicsintern",
         "semianalysisdataengineerintern",
@@ -39808,6 +39833,7 @@
         "takedaprocessdataengineerintern",
         "takedaqualitysystemsdataanalyticsintern",
         "takedardqualitydatascienceintern",
+        "taketwodataintelligenceanalystintern",
         "taleosocialsourcingcomputationaldesignintern",
         "taleosocialsourcingsoftwaredevelopmentintern",
         "talossoftwareengineerinterndealer",
@@ -40183,6 +40209,7 @@
         "veedaaisoftwareengineeringintern",
         "veevasystemssoftwareengineerintern",
         "venerableitintern",
+        "ventriloaisoftwareengineerintern",
         "veoliafieldengineeringintern",
         "veoliamanufacturingsoftwareengineerintern",
         "veoliaoperationsengineeringintern",
@@ -40699,7 +40726,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 507,
-      "last_ok": "2026-12-26T21:15:35+00:00",
+      "last_ok": "2026-12-27T03:38:27+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44112,7 +44139,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-26T21:16:04+00:00",
+      "last_ok": "2026-12-27T03:38:56+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44727,7 +44754,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-26T21:16:04+00:00",
+      "last_ok": "2026-12-27T03:38:55+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45031,7 +45058,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-26T21:16:04+00:00",
+      "last_ok": "2026-12-27T03:38:56+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
