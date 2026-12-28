@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-28T04:01:42+00:00",
+  "last_email": "2026-12-28T15:13:08+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -301,6 +301,7 @@
     "appliedresearchassociatesdatascienceintern",
     "appliedresearchassociatessoftwareengineerintern",
     "appliedresearchassociatessoftwarequalityassuranceintern",
+    "appliedtechnicalservicesagenticaideveloperintern",
     "appliedvisionssoftwaredesignsolutionsembeddedsystemsengineeringintern",
     "aptimaincalljobsaiengineerintern",
     "aptimaincalljobssoftwareengineerintern",
@@ -3185,6 +3186,7 @@
     "sapstartechnicalfocuspaidmultiyearrotationsfirstsecondyearfocusattypic",
     "sardineengineeringintern",
     "sargentlundyaiautomationintern",
+    "sargentlundycybersecurityintern",
     "sargentlundysoftwareengineerintern",
     "sascybersecuritycomplianceandaiautomationintern",
     "sasdatascienceresearchintern",
@@ -4182,7 +4184,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-28T04:01:40+00:00",
+      "last_ok": "2026-12-28T15:13:06+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5281,8 +5283,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 417,
-      "last_ok": "2026-12-28T04:00:48+00:00",
+      "last_count": 416,
+      "last_ok": "2026-12-28T15:12:30+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9492,8 +9494,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 1974,
-      "last_ok": "2026-12-28T04:00:39+00:00",
+      "last_count": 1968,
+      "last_ok": "2026-12-28T15:12:21+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -12579,6 +12581,7 @@
         "R1007049",
         "R1007050",
         "R1007054",
+        "R1007055",
         "R1007058",
         "R1007059",
         "R1007060",
@@ -12908,6 +12911,7 @@
         "R1007923",
         "R1007926",
         "R1007930",
+        "R1007936",
         "R1007940",
         "R1007944",
         "R1007945",
@@ -15729,7 +15733,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 277,
-      "last_ok": "2026-12-28T04:00:15+00:00",
+      "last_ok": "2026-12-28T15:11:56+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -26120,6 +26124,13 @@
         "1469354933",
         "1469363333",
         "1469363433",
+        "1469371033",
+        "1469374833",
+        "1469397433",
+        "1469407733",
+        "1469446633",
+        "1469448133",
+        "1469468933",
         "695560401",
         "696384101",
         "696385901",
@@ -26837,7 +26848,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-28T04:01:37+00:00",
+      "last_ok": "2026-12-28T15:13:04+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36415,8 +36426,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2512,
-      "last_ok": "2026-12-28T04:01:39+00:00",
+      "last_count": 2511,
+      "last_ok": "2026-12-28T15:13:06+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36702,6 +36713,7 @@
         "appliedresearchassociatesdatascienceintern",
         "appliedresearchassociatessoftwareengineerintern",
         "appliedresearchassociatessoftwarequalityassuranceintern",
+        "appliedtechnicalservicesagenticaideveloperintern",
         "appliedvisionssoftwaredesignsolutionsembeddedsystemsengineeringintern",
         "aptimaincalljobsaiengineerintern",
         "aptimaincalljobssoftwareengineerintern",
@@ -39648,6 +39660,7 @@
         "saputodataengineerinternenterpriseanalytics",
         "sardineengineeringintern",
         "sargentlundyaiautomationintern",
+        "sargentlundycybersecurityintern",
         "sargentlundysoftwareengineerintern",
         "sascybersecuritycomplianceandaiautomationintern",
         "sasdatascienceresearchintern",
@@ -40896,8 +40909,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 507,
-      "last_ok": "2026-12-28T04:00:58+00:00",
+      "last_count": 508,
+      "last_ok": "2026-12-28T15:12:39+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44251,6 +44264,7 @@
         "897370700",
         "897384700",
         "897396900",
+        "897424800",
         "897426700",
         "897431900",
         "897439700",
@@ -44267,6 +44281,7 @@
         "897559500",
         "897563700",
         "897565500",
+        "897566400",
         "897578500",
         "897595800",
         "897597100",
@@ -44297,20 +44312,33 @@
         "897830900",
         "897833500",
         "897842700",
+        "897857300",
         "897868000",
         "897868300",
+        "897879900",
+        "897880700",
         "897892200",
         "897898200",
         "897901800",
         "897906500",
         "897909500",
         "897910600",
-        "897914600"
+        "897914600",
+        "897946000",
+        "897946800",
+        "897949800",
+        "897950600",
+        "897952400",
+        "897952900",
+        "897953400",
+        "897954000",
+        "897955100",
+        "897955500"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-28T04:01:39+00:00",
+      "last_ok": "2026-12-28T15:13:05+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -44925,7 +44953,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-28T04:01:38+00:00",
+      "last_ok": "2026-12-28T15:13:05+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45229,7 +45257,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-28T04:01:38+00:00",
+      "last_ok": "2026-12-28T15:13:05+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
