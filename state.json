@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-29T14:18:13+00:00",
+  "last_email": "2026-12-29T19:45:29+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1604,6 +1604,7 @@
     "globalfoundriesaiprocessorhardwaresoftwareintegrationengineerintern",
     "globalfoundriesaisoftwareintern",
     "globalfoundriescpuipdesignverificationinternriscvprocessordevelopment",
+    "globalfoundriesdesignengineerinterncpuipengineering",
     "globalfoundriesdesignverificationengineerintern",
     "globalfoundriesfabsystemssetuproutingintern",
     "globalfoundriesfoundationipdesignverificationintern",
@@ -1990,6 +1991,7 @@
     "jabildatascientistintern",
     "jabilitprogrammeranalystintern",
     "jabilsoftwareengineeringintern",
+    "jackhenryaiplatformsupportengineerintern",
     "jainglobalcompliancetechnologyintern",
     "janestreetbridgedeadlinesep27jan3",
     "janestreetfocusnewyorkdeadlinenovember15",
@@ -4162,6 +4164,8 @@
     "worldengineairesearchinternroboticsdatarealtosim",
     "worthingtonenterprisesaiintern",
     "wovenbytoyotamachinelearningplatformengineerintern",
+    "wovenbytoyotasoftwareengineerinternembedded",
+    "wovenbytoyotasoftwareengineerinterntooling",
     "wpsapplicationsintegrationintern",
     "wpshealthsolutionsdataanalystintern",
     "wrberkleydatascienceintern",
@@ -4222,7 +4226,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-29T14:18:12+00:00",
+      "last_ok": "2026-12-29T19:45:27+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5321,8 +5325,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 420,
-      "last_ok": "2026-12-29T14:17:36+00:00",
+      "last_count": 421,
+      "last_ok": "2026-12-29T19:44:48+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8278,6 +8282,7 @@
         "10619659",
         "10619681",
         "10619808",
+        "10620090",
         "10620096",
         "10620163",
         "10620164",
@@ -8366,6 +8371,7 @@
         "10623398",
         "10623415",
         "10623430",
+        "10623535",
         "10623735",
         "10623736",
         "10623763",
@@ -8621,6 +8627,7 @@
         "10633456",
         "10633461",
         "10633489",
+        "10633493",
         "10633494",
         "10633506",
         "10633507",
@@ -8712,6 +8719,7 @@
         "10638095",
         "10638100",
         "10638139",
+        "10638620",
         "3071340",
         "3088741",
         "3104589",
@@ -9540,7 +9548,7 @@
     },
     "Capital One": {
       "last_count": 1954,
-      "last_ok": "2026-12-29T14:17:27+00:00",
+      "last_ok": "2026-12-29T19:44:43+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -12963,6 +12971,7 @@
         "R1007953",
         "R1007954",
         "R1007955",
+        "R1007958",
         "R1007965",
         "R1007967",
         "R1007969",
@@ -12975,6 +12984,7 @@
         "R1007990",
         "R1007992",
         "R1007998",
+        "R1008001",
         "R1008003",
         "R1008007",
         "R1008017",
@@ -13007,11 +13017,13 @@
         "R1008135",
         "R1008137",
         "R1008138",
+        "R1008143",
         "R1008144",
         "R1008146",
         "R1008152",
         "R1008153",
         "R1008154",
+        "R1008165",
         "R205993",
         "R206938",
         "R210103",
@@ -15780,7 +15792,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 270,
-      "last_ok": "2026-12-29T14:17:00+00:00",
+      "last_ok": "2026-12-29T19:44:22+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -25845,12 +25857,14 @@
         "1461790133",
         "1461799933",
         "1461803733",
+        "1461811933",
         "1461821233",
         "1461854933",
         "1461866533",
         "1461899933",
         "1461907733",
         "1461918133",
+        "1461929733",
         "1461935733",
         "1461936633",
         "1461955233",
@@ -26917,7 +26931,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-29T14:18:10+00:00",
+      "last_ok": "2026-12-29T19:45:25+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36495,8 +36509,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2538,
-      "last_ok": "2026-12-29T14:18:11+00:00",
+      "last_count": 2544,
+      "last_ok": "2026-12-29T19:45:27+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -37456,6 +37470,7 @@
         "convokesoftwareengineerintern",
         "cookgroupappliedaifullstackdevelopmentintern",
         "cookgroupartificialintelligenceinnovationintern",
+        "cooperatorssystemsdeveloperinterndigitaltechnology",
         "cooperstandardaidigitaltoolsinternfluidsproductdevelopment",
         "copartaiengineerintern",
         "copartqaengineeringintern",
@@ -38010,6 +38025,7 @@
         "globalfoundriesaiprocessorhardwaresoftwareintegrationengineerintern",
         "globalfoundriesaisoftwareintern",
         "globalfoundriescpuipdesignverificationinternriscvprocessordevelopment",
+        "globalfoundriesdesignengineerinterncpuipengineering",
         "globalfoundriesdesignverificationengineerintern",
         "globalfoundriesfabsystemssetuproutingintern",
         "globalfoundriesfoundationipdesignverificationintern",
@@ -38395,6 +38411,7 @@
         "jabildatascientistintern",
         "jabilitprogrammeranalystintern",
         "jabilsoftwareengineeringintern",
+        "jackhenryaiplatformsupportengineerintern",
         "jainglobalcompliancetechnologyintern",
         "janestreetcybersecurityanalystintern",
         "janestreetdataengineerintern",
@@ -40420,6 +40437,7 @@
         "trustageinformationtechnologydevelopmentandinfrastructureintern",
         "trustageitinterninnovationaitechnology",
         "ttmtechnologiessoftwareengineerintern",
+        "turnertownsenddigitalcoop",
         "twgglobalaiengineeringintern",
         "twitchundergradsoftwareengineeringintern",
         "twosigmahardwareengineeringintern",
@@ -40646,6 +40664,8 @@
         "worldengineairesearchinternroboticsdatarealtosim",
         "worthingtonenterprisesaiintern",
         "wovenbytoyotamachinelearningplatformengineerintern",
+        "wovenbytoyotasoftwareengineerinternembedded",
+        "wovenbytoyotasoftwareengineerinterntooling",
         "wpsapplicationsintegrationintern",
         "wpshealthsolutionsdataanalystintern",
         "wrberkleydatascienceintern",
@@ -41019,7 +41039,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 497,
-      "last_ok": "2026-12-29T14:17:44+00:00",
+      "last_ok": "2026-12-29T19:44:59+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44466,12 +44486,16 @@
         "898026700",
         "898026900",
         "898030000",
-        "898030100"
+        "898030100",
+        "898075000",
+        "898125000",
+        "898138200",
+        "898142000"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-29T14:18:11+00:00",
+      "last_ok": "2026-12-29T19:45:26+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45086,7 +45110,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-29T14:18:10+00:00",
+      "last_ok": "2026-12-29T19:45:26+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45390,7 +45414,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-29T14:18:11+00:00",
+      "last_ok": "2026-12-29T19:45:26+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
