@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-30T01:16:07+00:00",
+  "last_email": "2026-12-30T04:19:14+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -3357,6 +3357,7 @@
     "siemenssoftwareengineerintern",
     "siemenssoftwareengineerinternproductengineeringsoftware",
     "siemenssoftwarequalityassuranceinternebs",
+    "sierranevadacorporationaiintern",
     "sierranevadacorporationcybersecurityanalystintern",
     "sierranevadacorporationdevopsengineerintern",
     "sierranevadacorporationfirmwareengineeringintern",
@@ -4241,7 +4242,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-30T01:16:05+00:00",
+      "last_ok": "2026-12-30T04:19:12+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5341,7 +5342,7 @@
     },
     "Amazon": {
       "last_count": 422,
-      "last_ok": "2026-12-30T01:15:24+00:00",
+      "last_ok": "2026-12-30T04:18:33+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9633,7 +9634,7 @@
     },
     "Capital One": {
       "last_count": 1952,
-      "last_ok": "2026-12-30T01:15:15+00:00",
+      "last_ok": "2026-12-30T04:18:26+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15876,8 +15877,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 271,
-      "last_ok": "2026-12-30T01:14:50+00:00",
+      "last_count": 265,
+      "last_ok": "2026-12-30T04:18:02+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -18664,6 +18665,7 @@
         "1412255833",
         "1412257933",
         "1412261333",
+        "1412261733",
         "1412269733",
         "1412334633",
         "1412347533",
@@ -25983,8 +25985,36 @@
         "1461971133",
         "1461972033",
         "1461984233",
+        "1462004833",
+        "1462018033",
+        "1462033933",
+        "1462040733",
+        "1462053233",
+        "1462058133",
+        "1462067933",
+        "1462069133",
+        "1462072733",
+        "1462079833",
+        "1462084633",
+        "1462093133",
+        "1462096633",
+        "1462106233",
+        "1462156333",
+        "1462157433",
+        "1462161533",
+        "1462162233",
+        "1462178833",
+        "1462184833",
+        "1462185733",
+        "1462190633",
+        "1462201833",
+        "1462203233",
+        "1462217533",
         "1462234933",
+        "1462236733",
         "1462301433",
+        "1462308433",
+        "1462313133",
         "1462318733",
         "1462318833",
         "1462331633",
@@ -25993,6 +26023,10 @@
         "1462337633",
         "1462342433",
         "1462349233",
+        "1462349333",
+        "1462354033",
+        "1462354133",
+        "1462367233",
         "1462385433",
         "1462401133",
         "1462401233",
@@ -27038,7 +27072,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-30T01:16:02+00:00",
+      "last_ok": "2026-12-30T04:19:10+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36617,7 +36651,7 @@
     },
     "Summer 2027 Internships (vanshb03)": {
       "last_count": 2552,
-      "last_ok": "2026-12-30T01:16:05+00:00",
+      "last_ok": "2026-12-30T04:19:12+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -40033,6 +40067,7 @@
         "siemenssoftwareengineerintern",
         "siemenssoftwareengineerinternproductengineeringsoftware",
         "siemenssoftwarequalityassuranceinternebs",
+        "sierranevadacorporationaiintern",
         "sierranevadacorporationcybersecurityanalystintern",
         "sierranevadacorporationdevopsengineerintern",
         "sierranevadacorporationfirmwareengineeringintern",
@@ -41162,7 +41197,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 498,
-      "last_ok": "2026-12-30T01:15:32+00:00",
+      "last_ok": "2026-12-30T04:18:44+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44623,7 +44658,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-30T01:16:04+00:00",
+      "last_ok": "2026-12-30T04:19:11+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45238,7 +45273,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-30T01:16:03+00:00",
+      "last_ok": "2026-12-30T04:19:11+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45542,7 +45577,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-30T01:16:03+00:00",
+      "last_ok": "2026-12-30T04:19:11+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
