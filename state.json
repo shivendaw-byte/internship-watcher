@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-30T13:28:42+00:00",
+  "last_email": "2026-12-30T19:12:41+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1667,6 +1667,7 @@
     "greatamericaninsurancegroupclouddataplatformintern",
     "greatamericaninsurancegrouptechnicalproductmanagementintern",
     "greenbaypackagingcybersecurityintern",
+    "greenbaypackagingdataanalyticsintern",
     "greystateappareldataanalystintern",
     "greystonefullstackengineerintern",
     "group1automotiveitintern",
@@ -2881,6 +2882,7 @@
     "pncfinancialservicestechnologyundergraduateintern",
     "podiumautomationsoftwareengineerintern",
     "podiumsoftwareengineerintern",
+    "podsitdataanalyticsapplicationintegrationintern",
     "podsoperationsdatascienceintern",
     "poetdataengineerintern",
     "point72fundamentalresearcherinterncanvas",
@@ -4249,7 +4251,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-30T13:28:39+00:00",
+      "last_ok": "2026-12-30T19:12:39+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5348,8 +5350,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 420,
-      "last_ok": "2026-12-30T13:28:00+00:00",
+      "last_count": 422,
+      "last_ok": "2026-12-30T19:12:00+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8746,6 +8748,8 @@
         "10638620",
         "10638885",
         "10638922",
+        "10639211",
+        "10639512",
         "3071340",
         "3088741",
         "3104589",
@@ -8761,8 +8765,8 @@
       ]
     },
     "BlackRock": {
-      "last_count": 238,
-      "last_ok": "2026-12-30T01:15:55+00:00",
+      "last_count": 213,
+      "last_ok": "2026-12-30T19:12:29+00:00",
       "seen": [
         "R241791",
         "R250983",
@@ -9641,7 +9645,7 @@
     },
     "Capital One": {
       "last_count": 1952,
-      "last_ok": "2026-12-30T13:27:53+00:00",
+      "last_ok": "2026-12-30T19:11:52+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -12932,7 +12936,9 @@
         "R1007548",
         "R1007549",
         "R1007551",
+        "R1007553",
         "R1007554",
+        "R1007555",
         "R1007560",
         "R1007561",
         "R1007564",
@@ -13117,6 +13123,7 @@
         "R1008153",
         "R1008154",
         "R1008165",
+        "R1008202",
         "R205993",
         "R206938",
         "R210103",
@@ -15884,8 +15891,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 265,
-      "last_ok": "2026-12-30T13:27:32+00:00",
+      "last_count": 264,
+      "last_ok": "2026-12-30T19:11:28+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -27081,7 +27088,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-30T13:28:37+00:00",
+      "last_ok": "2026-12-30T19:12:36+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36659,8 +36666,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2559,
-      "last_ok": "2026-12-30T13:28:39+00:00",
+      "last_count": 2552,
+      "last_ok": "2026-12-30T19:12:39+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -38223,6 +38230,7 @@
         "greatamericaninsurancegroupclouddataplatformintern",
         "greatamericaninsurancegrouptechnicalproductmanagementintern",
         "greenbaypackagingcybersecurityintern",
+        "greenbaypackagingdataanalyticsintern",
         "greystateappareldataanalystintern",
         "greystonefullstackengineerintern",
         "group1automotiveitintern",
@@ -39528,6 +39536,7 @@
         "pncfinancialservicestechnologyundergraduateintern",
         "podiumautomationsoftwareengineerintern",
         "podiumsoftwareengineerintern",
+        "podsitdataanalyticsapplicationintegrationintern",
         "podsoperationsdatascienceintern",
         "poetdataengineerintern",
         "point72fundamentalresearcherinterncanvas",
@@ -41212,8 +41221,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 496,
-      "last_ok": "2026-12-30T13:28:10+00:00",
+      "last_count": 500,
+      "last_ok": "2026-12-30T19:12:10+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44677,12 +44686,20 @@
         "898155800",
         "898160600",
         "898167400",
-        "898171600"
+        "898171600",
+        "898209000",
+        "898214300",
+        "898216900",
+        "898219700",
+        "898232400",
+        "898238800",
+        "898255100",
+        "898257000"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-30T13:28:38+00:00",
+      "last_ok": "2026-12-30T19:12:38+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45297,7 +45314,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-30T13:28:37+00:00",
+      "last_ok": "2026-12-30T19:12:37+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45601,7 +45618,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-30T13:28:38+00:00",
+      "last_ok": "2026-12-30T19:12:38+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
