@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-31T04:30:11+00:00",
+  "last_email": "2026-12-31T13:43:59+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -2337,6 +2337,7 @@
     "marvellfirmwareengineerintern",
     "marvellfunctionalvalidationintern",
     "marvellhardwareengineerintern",
+    "marvelllegalaienablementintern",
     "marvellmsaiinfrastructureengineerintern",
     "marvellphysicaldesignengineerintern",
     "marvellrtldesignintern",
@@ -4279,7 +4280,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-31T04:30:10+00:00",
+      "last_ok": "2026-12-31T13:43:58+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5378,8 +5379,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 423,
-      "last_ok": "2026-12-31T04:29:29+00:00",
+      "last_count": 422,
+      "last_ok": "2026-12-31T13:43:12+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9676,8 +9677,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 1935,
-      "last_ok": "2026-12-31T04:29:23+00:00",
+      "last_count": 1934,
+      "last_ok": "2026-12-31T13:43:06+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15924,7 +15925,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 262,
-      "last_ok": "2026-12-31T04:29:02+00:00",
+      "last_ok": "2026-12-31T13:42:41+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -27173,7 +27174,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-31T04:30:07+00:00",
+      "last_ok": "2026-12-31T13:43:56+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36751,8 +36752,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2569,
-      "last_ok": "2026-12-31T04:30:09+00:00",
+      "last_count": 2565,
+      "last_ok": "2026-12-31T13:43:57+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -39046,6 +39047,7 @@
         "marvellfirmwareengineerintern",
         "marvellfunctionalvalidationintern",
         "marvellhardwareengineerintern",
+        "marvelllegalaienablementintern",
         "marvellmsaiinfrastructureengineerintern",
         "marvellphysicaldesignengineerintern",
         "marvellrtldesignintern",
@@ -41336,8 +41338,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 500,
-      "last_ok": "2026-12-31T04:29:38+00:00",
+      "last_count": 498,
+      "last_ok": "2026-12-31T13:43:20+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44751,6 +44753,7 @@
         "897830000",
         "897830900",
         "897833500",
+        "897839500",
         "897842700",
         "897857300",
         "897868000",
@@ -44766,6 +44769,7 @@
         "897909500",
         "897910600",
         "897914600",
+        "897938100",
         "897943700",
         "897946000",
         "897946800",
@@ -44792,6 +44796,7 @@
         "898067600",
         "898075000",
         "898125000",
+        "898129700",
         "898138200",
         "898142000",
         "898152100",
@@ -44802,20 +44807,34 @@
         "898160600",
         "898167400",
         "898171600",
+        "898201900",
+        "898204000",
+        "898204400",
+        "898205200",
+        "898207600",
         "898209000",
         "898214300",
         "898216900",
         "898219700",
         "898232400",
         "898238800",
+        "898254900",
         "898255100",
         "898257000",
-        "898346900"
+        "898269200",
+        "898315300",
+        "898323400",
+        "898332400",
+        "898335400",
+        "898336400",
+        "898337300",
+        "898346900",
+        "898357600"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-31T04:30:08+00:00",
+      "last_ok": "2026-12-31T13:43:57+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45430,7 +45449,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-31T04:30:08+00:00",
+      "last_ok": "2026-12-31T13:43:56+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45734,7 +45753,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-31T04:30:08+00:00",
+      "last_ok": "2026-12-31T13:43:56+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
