@@ -1,5 +1,5 @@
 {
-  "last_email": "2027-01-01T01:17:10+00:00",
+  "last_email": "2027-01-01T04:46:44+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -1290,6 +1290,7 @@
     "eyeyparthenoninterntechnologyconsultingplatforms",
     "eyeyparthenoninternvaluation",
     "eyeyparthenoninternvatcustomsadvisorytransformation",
+    "eyeyparthenonjapanesebusinessservicesinternhanoioffice",
     "eyeyparthenonmarketinginternstartingseptember",
     "eyeyparthenonpeopleadvisoryservicesintern",
     "eyeyparthenonprojectfinancelegalinternmilano",
@@ -2427,6 +2428,7 @@
     "microntechnologydatacenterssdfirmwareintern",
     "microntechnologydatascienceintern",
     "microntechnologydatascienceinternsmai",
+    "microntechnologydesignengineerintern",
     "microntechnologydesignengineerinternhbm",
     "microntechnologydesignengineerinternpathfinding",
     "microntechnologydramarchitectureintern",
@@ -4293,7 +4295,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2027-01-01T01:17:09+00:00",
+      "last_ok": "2027-01-01T04:46:42+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5392,8 +5394,8 @@
       ]
     },
     "Amazon": {
-      "last_count": 421,
-      "last_ok": "2027-01-01T01:16:34+00:00",
+      "last_count": 423,
+      "last_ok": "2027-01-01T04:45:58+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8726,6 +8728,7 @@
         "10633912",
         "10633914",
         "10633915",
+        "10633941",
         "10633947",
         "10633948",
         "10634061",
@@ -8737,6 +8740,7 @@
         "10634417",
         "10634457",
         "10634487",
+        "10634491",
         "10634672",
         "10634677",
         "10634703",
@@ -9696,7 +9700,7 @@
     },
     "Capital One": {
       "last_count": 1932,
-      "last_ok": "2027-01-01T01:16:27+00:00",
+      "last_ok": "2027-01-01T04:45:51+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15942,8 +15946,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 258,
-      "last_ok": "2027-01-01T01:16:01+00:00",
+      "last_count": 265,
+      "last_ok": "2027-01-01T04:45:31+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -17602,6 +17606,7 @@
         "1394458833",
         "1394468733",
         "1394480833",
+        "1394485933",
         "1394514933",
         "1394520433",
         "1394525733",
@@ -26161,19 +26166,48 @@
         "1462788433",
         "1462797033",
         "1462804733",
+        "1462807133",
+        "1462810833",
         "1462840033",
+        "1462843533",
+        "1462845033",
+        "1462847033",
         "1462873533",
         "1462880133",
+        "1462884633",
+        "1462893433",
+        "1462898233",
+        "1462913033",
+        "1462918233",
+        "1462923733",
+        "1462927433",
+        "1462934933",
+        "1462949433",
+        "1462952933",
+        "1462953233",
         "1462977833",
+        "1462980733",
+        "1462983233",
+        "1462991133",
+        "1463019133",
+        "1463027633",
+        "1463033033",
+        "1463036533",
         "1463060733",
         "1463061433",
+        "1463071833",
+        "1463072333",
         "1463074133",
         "1463076133",
         "1463081233",
         "1463081433",
+        "1463084833",
         "1463110633",
+        "1463115633",
+        "1463122933",
         "1463124333",
         "1463128233",
+        "1463129433",
         "1463131533",
         "1463132233",
         "1463136333",
@@ -26183,11 +26217,15 @@
         "1463151533",
         "1463152033",
         "1463156133",
+        "1463177933",
         "1463181733",
         "1463186333",
+        "1463187633",
         "1463200833",
         "1463204433",
         "1463205333",
+        "1463212733",
+        "1463221933",
         "1463228033",
         "1463229833",
         "1463236433",
@@ -27194,7 +27232,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2027-01-01T01:17:06+00:00",
+      "last_ok": "2027-01-01T04:46:40+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36772,8 +36810,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2566,
-      "last_ok": "2027-01-01T01:17:08+00:00",
+      "last_count": 2567,
+      "last_ok": "2027-01-01T04:46:42+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -39154,6 +39192,7 @@
         "microntechnologydatacenterssdfirmwareintern",
         "microntechnologydatascienceintern",
         "microntechnologydatascienceinternsmai",
+        "microntechnologydesignengineerintern",
         "microntechnologydesignengineerinternhbm",
         "microntechnologydesignengineerinternpathfinding",
         "microntechnologydramarchitectureintern",
@@ -41370,7 +41409,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 499,
-      "last_ok": "2027-01-01T01:16:41+00:00",
+      "last_ok": "2027-01-01T04:46:08+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44868,7 +44907,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2027-01-01T01:17:07+00:00",
+      "last_ok": "2027-01-01T04:46:41+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45483,7 +45522,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2027-01-01T01:17:07+00:00",
+      "last_ok": "2027-01-01T04:46:41+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45787,7 +45826,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2027-01-01T01:17:07+00:00",
+      "last_ok": "2027-01-01T04:46:41+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
