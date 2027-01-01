@@ -1,5 +1,5 @@
 {
-  "last_email": "2027-01-01T04:46:44+00:00",
+  "last_email": "2027-01-01T14:15:28+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -34,6 +34,7 @@
     "addeparproductintern",
     "addeparsoftwareengineeringintern",
     "addepartechnicalproductmanagementinternadx",
+    "adidasaiautomationengineeringinternsoftwareengineering",
     "adobeaiarchitectureintern",
     "adobedataaiinnovationintern",
     "adobedesignengineerintern",
@@ -1090,6 +1091,7 @@
     "docusignsoftwareengineeringinternselfservicedirectorydiagnostics",
     "docusignsoftwareengineerintern",
     "docusignsoftwareengineerinternselfservicedirectorydiagnostics",
+    "dollartreemerchandisingcoopadvancedanalytics",
     "dominionenergydataplatformengineerintern",
     "dominionenergyelectrictransmissionassetanalystinterndigitalsolutionste",
     "dominodatalabsoftwareengineerinterncampusrecruiting",
@@ -4295,7 +4297,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2027-01-01T04:46:42+00:00",
+      "last_ok": "2027-01-01T14:15:25+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5395,7 +5397,7 @@
     },
     "Amazon": {
       "last_count": 423,
-      "last_ok": "2027-01-01T04:45:58+00:00",
+      "last_ok": "2027-01-01T14:14:47+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9699,8 +9701,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 1932,
-      "last_ok": "2027-01-01T04:45:51+00:00",
+      "last_count": 1934,
+      "last_ok": "2027-01-01T14:14:40+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -13167,6 +13169,8 @@
         "R1008107",
         "R1008119",
         "R1008128",
+        "R1008131",
+        "R1008133",
         "R1008134",
         "R1008135",
         "R1008137",
@@ -15946,8 +15950,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 265,
-      "last_ok": "2027-01-01T04:45:31+00:00",
+      "last_count": 266,
+      "last_ok": "2027-01-01T14:14:20+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -27232,7 +27236,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2027-01-01T04:46:40+00:00",
+      "last_ok": "2027-01-01T14:15:23+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36810,8 +36814,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2567,
-      "last_ok": "2027-01-01T04:46:42+00:00",
+      "last_count": 2560,
+      "last_ok": "2027-01-01T14:15:25+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36850,6 +36854,7 @@
         "addeparproductintern",
         "addeparsoftwareengineeringintern",
         "addepartechnicalproductmanagementinternadx",
+        "adidasaiautomationengineeringinternsoftwareengineering",
         "adobeaiarchitectureintern",
         "adobedataaiinnovationintern",
         "adobedesignengineerintern",
@@ -37961,6 +37966,7 @@
         "docusignsoftwareengineeringinternselfservicedirectorydiagnostics",
         "docusignsoftwareengineerintern",
         "docusignsoftwareengineerinternselfservicedirectorydiagnostics",
+        "dollartreemerchandisingcoopadvancedanalytics",
         "dominionenergydataplatformengineerintern",
         "dominionenergyelectrictransmissionassetanalystinterndigitalsolutionsteam",
         "dominodatalabsoftwareengineerinterncampusrecruiting",
@@ -41408,8 +41414,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 499,
-      "last_ok": "2027-01-01T04:46:08+00:00",
+      "last_count": 486,
+      "last_ok": "2027-01-01T14:14:57+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44760,6 +44766,7 @@
         "897259400",
         "897261300",
         "897269900",
+        "897271200",
         "897275300",
         "897277800",
         "897278100",
@@ -44774,21 +44781,28 @@
         "897365700",
         "897370700",
         "897384700",
+        "897389400",
         "897396900",
+        "897403000",
         "897424800",
         "897426700",
+        "897427400",
         "897431900",
+        "897438000",
         "897439700",
+        "897454200",
         "897464100",
         "897470200",
         "897474600",
         "897488900",
         "897497400",
+        "897509200",
         "897511800",
         "897513800",
         "897522500",
         "897524200",
         "897545400",
+        "897548100",
         "897559500",
         "897563700",
         "897565500",
@@ -44805,17 +44819,24 @@
         "897655100",
         "897655500",
         "897676900",
+        "897677100",
         "897678000",
         "897699500",
+        "897702100",
+        "897719800",
         "897728300",
         "897736400",
         "897738300",
         "897741700",
+        "897741900",
+        "897747900",
+        "897753900",
         "897764800",
         "897765400",
         "897774900",
         "897779700",
         "897786900",
+        "897798200",
         "897817100",
         "897824100",
         "897828800",
@@ -44823,9 +44844,11 @@
         "897830000",
         "897830900",
         "897833500",
+        "897836100",
         "897839500",
         "897842700",
         "897857300",
+        "897861800",
         "897868000",
         "897868300",
         "897879900",
@@ -44839,7 +44862,9 @@
         "897909500",
         "897910600",
         "897914600",
+        "897936900",
         "897938100",
+        "897939200",
         "897943700",
         "897946000",
         "897946800",
@@ -44852,6 +44877,7 @@
         "897955100",
         "897955500",
         "897982500",
+        "897997300",
         "897997800",
         "898009200",
         "898012400",
@@ -44860,6 +44886,7 @@
         "898019100",
         "898026700",
         "898026900",
+        "898028000",
         "898030000",
         "898030100",
         "898057100",
@@ -44902,12 +44929,13 @@
         "898357600",
         "898364000",
         "898414900",
+        "898419100",
         "898443600"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2027-01-01T04:46:41+00:00",
+      "last_ok": "2027-01-01T14:15:24+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45522,7 +45550,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2027-01-01T04:46:41+00:00",
+      "last_ok": "2027-01-01T14:15:24+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45826,7 +45854,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2027-01-01T04:46:41+00:00",
+      "last_ok": "2027-01-01T14:15:24+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
