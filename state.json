@@ -1,5 +1,5 @@
 {
-  "last_email": "2026-12-31T19:39:51+00:00",
+  "last_email": "2027-01-01T01:17:10+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -75,6 +75,7 @@
     "aerovironmentsoftwareengineeringintern",
     "aerovironmentsoftwareengineeringinternunderwaterrobotics",
     "aerovironmentsoftwareengineerintern",
+    "aerovironmentsoftwarequalityassuranceengineeringintern",
     "affirmitengineerintern",
     "affirmsoftwareengineerintern",
     "affirmsoftwareengineerinternmachinelearning",
@@ -1844,6 +1845,7 @@
     "icapitalnetworkplatforminfrastructureintern",
     "icapitalnetworkpostinvestmentstechnologyintern",
     "icapitalnetworkpreinvestmentstechnologyintern",
+    "iccusoftwaredevelopmentintern",
     "icdaimlengineeringintern",
     "icdcybersecurityintern",
     "icfdataanalyticsintern",
@@ -2021,6 +2023,7 @@
     "jabildatascientistintern",
     "jabilitprogrammeranalystintern",
     "jabilsoftwareengineeringintern",
+    "jabilsoftwareengineerinternpowerelectronics",
     "jackhenryaiplatformsupportengineerintern",
     "jainglobalcompliancetechnologyintern",
     "janestreetbridgedeadlinesep27jan3",
@@ -2138,6 +2141,7 @@
     "klaengineeringaianalyticsforroboticsintern",
     "klafirmwareintern",
     "klaplmbianalyticsintern",
+    "klascanningelectronmicroscopydigitaltwinintern",
     "klasoftwareapplicationsengineeringintern",
     "klasoftwareengineeringintern",
     "klasoftwareengineeringinternaimlfordiagnosticscalibration",
@@ -2220,6 +2224,7 @@
     "lifefitnessandroidsoftwareengineerintern",
     "lifefitnessembeddedsoftwareengineerintern",
     "lifefitnessitintern",
+    "lifetimemachinelearningintern",
     "lightmatterlaserfirmwareintern",
     "lightwondersoftwareengineeringintern",
     "lightwondersoftwareengineerintern",
@@ -2796,6 +2801,7 @@
     "ottoengineeringembeddedsoftwareinterncommunications",
     "overlandaisoftwareengineeringintern",
     "overviewenergyembeddedsystemsintern",
+    "overwatchimagingcomputervisioninterncomputervisionai",
     "owlcyberdefensesoftwareengineeringintern",
     "paccaradvancedcontrolsinternautomatedvehiclediagnostics",
     "paccaraftersalesdataanalystintern",
@@ -3869,6 +3875,7 @@
     "trowepricetechnologyanddatainternship",
     "trustageinformationtechnologydevelopmentandinfrastructureintern",
     "trustageitinterninnovationaitechnology",
+    "tryphotelsinformationtechnologyintern",
     "ttmtechnologiessoftwareengineerintern",
     "tucsonelectricpowerenterprisedataanalyticsinterninformationsystems",
     "twgglobalaiengineeringintern",
@@ -3980,6 +3987,7 @@
     "usajobsfederalmanagementsupportintern",
     "usajobsfederalmultidoordisputeresolutioninternship",
     "usajobsfederalnonlawvolunteerstudent",
+    "usajobsfederalofficeclerk",
     "usajobsfederalofficeoftheauditormasterinternship",
     "usajobsfederalofficeoftheclerkofthecourtinternship",
     "usajobsfederaloperationsbranchselfhelpcenterinternship",
@@ -4285,7 +4293,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2026-12-31T19:39:49+00:00",
+      "last_ok": "2027-01-01T01:17:09+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5385,7 +5393,7 @@
     },
     "Amazon": {
       "last_count": 421,
-      "last_ok": "2026-12-31T19:39:13+00:00",
+      "last_ok": "2027-01-01T01:16:34+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8524,6 +8532,7 @@
         "10628283",
         "10628296",
         "10628342",
+        "10628345",
         "10628385",
         "10628392",
         "10628397",
@@ -9686,8 +9695,8 @@
       ]
     },
     "Capital One": {
-      "last_count": 1931,
-      "last_ok": "2026-12-31T19:39:07+00:00",
+      "last_count": 1932,
+      "last_ok": "2027-01-01T01:16:27+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15933,8 +15942,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 260,
-      "last_ok": "2026-12-31T19:38:45+00:00",
+      "last_count": 258,
+      "last_ok": "2027-01-01T01:16:01+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -24145,6 +24154,7 @@
         "1449667933",
         "1449669733",
         "1449672433",
+        "1449675933",
         "1449677433",
         "1449679033",
         "1449680233",
@@ -27184,7 +27194,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2026-12-31T19:39:47+00:00",
+      "last_ok": "2027-01-01T01:17:06+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36763,7 +36773,7 @@
     },
     "Summer 2027 Internships (vanshb03)": {
       "last_count": 2566,
-      "last_ok": "2026-12-31T19:39:49+00:00",
+      "last_ok": "2027-01-01T01:17:08+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -36842,6 +36852,7 @@
         "aerovironmentsoftwareengineeringintern",
         "aerovironmentsoftwareengineeringinternunderwaterrobotics",
         "aerovironmentsoftwareengineerintern",
+        "aerovironmentsoftwarequalityassuranceengineeringintern",
         "affirmitengineerintern",
         "affirmsoftwareengineerintern",
         "affirmsoftwareengineerinternmachinelearning",
@@ -38512,6 +38523,7 @@
         "icapitalnetworkplatforminfrastructureintern",
         "icapitalnetworkpostinvestmentstechnologyintern",
         "icapitalnetworkpreinvestmentstechnologyintern",
+        "iccusoftwaredevelopmentintern",
         "icdaimlengineeringintern",
         "icdcybersecurityintern",
         "icfdataanalyticsintern",
@@ -38694,6 +38706,7 @@
         "jabildatascientistintern",
         "jabilitprogrammeranalystintern",
         "jabilsoftwareengineeringintern",
+        "jabilsoftwareengineerinternpowerelectronics",
         "jackhenryaiplatformsupportengineerintern",
         "jainglobalcompliancetechnologyintern",
         "janestreetcybersecurityanalystintern",
@@ -38835,6 +38848,7 @@
         "klaengineeringaianalyticsforroboticsintern",
         "klafirmwareintern",
         "klaplmbianalyticsintern",
+        "klascanningelectronmicroscopydigitaltwinintern",
         "klasoftwareapplicationsengineeringintern",
         "klasoftwareengineeringintern",
         "klasoftwareengineeringinternaimlfordiagnosticscalibration",
@@ -38925,6 +38939,7 @@
         "lifefitnessandroidsoftwareengineerintern",
         "lifefitnessembeddedsoftwareengineerintern",
         "lifefitnessitintern",
+        "lifetimemachinelearningintern",
         "lightmatterlaserfirmwareintern",
         "lightwondersoftwareengineeringintern",
         "lightwondersoftwareengineerintern",
@@ -39530,6 +39545,7 @@
         "ottoengineeringembeddedsoftwareinterncommunications",
         "overlandaisoftwareengineeringintern",
         "overviewenergyembeddedsystemsintern",
+        "overwatchimagingcomputervisioninterncomputervisionai",
         "owlcyberdefensesoftwareengineeringintern",
         "paccaradvancedcontrolsinternautomatedvehiclediagnostics",
         "paccaraftersalesdataanalystintern",
@@ -40746,6 +40762,7 @@
         "trooninformationtechnologyinternsecurity",
         "trustageinformationtechnologydevelopmentandinfrastructureintern",
         "trustageitinterninnovationaitechnology",
+        "tryphotelsinformationtechnologyintern",
         "ttmtechnologiessoftwareengineerintern",
         "tucsonelectricpowerenterprisedataanalyticsinterninformationsystems",
         "turnertownsenddigitalcoop",
@@ -41353,7 +41370,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 499,
-      "last_ok": "2026-12-31T19:39:24+00:00",
+      "last_ok": "2027-01-01T01:16:41+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44845,12 +44862,13 @@
         "898346900",
         "898357600",
         "898364000",
-        "898414900"
+        "898414900",
+        "898443600"
       ]
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2026-12-31T19:39:48+00:00",
+      "last_ok": "2027-01-01T01:17:07+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45465,7 +45483,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2026-12-31T19:39:48+00:00",
+      "last_ok": "2027-01-01T01:17:07+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45769,7 +45787,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2026-12-31T19:39:48+00:00",
+      "last_ok": "2027-01-01T01:17:07+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
