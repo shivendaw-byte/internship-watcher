@@ -1,5 +1,5 @@
 {
-  "last_email": "2027-01-02T04:13:47+00:00",
+  "last_email": "2027-01-02T12:52:12+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -3684,6 +3684,7 @@
     "texasinstrumentsdigitaldesignverificationengineerintern",
     "texasinstrumentssoftwareengineerinterncompiler",
     "textronautonomyengineerinternairsystems",
+    "textrondataanalystinternsales",
     "textronsoftwareengineer1intern",
     "textronsoftwareengineerintern",
     "tezatechnologiesquantitativeresearchintern",
@@ -4301,7 +4302,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2027-01-02T04:13:45+00:00",
+      "last_ok": "2027-01-02T12:52:10+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5401,7 +5402,7 @@
     },
     "Amazon": {
       "last_count": 422,
-      "last_ok": "2027-01-02T04:13:02+00:00",
+      "last_ok": "2027-01-02T12:51:19+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -9707,7 +9708,7 @@
     },
     "Capital One": {
       "last_count": 1933,
-      "last_ok": "2027-01-02T04:12:55+00:00",
+      "last_ok": "2027-01-02T12:51:12+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15956,7 +15957,7 @@
     },
     "EY / EY-Parthenon": {
       "last_count": 279,
-      "last_ok": "2027-01-02T04:12:29+00:00",
+      "last_ok": "2027-01-02T12:50:52+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -26682,8 +26683,8 @@
       ]
     },
     "Federal Reserve System": {
-      "last_count": 139,
-      "last_ok": "2026-12-28T04:00:56+00:00",
+      "last_count": 137,
+      "last_ok": "2027-01-02T12:51:29+00:00",
       "seen": [
         "R-0000029562",
         "R-0000030430",
@@ -27248,6 +27249,7 @@
         "R-0000034361",
         "R-0000034363",
         "R-0000034373",
+        "R-0000034376",
         "R-0000034383",
         "R-0000034386",
         "R-0000034387",
@@ -27255,6 +27257,8 @@
         "R-0000034398",
         "R-0000034400",
         "R-0000034403",
+        "R-0000034415",
+        "R-0000034417",
         "R-0000034439",
         "R-0000034446",
         "R-0000034450",
@@ -27268,12 +27272,15 @@
         "R-0000034494",
         "R-0000034500",
         "R-0000034508",
-        "R-0000034515"
+        "R-0000034515",
+        "R-0000034524",
+        "R-0000034525",
+        "R-0000034534"
       ]
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2027-01-02T04:13:44+00:00",
+      "last_ok": "2027-01-02T12:52:08+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36851,8 +36858,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2561,
-      "last_ok": "2027-01-02T04:13:45+00:00",
+      "last_count": 2560,
+      "last_ok": "2027-01-02T12:52:10+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -40610,6 +40617,7 @@
         "texasinstrumentssoftwareengineeringintern",
         "texasinstrumentssoftwareengineerinterncompiler",
         "textronautonomyengineerinternairsystems",
+        "textrondataanalystinternsales",
         "textronsoftwareengineer1intern",
         "textronsoftwareengineerintern",
         "tezatechnologiesquantitativeresearchintern",
@@ -41455,8 +41463,8 @@
       ]
     },
     "USAJOBS (federal)": {
-      "last_count": 486,
-      "last_ok": "2027-01-02T04:13:09+00:00",
+      "last_count": 485,
+      "last_ok": "2027-01-02T12:51:33+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44969,6 +44977,7 @@
         "898346900",
         "898357600",
         "898364000",
+        "898371200",
         "898414900",
         "898419100",
         "898443600"
@@ -44976,7 +44985,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2027-01-02T04:13:44+00:00",
+      "last_ok": "2027-01-02T12:52:09+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45591,7 +45600,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2027-01-02T04:13:44+00:00",
+      "last_ok": "2027-01-02T12:52:09+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45895,7 +45904,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2027-01-02T04:13:44+00:00",
+      "last_ok": "2027-01-02T12:52:09+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
