@@ -1,5 +1,5 @@
 {
-  "last_email": "2027-01-01T19:36:38+00:00",
+  "last_email": "2027-01-02T01:08:09+00:00",
   "seen_fingerprints": [
     "1stsourceinformationsecurityintern",
     "42dotfoundationmodelsintern",
@@ -308,6 +308,7 @@
     "appliedresearchassociatessoftwareengineerintern",
     "appliedresearchassociatessoftwarequalityassuranceintern",
     "appliedtechnicalservicesagenticaideveloperintern",
+    "appliedtechnicalservicescybersecurityintern",
     "appliedvisionssoftwaredesignsolutionsembeddedsystemsengineeringintern",
     "aptimaincalljobsaiengineerintern",
     "aptimaincalljobssoftwareengineerintern",
@@ -1683,9 +1684,11 @@
     "greatamericafinancialservicesqualityassuranceanalystintern",
     "greatamericafinancialservicessoftwareengineerintern",
     "greatamericaninsurancegroupclouddataplatformintern",
+    "greatamericaninsurancegrouptechnicalanalystintern",
     "greatamericaninsurancegrouptechnicalproductmanagementintern",
     "greenbaypackagingcybersecurityintern",
     "greenbaypackagingdataanalyticsintern",
+    "greenheckgroupdataanalystcoop",
     "greystateappareldataanalystintern",
     "greystonefullstackengineerintern",
     "group1automotiveitintern",
@@ -4298,7 +4301,7 @@
   "sources": {
     "APM List (PM internships)": {
       "last_count": 14,
-      "last_ok": "2027-01-01T19:36:37+00:00",
+      "last_ok": "2027-01-02T01:08:08+00:00",
       "seen": [
         "adobeinternshipopen",
         "amazoninternshipopen",
@@ -5398,7 +5401,7 @@
     },
     "Amazon": {
       "last_count": 423,
-      "last_ok": "2027-01-01T19:35:58+00:00",
+      "last_ok": "2027-01-02T01:07:30+00:00",
       "seen": [
         "10387501",
         "10391774",
@@ -8759,6 +8762,7 @@
         "10635192",
         "10635312",
         "10635341",
+        "10635424",
         "10635474",
         "10635481",
         "10635999",
@@ -9703,7 +9707,7 @@
     },
     "Capital One": {
       "last_count": 1933,
-      "last_ok": "2027-01-01T19:35:49+00:00",
+      "last_ok": "2027-01-02T01:07:24+00:00",
       "seen": [
         "R1000000",
         "R1000004",
@@ -15951,8 +15955,8 @@
       ]
     },
     "EY / EY-Parthenon": {
-      "last_count": 266,
-      "last_ok": "2027-01-01T19:35:24+00:00",
+      "last_count": 258,
+      "last_ok": "2027-01-02T01:07:02+00:00",
       "seen": [
         "1002856701",
         "1005882301",
@@ -19688,6 +19692,7 @@
         "1419621833",
         "1419640133",
         "1419642033",
+        "1419642733",
         "1419651333",
         "1419665033",
         "1419678633",
@@ -26174,11 +26179,13 @@
         "1462807133",
         "1462810833",
         "1462840033",
+        "1462841233",
         "1462843533",
         "1462845033",
         "1462847033",
         "1462873533",
         "1462880133",
+        "1462881933",
         "1462884633",
         "1462893433",
         "1462898233",
@@ -27237,7 +27244,7 @@
     },
     "Google": {
       "last_count": 14,
-      "last_ok": "2027-01-01T19:36:35+00:00",
+      "last_ok": "2027-01-02T01:08:06+00:00",
       "seen": [
         "100460871561421510",
         "100648618540573382",
@@ -36815,8 +36822,8 @@
       ]
     },
     "Summer 2027 Internships (vanshb03)": {
-      "last_count": 2558,
-      "last_ok": "2027-01-01T19:36:36+00:00",
+      "last_count": 2561,
+      "last_ok": "2027-01-02T01:08:07+00:00",
       "seen": [
         "1stsourceinformationsecurityintern",
         "42dotfoundationmodelsintern",
@@ -37110,6 +37117,7 @@
         "appliedresearchassociatessoftwareengineerintern",
         "appliedresearchassociatessoftwarequalityassuranceintern",
         "appliedtechnicalservicesagenticaideveloperintern",
+        "appliedtechnicalservicescybersecurityintern",
         "appliedvisionssoftwaredesignsolutionsembeddedsystemsengineeringintern",
         "aptimaincalljobsaiengineerintern",
         "aptimaincalljobssoftwareengineerintern",
@@ -38394,9 +38402,11 @@
         "greatamericafinancialservicesqualityassuranceanalystintern",
         "greatamericafinancialservicessoftwareengineerintern",
         "greatamericaninsurancegroupclouddataplatformintern",
+        "greatamericaninsurancegrouptechnicalanalystintern",
         "greatamericaninsurancegrouptechnicalproductmanagementintern",
         "greenbaypackagingcybersecurityintern",
         "greenbaypackagingdataanalyticsintern",
+        "greenheckgroupdataanalystcoop",
         "greystateappareldataanalystintern",
         "greystonefullstackengineerintern",
         "group1automotiveitintern",
@@ -41417,7 +41427,7 @@
     },
     "USAJOBS (federal)": {
       "last_count": 486,
-      "last_ok": "2027-01-01T19:36:07+00:00",
+      "last_ok": "2027-01-02T01:07:40+00:00",
       "seen": [
         "846709100",
         "846709200",
@@ -44937,7 +44947,7 @@
     },
     "Underclassmen Internships (zapplyjobs)": {
       "last_count": 46,
-      "last_ok": "2027-01-01T19:36:35+00:00",
+      "last_ok": "2027-01-02T01:08:07+00:00",
       "seen": [
         "8vcfellowship",
         "abbqualityengineer",
@@ -45552,7 +45562,7 @@
     },
     "Underclassmen Opportunities (Cruz-Lopez)": {
       "last_count": 75,
-      "last_ok": "2027-01-01T19:36:35+00:00",
+      "last_ok": "2027-01-02T01:08:06+00:00",
       "seen": [
         "21stcenturyscholars",
         "aauwaauwlocalbranchundergraduatescholarshipsallmajorsdeadlinerollingbylocalbranc",
@@ -45856,7 +45866,7 @@
     },
     "Underclassmen Opportunities (LuisaE)": {
       "last_count": 137,
-      "last_ok": "2027-01-01T19:36:35+00:00",
+      "last_ok": "2027-01-02T01:08:07+00:00",
       "seen": [
         "8vcfellowships",
         "abercrombiefitchsophomoresummit",
